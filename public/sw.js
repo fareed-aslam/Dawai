@@ -3,3 +3,8 @@ const APP_SHELL = ['/', '/cabinet', '/prescriptions', '/reminders', '/safety', '
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL).catch(() => {}))
+  );
+  self.skipWaiting();
+});
+
