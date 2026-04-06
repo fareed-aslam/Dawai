@@ -14,3 +14,9 @@
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Search medicines",
+      "url": "/"
+    },
