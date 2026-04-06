@@ -25,3 +25,8 @@
       "url": "/cabinet"
     },
     {
+      "name": "Reminders",
+      "url": "/reminders"
+    }
+  ]
+}
