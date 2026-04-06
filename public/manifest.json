@@ -3,3 +3,9 @@
   "short_name": "Dawai",
   "description": "Same molecule. A fraction of the price. Compare generic medicine prices in Pakistan, manage family cabinet, prescriptions, antibiotic courses and dose reminders.",
   "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f9d8a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
