@@ -20,3 +20,8 @@
       "name": "Search medicines",
       "url": "/"
     },
+    {
+      "name": "My medicines",
+      "url": "/cabinet"
+    },
+    {
