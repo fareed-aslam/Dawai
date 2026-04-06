@@ -18,3 +18,8 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  // Don't cache API routes aggressively; use network-first
+  if (url.pathname.startsWith('/api/')) {
+    event.respondWith(
