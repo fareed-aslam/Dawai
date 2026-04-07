@@ -38,3 +38,8 @@ self.addEventListener('fetch', (event) => {
       })
       .catch(() => caches.match(event.request).then((r) => r || caches.match('/')))
   );
+});
+
+// Background scheduled dose reminders passed from the Reminders page
+let scheduledTimers = [];
+
