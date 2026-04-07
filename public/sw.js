@@ -59,3 +59,8 @@ self.addEventListener('message', (event) => {
             icon: '/icon.svg',
             badge: '/icon.svg',
             tag: item.tag || 'dawai-dose',
+            data: { url: '/reminders', doseKey: item.doseKey },
+            actions: [
+              { action: 'open', title: 'Open Reminders' },
+            ],
+          });
