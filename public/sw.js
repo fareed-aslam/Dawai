@@ -74,3 +74,8 @@ self.addEventListener('message', (event) => {
       icon: '/icon.svg',
       badge: '/icon.svg',
       tag: 'dawai-test',
+      data: { url: '/reminders' },
+    });
+  }
+});
+
