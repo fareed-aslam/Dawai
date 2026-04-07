@@ -54,3 +54,8 @@ self.addEventListener('message', (event) => {
       const delay = item.timestamp - now;
       if (delay > 0 && delay < 86400000) {
         const id = setTimeout(() => {
+          self.registration.showNotification(item.title || 'Dawai Reminder', {
+            body: item.body || 'Time for your scheduled medicine dose.',
+            icon: '/icon.svg',
+            badge: '/icon.svg',
+            tag: item.tag || 'dawai-dose',
