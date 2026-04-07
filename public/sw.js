@@ -43,3 +43,9 @@ self.addEventListener('fetch', (event) => {
 // Background scheduled dose reminders passed from the Reminders page
 let scheduledTimers = [];
 
+self.addEventListener('message', (event) => {
+  const data = event.data || {};
+  if (data.type === 'SCHEDULE_REMINDERS') {
+    scheduledTimers.forEach((id) => clearTimeout(id));
+    scheduledTimers = [];
+    const items = Array.isArray(data.items) ? data.items : [];
