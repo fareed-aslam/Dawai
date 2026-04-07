@@ -28,3 +28,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   event.respondWith(
+    fetch(event.request)
+      .then((res) => {
+        if (res && res.status === 200 && url.origin === self.location.origin) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(event.request, copy)).catch(() => {});
