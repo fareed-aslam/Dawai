@@ -23,3 +23,8 @@ self.addEventListener('fetch', (event) => {
   // Don't cache API routes aggressively; use network-first
   if (url.pathname.startsWith('/api/')) {
     event.respondWith(
+      fetch(event.request).catch(() => new Response(JSON.stringify({ offline: true }), { headers: { 'Content-Type': 'application/json' } }))
+    );
+    return;
+  }
+  event.respondWith(
