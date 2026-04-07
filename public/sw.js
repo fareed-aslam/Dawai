@@ -64,3 +64,8 @@ self.addEventListener('message', (event) => {
               { action: 'open', title: 'Open Reminders' },
             ],
           });
+        }, delay);
+        scheduledTimers.push(id);
+      }
+    });
+  } else if (data.type === 'TEST_NOTIFICATION') {
