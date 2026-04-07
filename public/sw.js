@@ -49,3 +49,8 @@ self.addEventListener('message', (event) => {
     scheduledTimers.forEach((id) => clearTimeout(id));
     scheduledTimers = [];
     const items = Array.isArray(data.items) ? data.items : [];
+    const now = Date.now();
+    items.forEach((item) => {
+      const delay = item.timestamp - now;
+      if (delay > 0 && delay < 86400000) {
+        const id = setTimeout(() => {
