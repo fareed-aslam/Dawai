@@ -69,3 +69,8 @@ self.addEventListener('message', (event) => {
       }
     });
   } else if (data.type === 'TEST_NOTIFICATION') {
+    self.registration.showNotification(data.title || 'Dawai · Test Notification', {
+      body: data.body || 'Background Service Worker notifications are active!',
+      icon: '/icon.svg',
+      badge: '/icon.svg',
+      tag: 'dawai-test',
