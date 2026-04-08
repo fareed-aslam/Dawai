@@ -89,3 +89,8 @@ self.addEventListener('notificationclick', (event) => {
           client.navigate(targetUrl);
           return client.focus();
         }
+      }
+      if (self.clients.openWindow) return self.clients.openWindow(targetUrl);
+    })
+  );
+});
