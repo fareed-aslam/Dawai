@@ -76,3 +76,8 @@ export interface Brand {
   imported?: boolean;
 }
 
+export type QualityTier = 'who_pq' | 'originator' | 'drap_be' | 'cgmp' | 'drap_reg';
+
+export interface QualityInfo {
+  tier: QualityTier;
+  score: number; // 1-100
