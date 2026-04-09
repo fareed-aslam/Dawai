@@ -81,3 +81,8 @@ export type QualityTier = 'who_pq' | 'originator' | 'drap_be' | 'cgmp' | 'drap_r
 export interface QualityInfo {
   tier: QualityTier;
   score: number; // 1-100
+  stars: number; // 1-5
+  label: string;
+  badge: string;
+  beProven: boolean;
+  whoPq: boolean;
