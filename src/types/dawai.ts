@@ -71,3 +71,8 @@ export interface Brand {
   units: number;
   packLabel: string;
   mrp: number;
+  orig: boolean;
+  unit: number;
+  imported?: boolean;
+}
+
