@@ -112,3 +112,8 @@ export interface PriceObservation {
   status?: 'approved' | 'pending' | 'rejected';
   isOutlier?: boolean;
   madZ?: number;
+  submittedBy?: string;
+  lat?: number;
+  lng?: number;
+}
+
