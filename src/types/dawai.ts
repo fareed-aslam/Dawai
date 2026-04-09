@@ -107,3 +107,8 @@ export interface PriceObservation {
   pharmacy: string;
   city: string;
   date: string;
+  seed?: boolean;
+  source?: 'seed' | 'local' | 'community';
+  status?: 'approved' | 'pending' | 'rejected';
+  isOutlier?: boolean;
+  madZ?: number;
