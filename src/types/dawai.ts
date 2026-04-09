@@ -123,3 +123,8 @@ export interface PharmacyLocation {
   city: string;
   address: string;
   lat: number;
+  lng: number;
+  hours: string;
+  phone: string;
+  verified24h?: boolean;
+}
