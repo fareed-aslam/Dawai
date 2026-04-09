@@ -13,3 +13,8 @@ export type TherapeuticClass =
 
 export type DosageForm =
   | 'tablet'
+  | 'capsule'
+  | 'syrup'
+  | 'suspension'
+  | 'sachet'
+  | 'inhaler'
