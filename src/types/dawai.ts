@@ -39,3 +39,8 @@ export interface Molecule {
   ik: string;
   cls: string;
   uses: BilingualText;
+  counsel: BilingualText;
+  tags: string[];
+  groups?: string[];
+  abx?: boolean;
+  aware?: AwareCategory;
