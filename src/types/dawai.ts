@@ -86,3 +86,8 @@ export interface QualityInfo {
   badge: string;
   beProven: boolean;
   whoPq: boolean;
+  drapGmp: boolean;
+  note: string;
+}
+
+export interface DrugInfoSheet {
