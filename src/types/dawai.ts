@@ -18,3 +18,9 @@ export type DosageForm =
   | 'suspension'
   | 'sachet'
   | 'inhaler'
+  | 'drops';
+
+export type AwareCategory = 'access' | 'watch' | 'reserve';
+
+export type BilingualText = {
+  en: string;
