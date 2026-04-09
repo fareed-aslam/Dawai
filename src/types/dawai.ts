@@ -60,3 +60,8 @@ export type BrandRow = [
   number, // mrp
   number? // orig (0|1)
 ];
+
+export interface Brand {
+  id: string;
+  mol: string;
+  name: string;
