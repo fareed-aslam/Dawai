@@ -102,3 +102,8 @@ export interface DrugInfoSheet {
 
 export interface PriceObservation {
   id: string;
+  brand: string;
+  price: number;
+  pharmacy: string;
+  city: string;
+  date: string;
