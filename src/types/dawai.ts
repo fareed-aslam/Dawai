@@ -55,3 +55,8 @@ export type BrandRow = [
   string, // mfr
   string, // strength
   DosageForm, // form
+  number, // units
+  string, // packLabel
+  number, // mrp
+  number? // orig (0|1)
+];
