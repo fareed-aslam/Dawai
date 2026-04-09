@@ -29,3 +29,8 @@ export type BilingualText = {
   ps?: string;
 };
 
+export interface Molecule {
+  id: string;
+  en: string;
+  ur: string;
+  sd?: string;
