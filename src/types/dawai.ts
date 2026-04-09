@@ -34,3 +34,8 @@ export interface Molecule {
   en: string;
   ur: string;
   sd?: string;
+  ps?: string;
+  tc: TherapeuticClass;
+  ik: string;
+  cls: string;
+  uses: BilingualText;
