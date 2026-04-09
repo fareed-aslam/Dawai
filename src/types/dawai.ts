@@ -97,3 +97,8 @@ export interface DrugInfoSheet {
   preg: BilingualText;
   lact: BilingualText;
   store: BilingualText;
+  missed: BilingualText;
+}
+
+export interface PriceObservation {
+  id: string;
