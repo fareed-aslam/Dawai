@@ -44,3 +44,9 @@ export interface Molecule {
   groups?: string[];
   abx?: boolean;
   aware?: AwareCategory;
+  nti?: boolean;
+  maxDaily?: number;
+  imported?: boolean;
+}
+
+export type BrandRow = [
