@@ -91,3 +91,9 @@ export interface QualityInfo {
 }
 
 export interface DrugInfoSheet {
+  key: string;
+  se: BilingualText;
+  ci: BilingualText;
+  preg: BilingualText;
+  lact: BilingualText;
+  store: BilingualText;
