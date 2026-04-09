@@ -24,3 +24,8 @@ export type AwareCategory = 'access' | 'watch' | 'reserve';
 
 export type BilingualText = {
   en: string;
+  ur: string;
+  sd?: string;
+  ps?: string;
+};
+
