@@ -8,3 +8,8 @@ export type TherapeuticClass =
   | 'gut'
   | 'allergy'
   | 'supp'
+  | 'neuro'
+  | 'other';
+
+export type DosageForm =
+  | 'tablet'
