@@ -65,3 +65,9 @@ export interface Brand {
   id: string;
   mol: string;
   name: string;
+  mfr: string;
+  strength: string;
+  form: DosageForm;
+  units: number;
+  packLabel: string;
+  mrp: number;
