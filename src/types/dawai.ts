@@ -128,3 +128,8 @@ export interface PharmacyLocation {
   phone: string;
   verified24h?: boolean;
 }
+
+export type WhoKey = 'me' | 'ammi' | 'abbu' | 'child' | 'other';
+
+export interface CabinetItem {
+  id: string;
