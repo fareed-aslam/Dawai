@@ -117,3 +117,9 @@ export interface PriceObservation {
   lng?: number;
 }
 
+export interface PharmacyLocation {
+  id: string;
+  name: string;
+  city: string;
+  address: string;
+  lat: number;
