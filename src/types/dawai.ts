@@ -50,3 +50,8 @@ export interface Molecule {
 }
 
 export type BrandRow = [
+  string, // mol
+  string, // name
+  string, // mfr
+  string, // strength
+  DosageForm, // form
