@@ -144,3 +144,8 @@ export interface CabinetItem {
   opened?: string; // YYYY-MM-DD
   until?: string; // YYYY-MM-DD
   rxId?: string;
+}
+
+export type AgeBand = 'infant' | 'child' | 'teen' | 'adult' | 'senior';
+
+export interface FamilyProfile {
