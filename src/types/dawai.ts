@@ -154,3 +154,8 @@ export interface FamilyProfile {
   name: string;
   age: AgeBand;
   sex: 'f' | 'm';
+  pregnant: boolean;
+  lactating: boolean;
+  allergies: string[];
+  conditions: string[];
+  notes: string;
