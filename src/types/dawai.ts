@@ -138,3 +138,9 @@ export interface CabinetItem {
   who: WhoKey;
   name: string;
   times: string[];
+  added: string;
+  expiry?: string; // YYYY-MM
+  qty?: number | null;
+  opened?: string; // YYYY-MM-DD
+  until?: string; // YYYY-MM-DD
+  rxId?: string;
