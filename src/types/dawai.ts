@@ -133,3 +133,8 @@ export type WhoKey = 'me' | 'ammi' | 'abbu' | 'child' | 'other';
 
 export interface CabinetItem {
   id: string;
+  brand: string;
+  dose: number;
+  who: WhoKey;
+  name: string;
+  times: string[];
