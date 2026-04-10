@@ -149,3 +149,8 @@ export interface CabinetItem {
 export type AgeBand = 'infant' | 'child' | 'teen' | 'adult' | 'senior';
 
 export interface FamilyProfile {
+  id: string;
+  who: WhoKey;
+  name: string;
+  age: AgeBand;
+  sex: 'f' | 'm';
