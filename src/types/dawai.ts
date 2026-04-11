@@ -232,3 +232,8 @@ export interface InboxMessage {
 
 export interface AppSettings {
   text: 'normal' | 'large';
+  motion: 'auto' | 'reduce';
+}
+
+export interface DrapImportStore {
+  asOf: string;
