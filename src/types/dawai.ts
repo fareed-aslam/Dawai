@@ -190,3 +190,9 @@ export interface AbxCourse {
   days: number;
   perDay: number;
   itemId: string;
+  stopped?: string;
+}
+
+export interface InteractionRule {
+  a?: string[];
+  b?: string[];
