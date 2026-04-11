@@ -237,3 +237,9 @@ export interface AppSettings {
 
 export interface DrapImportStore {
   asOf: string;
+  rows: BrandRow[];
+  molecules?: Molecule[];
+}
+
+export interface RecentSearch {
+  label: string;
