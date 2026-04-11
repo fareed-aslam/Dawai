@@ -206,3 +206,8 @@ export interface InteractionRule {
 export interface InteractionWarning {
   sev: 'high' | 'moderate' | 'low';
   t: string;
+  parties: string[];
+  en: string;
+  ur: string;
+}
+
