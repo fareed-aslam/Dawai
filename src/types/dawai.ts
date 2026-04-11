@@ -243,3 +243,8 @@ export interface DrapImportStore {
 
 export interface RecentSearch {
   label: string;
+  mol: string;
+  brand?: string;
+}
+
+export interface SearchSuggestion {
