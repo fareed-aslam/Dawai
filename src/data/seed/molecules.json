@@ -25,3 +25,12 @@
       "درد",
       "flu",
       "body ache"
+    ],
+    "maxDaily": 4000
+  },
+  {
+    "id": "ibuprofen",
+    "en": "Ibuprofen",
+    "ur": "آئبوپروفین",
+    "tc": "pain",
+    "ik": "nsaid",
