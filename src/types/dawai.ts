@@ -253,3 +253,8 @@ export interface SearchSuggestion {
   sub: string;
   mol?: string;
   brand?: string;
+  tc?: TherapeuticClass;
+  keys: string[];
+}
+
+export interface CrowdUser {
