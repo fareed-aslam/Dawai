@@ -196,3 +196,8 @@ export interface AbxCourse {
 export interface InteractionRule {
   a?: string[];
   b?: string[];
+  dup?: string;
+  sev: 'high' | 'moderate' | 'low';
+  t: string;
+  en: string;
+  ur: string;
