@@ -52,3 +52,13 @@
       "joint pain",
       "jor dard",
       "fever"
+    ],
+    "groups": [
+      "NSAID"
+    ]
+  },
+  {
+    "id": "diclofenac",
+    "en": "Diclofenac",
+    "ur": "ڈائیکلوفینیک",
+    "tc": "pain",
