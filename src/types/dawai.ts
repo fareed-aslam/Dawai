@@ -180,3 +180,8 @@ export interface Prescription {
   items: RxItem[];
   sent?: boolean;
 }
+
+export interface AbxCourse {
+  id: string;
+  brand: string;
+  who: WhoKey;
