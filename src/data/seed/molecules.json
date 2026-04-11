@@ -34,3 +34,12 @@
     "ur": "آئبوپروفین",
     "tc": "pain",
     "ik": "nsaid",
+    "cls": "NSAID (anti-inflammatory)",
+    "uses": {
+      "en": "Pain, inflammation, period pain, fever",
+      "ur": "درد، سوزش، ماہواری کا درد، بخار"
+    },
+    "counsel": {
+      "en": "Take with food. Avoid if you have a stomach ulcer, kidney disease or are in the last 3 months of pregnancy.",
+      "ur": "کھانے کے ساتھ لیں۔ معدے کا السر، گردے کی بیماری یا حمل کے آخری تین مہینوں میں نہ لیں۔"
+    },
