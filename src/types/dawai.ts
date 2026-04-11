@@ -248,3 +248,8 @@ export interface RecentSearch {
 }
 
 export interface SearchSuggestion {
+  type: 'brand' | 'molecule' | 'condition' | 'class';
+  label: string;
+  sub: string;
+  mol?: string;
+  brand?: string;
