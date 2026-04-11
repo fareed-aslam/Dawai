@@ -211,3 +211,9 @@ export interface InteractionWarning {
   ur: string;
 }
 
+export interface ProfileAlert {
+  sev: 'high' | 'moderate';
+  mol: string;
+  brandName?: string;
+  kind: string;
+  msg: string;
