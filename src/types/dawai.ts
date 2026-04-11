@@ -170,3 +170,8 @@ export interface RxItem {
   color?: string;
 }
 
+export interface Prescription {
+  id: string;
+  who: WhoKey;
+  name: string;
+  doctor: string;
