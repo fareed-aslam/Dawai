@@ -7,3 +7,12 @@
     "ik": "paracetamol",
     "cls": "Analgesic · antipyretic",
     "uses": {
+      "en": "Fever, headache, mild to moderate pain",
+      "ur": "بخار، سر درد، ہلکا سے درمیانہ درد"
+    },
+    "counsel": {
+      "en": "Do not exceed 4 g (8 × 500 mg) in 24 hours across all products — many cold and flu remedies also contain paracetamol.",
+      "ur": "چوبیس گھنٹوں میں تمام دواؤں کو ملا کر 4 گرام (8 گولیاں 500 ملی گرام) سے زیادہ نہ لیں — نزلہ زکام کی بہت سی دواؤں میں بھی پیراسیٹامول ہوتا ہے۔"
+    },
+    "tags": [
+      "fever",
