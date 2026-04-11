@@ -222,3 +222,8 @@ export interface ProfileAlert {
 export interface InboxMessage {
   id: string;
   key?: string;
+  type: 'info' | 'warn' | 'alert';
+  title: string;
+  body: string;
+  href: string;
+  when: string;
