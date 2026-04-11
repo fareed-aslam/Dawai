@@ -164,3 +164,9 @@ export interface FamilyProfile {
 export interface RxItem {
   brand: string;
   dose: number; // units per dose
+  freq: number; // doses per day (1-4)
+  days: number;
+  start: string; // YYYY-MM-DD
+  color?: string;
+}
+
