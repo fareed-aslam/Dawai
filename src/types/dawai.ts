@@ -185,3 +185,8 @@ export interface AbxCourse {
   id: string;
   brand: string;
   who: WhoKey;
+  name: string;
+  start: string;
+  days: number;
+  perDay: number;
+  itemId: string;
