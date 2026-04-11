@@ -217,3 +217,8 @@ export interface ProfileAlert {
   brandName?: string;
   kind: string;
   msg: string;
+}
+
+export interface InboxMessage {
+  id: string;
+  key?: string;
