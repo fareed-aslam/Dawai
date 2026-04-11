@@ -227,3 +227,8 @@ export interface InboxMessage {
   body: string;
   href: string;
   when: string;
+  read: boolean;
+}
+
+export interface AppSettings {
+  text: 'normal' | 'large';
