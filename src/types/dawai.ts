@@ -258,3 +258,8 @@ export interface SearchSuggestion {
 }
 
 export interface CrowdUser {
+  identifier: string;
+  token: string;
+  role: 'contributor' | 'moderator';
+  verifiedAt: string;
+}
