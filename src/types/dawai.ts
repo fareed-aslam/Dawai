@@ -175,3 +175,8 @@ export interface Prescription {
   who: WhoKey;
   name: string;
   doctor: string;
+  date: string;
+  dx: string;
+  items: RxItem[];
+  sent?: boolean;
+}
