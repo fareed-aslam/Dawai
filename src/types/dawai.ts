@@ -159,3 +159,8 @@ export interface FamilyProfile {
   allergies: string[];
   conditions: string[];
   notes: string;
+}
+
+export interface RxItem {
+  brand: string;
+  dose: number; // units per dose
