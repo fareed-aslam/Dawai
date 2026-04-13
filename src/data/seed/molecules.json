@@ -62,3 +62,12 @@
     "en": "Diclofenac",
     "ur": "ڈائیکلوفینیک",
     "tc": "pain",
+    "ik": "nsaid",
+    "cls": "NSAID (anti-inflammatory)",
+    "uses": {
+      "en": "Joint and back pain, arthritis, swelling after injury",
+      "ur": "جوڑوں اور کمر کا درد، گٹھیا، چوٹ کی سوجن"
+    },
+    "counsel": {
+      "en": "Take after meals; use the lowest dose for the shortest time. People with heart disease should not take it without a doctor's advice.",
+      "ur": "کھانے کے بعد لیں؛ کم سے کم خوراک کم سے کم وقت کے لیے۔ دل کے مریض ڈاکٹر کے مشورے کے بغیر نہ لیں۔"
