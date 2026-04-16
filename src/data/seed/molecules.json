@@ -107,3 +107,13 @@
       "dard"
     ],
     "groups": [
+      "NSAID"
+    ]
+  },
+  {
+    "id": "mefenamic",
+    "en": "Mefenamic acid",
+    "ur": "میفینامک ایسڈ",
+    "tc": "pain",
+    "ik": "nsaid",
+    "cls": "NSAID (anti-inflammatory)",
