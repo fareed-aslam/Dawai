@@ -245,3 +245,12 @@
     ],
     "abx": true,
     "aware": "watch",
+    "groups": [
+      "MACROLIDE",
+      "QT",
+      "CYP_INHIB"
+    ]
+  },
+  {
+    "id": "ciprofloxacin",
+    "en": "Ciprofloxacin",
