@@ -190,3 +190,12 @@
     "abx": true,
     "aware": "access",
     "groups": [
+      "PENICILLIN"
+    ]
+  },
+  {
+    "id": "azithromycin",
+    "en": "Azithromycin",
+    "ur": "ایزیتھرومائسین",
+    "tc": "abx",
+    "ik": "macrolide",
