@@ -172,3 +172,12 @@
     "tc": "abx",
     "ik": "penicillin",
     "cls": "Penicillin + β-lactamase inhibitor",
+    "uses": {
+      "en": "Sinus, chest, dental and skin infections that resist plain amoxicillin",
+      "ur": "سائنس، سینے، دانتوں اور جلد کے وہ انفیکشن جن پر سادہ اموکسی سلین اثر نہ کرے"
+    },
+    "counsel": {
+      "en": "Take at the start of a meal to reduce stomach upset and diarrhoea. Complete the course.",
+      "ur": "معدے کی خرابی اور دست سے بچنے کے لیے کھانے کے شروع میں لیں۔ کورس مکمل کریں۔"
+    },
+    "tags": [
