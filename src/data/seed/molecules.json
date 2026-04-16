@@ -208,3 +208,12 @@
       "en": "Usually once daily for 3–5 days (longer for typhoid). Keep 2 hours away from antacids. Complete the course.",
       "ur": "عموماً روز ایک بار 3 سے 5 دن (ٹائیفائیڈ میں زیادہ)۔ تیزابیت کی دوا سے 2 گھنٹے کا فاصلہ رکھیں۔ کورس مکمل کریں۔"
     },
+    "tags": [
+      "typhoid",
+      "chest infection",
+      "cough",
+      "khansi",
+      "throat infection"
+    ],
+    "abx": true,
+    "aware": "watch",
