@@ -135,3 +135,12 @@
     "groups": [
       "NSAID"
     ]
+  },
+  {
+    "id": "amoxicillin",
+    "en": "Amoxicillin",
+    "ur": "اموکسی سلین",
+    "tc": "abx",
+    "ik": "penicillin",
+    "cls": "Penicillin antibiotic",
+    "uses": {
