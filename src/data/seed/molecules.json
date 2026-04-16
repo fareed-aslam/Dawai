@@ -217,3 +217,13 @@
     ],
     "abx": true,
     "aware": "watch",
+    "groups": [
+      "MACROLIDE",
+      "QT"
+    ]
+  },
+  {
+    "id": "clarithromycin",
+    "en": "Clarithromycin",
+    "ur": "کلیریتھرومائسین",
+    "tc": "abx",
