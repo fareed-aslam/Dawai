@@ -144,3 +144,12 @@
     "ik": "penicillin",
     "cls": "Penicillin antibiotic",
     "uses": {
+      "en": "Throat, ear, chest and urinary infections",
+      "ur": "گلے، کان، سینے اور پیشاب کی نالی کے انفیکشن"
+    },
+    "counsel": {
+      "en": "Complete the full course even if you feel better. Stop and seek help immediately for rash, swelling or breathing difficulty (allergy).",
+      "ur": "بہتر محسوس ہونے پر بھی پورا کورس مکمل کریں۔ خارش، سوجن یا سانس کی تکلیف ہو تو فوراً دوا روک کر ڈاکٹر سے رجوع کریں۔"
+    },
+    "tags": [
+      "infection",
