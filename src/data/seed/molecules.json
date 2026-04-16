@@ -162,3 +162,13 @@
     "abx": true,
     "aware": "access",
     "groups": [
+      "PENICILLIN"
+    ]
+  },
+  {
+    "id": "amoxiclav",
+    "en": "Amoxicillin + Clavulanate",
+    "ur": "اموکسی سلین + کلاویولینیٹ",
+    "tc": "abx",
+    "ik": "penicillin",
+    "cls": "Penicillin + β-lactamase inhibitor",
