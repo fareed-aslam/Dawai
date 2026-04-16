@@ -236,3 +236,12 @@
     "counsel": {
       "en": "Twice daily with or without food. A bitter metallic taste is common. Tell the pharmacist about every other medicine — it interacts with many.",
       "ur": "دن میں دو بار، کھانے کے ساتھ یا بغیر۔ منہ کا کڑوا ذائقہ عام ہے۔ فارماسسٹ کو اپنی ہر دوا بتائیں — یہ بہت سی دواؤں سے تعامل کرتی ہے۔"
+    },
+    "tags": [
+      "chest infection",
+      "h pylori",
+      "ulcer bacteria",
+      "pneumonia"
+    ],
+    "abx": true,
+    "aware": "watch",
