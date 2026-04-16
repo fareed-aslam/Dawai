@@ -117,3 +117,12 @@
     "tc": "pain",
     "ik": "nsaid",
     "cls": "NSAID (anti-inflammatory)",
+    "uses": {
+      "en": "Period pain, dental pain, fever in children (on prescription)",
+      "ur": "ماہواری کا درد، دانت کا درد، بچوں کا بخار (نسخے پر)"
+    },
+    "counsel": {
+      "en": "Take with food for no more than 7 days. Stop if diarrhoea or a rash appears. Not for infants under 6 months.",
+      "ur": "کھانے کے ساتھ، 7 دن سے زیادہ نہیں۔ دست یا خارش ہو تو روک دیں۔ 6 ماہ سے کم بچوں کو نہ دیں۔"
+    },
+    "tags": [
