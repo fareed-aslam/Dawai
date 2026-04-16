@@ -254,3 +254,12 @@
   {
     "id": "ciprofloxacin",
     "en": "Ciprofloxacin",
+    "ur": "سپروفلوکساسین",
+    "tc": "abx",
+    "ik": "fq",
+    "cls": "Fluoroquinolone antibiotic",
+    "uses": {
+      "en": "Urinary tract infection, typhoid, some gut infections",
+      "ur": "پیشاب کی نالی کا انفیکشن، ٹائیفائیڈ، پیٹ کے کچھ انفیکشن"
+    },
+    "counsel": {
