@@ -199,3 +199,12 @@
     "ur": "ایزیتھرومائسین",
     "tc": "abx",
     "ik": "macrolide",
+    "cls": "Macrolide antibiotic",
+    "uses": {
+      "en": "Typhoid, chest and throat infections",
+      "ur": "ٹائیفائیڈ، سینے اور گلے کے انفیکشن"
+    },
+    "counsel": {
+      "en": "Usually once daily for 3–5 days (longer for typhoid). Keep 2 hours away from antacids. Complete the course.",
+      "ur": "عموماً روز ایک بار 3 سے 5 دن (ٹائیفائیڈ میں زیادہ)۔ تیزابیت کی دوا سے 2 گھنٹے کا فاصلہ رکھیں۔ کورس مکمل کریں۔"
+    },
