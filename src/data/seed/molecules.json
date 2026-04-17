@@ -282,3 +282,12 @@
   },
   {
     "id": "levofloxacin",
+    "en": "Levofloxacin",
+    "ur": "لیووفلوکساسین",
+    "tc": "abx",
+    "ik": "fq",
+    "cls": "Fluoroquinolone antibiotic",
+    "uses": {
+      "en": "Pneumonia, sinus and complicated urinary infections",
+      "ur": "نمونیا، سائنس اور پیچیدہ پیشاب کے انفیکشن"
+    },
