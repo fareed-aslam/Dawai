@@ -272,3 +272,13 @@
       "peshab",
       "typhoid",
       "burning urine"
+    ],
+    "abx": true,
+    "aware": "watch",
+    "groups": [
+      "FQ",
+      "QT"
+    ]
+  },
+  {
+    "id": "levofloxacin",
