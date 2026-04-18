@@ -410,3 +410,12 @@
       "malaria",
       "typhus"
     ],
+    "abx": true,
+    "aware": "access",
+    "groups": [
+      "TETRA"
+    ]
+  },
+  {
+    "id": "cotrimoxazole",
+    "en": "Co-trimoxazole",
