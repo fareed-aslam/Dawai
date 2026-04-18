@@ -291,3 +291,12 @@
       "en": "Pneumonia, sinus and complicated urinary infections",
       "ur": "نمونیا، سائنس اور پیچیدہ پیشاب کے انفیکشن"
     },
+    "counsel": {
+      "en": "Once daily. Avoid strong sunlight. Stop immediately for tendon, joint or nerve pain. Reserve for infections where simpler antibiotics failed.",
+      "ur": "روز ایک بار۔ تیز دھوپ سے بچیں۔ کنڈرا، جوڑ یا اعصاب میں درد ہو تو فوراً روک دیں۔ صرف اُن انفیکشنز کے لیے جہاں سادہ اینٹی بایوٹک ناکام ہو۔"
+    },
+    "tags": [
+      "pneumonia",
+      "sinus",
+      "UTI",
+      "chest infection"
