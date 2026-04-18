@@ -309,3 +309,12 @@
     ]
   },
   {
+    "id": "metronidazole",
+    "en": "Metronidazole",
+    "ur": "میٹرونیڈازول",
+    "tc": "abx",
+    "ik": "metronidazole",
+    "cls": "Antiprotozoal · antibiotic",
+    "uses": {
+      "en": "Amoebic dysentery, giardia, dental and gut infections",
+      "ur": "پیچش (امیبا)، جیارڈیا، دانتوں اور پیٹ کے انفیکشن"
