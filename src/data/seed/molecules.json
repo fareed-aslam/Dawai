@@ -355,3 +355,12 @@
       "UTI",
       "motijhara"
     ],
+    "abx": true,
+    "aware": "watch",
+    "groups": [
+      "CEPH"
+    ]
+  },
+  {
+    "id": "cefuroxime",
+    "en": "Cefuroxime",
