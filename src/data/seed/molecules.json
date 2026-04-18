@@ -392,3 +392,12 @@
     "id": "doxycycline",
     "en": "Doxycycline",
     "ur": "ڈوکسی سائکلین",
+    "tc": "abx",
+    "ik": "tetracycline",
+    "cls": "Tetracycline antibiotic",
+    "uses": {
+      "en": "Acne, chest infections, typhus, malaria prevention",
+      "ur": "کیل مہاسے، سینے کے انفیکشن، ٹائفس، ملیریا سے بچاؤ"
+    },
+    "counsel": {
+      "en": "Swallow with a full glass of water and stay upright for 30 minutes — it can burn the gullet. Avoid strong sun. Not for children under 8 or in pregnancy.",
