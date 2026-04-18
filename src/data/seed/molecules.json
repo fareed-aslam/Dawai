@@ -382,3 +382,13 @@
       "chest infection",
       "skin infection"
     ],
+    "abx": true,
+    "aware": "watch",
+    "groups": [
+      "CEPH"
+    ]
+  },
+  {
+    "id": "doxycycline",
+    "en": "Doxycycline",
+    "ur": "ڈوکسی سائکلین",
