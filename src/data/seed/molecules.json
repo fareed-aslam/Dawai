@@ -327,3 +327,13 @@
       "dysentery",
       "pechish",
       "loose motions",
+      "dast",
+      "stomach infection",
+      "amoeba"
+    ],
+    "abx": true,
+    "aware": "access"
+  },
+  {
+    "id": "cefixime",
+    "en": "Cefixime",
