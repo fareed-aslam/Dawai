@@ -364,3 +364,12 @@
   {
     "id": "cefuroxime",
     "en": "Cefuroxime",
+    "ur": "سیفیوروکسیم",
+    "tc": "abx",
+    "ik": "cephalosporin",
+    "cls": "2nd-generation cephalosporin",
+    "uses": {
+      "en": "Sinus, ear, chest and skin infections",
+      "ur": "سائنس، کان، سینے اور جلد کے انفیکشن"
+    },
+    "counsel": {
