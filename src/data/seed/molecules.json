@@ -318,3 +318,12 @@
     "uses": {
       "en": "Amoebic dysentery, giardia, dental and gut infections",
       "ur": "پیچش (امیبا)، جیارڈیا، دانتوں اور پیٹ کے انفیکشن"
+    },
+    "counsel": {
+      "en": "No alcohol during the course and for 48 hours after — it causes severe flushing and vomiting. A metallic taste is normal.",
+      "ur": "کورس کے دوران اور اس کے 48 گھنٹے بعد تک الکحل ہرگز نہ لیں — شدید متلی اور قے ہو سکتی ہے۔ منہ کا ذائقہ دھاتی ہونا معمول ہے۔"
+    },
+    "tags": [
+      "dysentery",
+      "pechish",
+      "loose motions",
