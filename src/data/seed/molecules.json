@@ -337,3 +337,12 @@
   {
     "id": "cefixime",
     "en": "Cefixime",
+    "ur": "سیفکسیم",
+    "tc": "abx",
+    "ik": "cephalosporin",
+    "cls": "3rd-generation cephalosporin",
+    "uses": {
+      "en": "Typhoid, urinary and respiratory infections",
+      "ur": "ٹائیفائیڈ، پیشاب اور سانس کی نالی کے انفیکشن"
+    },
+    "counsel": {
