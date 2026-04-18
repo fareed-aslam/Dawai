@@ -300,3 +300,12 @@
       "sinus",
       "UTI",
       "chest infection"
+    ],
+    "abx": true,
+    "aware": "watch",
+    "groups": [
+      "FQ",
+      "QT"
+    ]
+  },
+  {
