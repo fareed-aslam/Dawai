@@ -419,3 +419,12 @@
   {
     "id": "cotrimoxazole",
     "en": "Co-trimoxazole",
+    "ur": "کو ٹرائی موکسازول",
+    "tc": "abx",
+    "ik": "sulfa",
+    "cls": "Sulfonamide combination antibiotic",
+    "uses": {
+      "en": "Urinary infections, some chest and gut infections",
+      "ur": "پیشاب کے انفیکشن، سینے اور پیٹ کے کچھ انفیکشن"
+    },
+    "counsel": {
