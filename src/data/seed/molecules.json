@@ -456,3 +456,12 @@
     },
     "counsel": {
       "en": "Take with food. Urine may turn dark yellow or brown — harmless. Report cough or breathlessness. Not if kidney function is poor.",
+      "ur": "کھانے کے ساتھ لیں۔ پیشاب گہرا پیلا یا بھورا ہو سکتا ہے — بے ضرر ہے۔ کھانسی یا سانس کی تکلیف بتائیں۔ گردے کمزور ہوں تو نہ لیں۔"
+    },
+    "tags": [
+      "UTI",
+      "cystitis",
+      "burning urine",
+      "peshab jalan"
+    ],
+    "abx": true,
