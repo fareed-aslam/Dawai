@@ -492,3 +492,13 @@
     "groups": [
       "AZOLE",
       "QT",
+      "CYP_INHIB"
+    ]
+  },
+  {
+    "id": "albendazole",
+    "en": "Albendazole",
+    "ur": "البینڈازول",
+    "tc": "abx",
+    "ik": "anthelmintic",
+    "cls": "Anthelmintic (deworming)",
