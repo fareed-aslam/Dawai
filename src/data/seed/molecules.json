@@ -474,3 +474,12 @@
     "tc": "abx",
     "ik": "azole",
     "cls": "Azole antifungal",
+    "uses": {
+      "en": "Vaginal thrush, oral thrush, fungal skin and nail infections",
+      "ur": "اندام نہانی اور منہ کی فنگس، جلد اور ناخن کی فنگس"
+    },
+    "counsel": {
+      "en": "A single 150 mg dose treats thrush; longer courses need liver checks. It interacts with statins, warfarin and many other medicines.",
+      "ur": "ایک 150 ملی گرام خوراک تھرش کے لیے کافی ہے؛ لمبے کورس میں جگر کے ٹیسٹ ضروری ہیں۔ اسٹیٹن، وارفرین اور بہت سی دواؤں سے تعامل کرتی ہے۔"
+    },
+    "tags": [
