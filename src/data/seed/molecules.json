@@ -447,3 +447,12 @@
     "id": "nitrofurantoin",
     "en": "Nitrofurantoin",
     "ur": "نائٹروفیورانٹوئن",
+    "tc": "abx",
+    "ik": "nitrofurantoin",
+    "cls": "Urinary antiseptic antibiotic",
+    "uses": {
+      "en": "Simple bladder infection (cystitis)",
+      "ur": "سادہ مثانے کا انفیکشن (سسٹائٹس)"
+    },
+    "counsel": {
+      "en": "Take with food. Urine may turn dark yellow or brown — harmless. Report cough or breathlessness. Not if kidney function is poor.",
