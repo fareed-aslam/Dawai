@@ -538,3 +538,12 @@
       "شوگر",
       "blood sugar",
       "ziabetes"
+    ]
+  },
+  {
+    "id": "glimepiride",
+    "en": "Glimepiride",
+    "ur": "گلیمیپرائیڈ",
+    "tc": "diabetes",
+    "ik": "su",
+    "cls": "Sulfonylurea (type 2 diabetes)",
