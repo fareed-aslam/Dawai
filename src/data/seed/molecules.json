@@ -437,3 +437,13 @@
       "diarrhoea",
       "chest infection"
     ],
+    "abx": true,
+    "aware": "access",
+    "groups": [
+      "SULFA"
+    ]
+  },
+  {
+    "id": "nitrofurantoin",
+    "en": "Nitrofurantoin",
+    "ur": "نائٹروفیورانٹوئن",
