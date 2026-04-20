@@ -520,3 +520,12 @@
   {
     "id": "metformin",
     "en": "Metformin",
+    "ur": "میٹفارمن",
+    "tc": "diabetes",
+    "ik": "metformin",
+    "cls": "Biguanide (type 2 diabetes)",
+    "uses": {
+      "en": "Type 2 diabetes — first-line blood sugar control",
+      "ur": "ٹائپ 2 ذیابیطس (شوگر) — خون میں شکر کا بنیادی کنٹرول"
+    },
+    "counsel": {
