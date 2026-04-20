@@ -502,3 +502,12 @@
     "tc": "abx",
     "ik": "anthelmintic",
     "cls": "Anthelmintic (deworming)",
+    "uses": {
+      "en": "Intestinal worms; family deworming every 6 months",
+      "ur": "پیٹ کے کیڑے؛ ہر 6 ماہ گھر بھر کی ڈی ورمنگ"
+    },
+    "counsel": {
+      "en": "Chew or swallow with a fatty meal. One 400 mg dose for common worms; treat the whole household together. Not in pregnancy.",
+      "ur": "چکنائی والے کھانے کے ساتھ چبا کر یا نگل کر لیں۔ عام کیڑوں کے لیے ایک 400 ملی گرام خوراک؛ پورے گھر کا علاج ایک ساتھ کریں۔ حمل میں نہیں۔"
+    },
+    "tags": [
