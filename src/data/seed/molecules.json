@@ -465,3 +465,12 @@
       "peshab jalan"
     ],
     "abx": true,
+    "aware": "access"
+  },
+  {
+    "id": "fluconazole",
+    "en": "Fluconazole",
+    "ur": "فلوکونازول",
+    "tc": "abx",
+    "ik": "azole",
+    "cls": "Azole antifungal",
