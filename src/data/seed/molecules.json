@@ -593,3 +593,12 @@
     "en": "Sitagliptin",
     "ur": "سیٹاگلپٹن",
     "tc": "diabetes",
+    "ik": "dpp4",
+    "cls": "DPP-4 inhibitor (type 2 diabetes)",
+    "uses": {
+      "en": "Type 2 diabetes, usually added to metformin",
+      "ur": "ٹائپ 2 ذیابیطس، عموماً میٹفارمن کے ساتھ"
+    },
+    "counsel": {
+      "en": "Once daily with or without food. Report severe, persistent stomach pain (rare pancreatitis). Generic versions are now available — ask your pharmacist.",
+      "ur": "روز ایک بار، کھانے کے ساتھ یا بغیر۔ پیٹ میں شدید مسلسل درد ہو تو ڈاکٹر کو بتائیں۔ اب جنرک دستیاب ہیں — فارماسسٹ سے پوچھیں۔"
