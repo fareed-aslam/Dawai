@@ -657,3 +657,13 @@
     ],
     "groups": [
       "STATIN"
+    ]
+  },
+  {
+    "id": "rosuvastatin",
+    "en": "Rosuvastatin",
+    "ur": "روسوواسٹیٹن",
+    "tc": "heart",
+    "ik": "statin",
+    "cls": "Statin (cholesterol)",
+    "uses": {
