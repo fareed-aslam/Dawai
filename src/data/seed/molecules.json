@@ -676,3 +676,12 @@
     },
     "tags": [
       "cholesterol",
+      "heart"
+    ],
+    "groups": [
+      "STATIN"
+    ]
+  },
+  {
+    "id": "amlodipine",
+    "en": "Amlodipine",
