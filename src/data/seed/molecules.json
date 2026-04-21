@@ -685,3 +685,12 @@
   {
     "id": "amlodipine",
     "en": "Amlodipine",
+    "ur": "ایملوڈیپین",
+    "tc": "heart",
+    "ik": "ccb",
+    "cls": "Calcium-channel blocker (blood pressure)",
+    "uses": {
+      "en": "High blood pressure, angina",
+      "ur": "ہائی بلڈ پریشر، انجائنا (سینے کا درد)"
+    },
+    "counsel": {
