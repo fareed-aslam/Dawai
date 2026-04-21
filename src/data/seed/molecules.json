@@ -612,3 +612,12 @@
   {
     "id": "empagliflozin",
     "en": "Empagliflozin",
+    "ur": "ایمپاگلیفلوزن",
+    "tc": "diabetes",
+    "ik": "sglt2",
+    "cls": "SGLT2 inhibitor (diabetes · heart · kidney)",
+    "uses": {
+      "en": "Type 2 diabetes; also protects the heart and kidneys",
+      "ur": "ٹائپ 2 ذیابیطس؛ دل اور گردوں کی حفاظت بھی"
+    },
+    "counsel": {
