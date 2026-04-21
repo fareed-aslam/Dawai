@@ -667,3 +667,12 @@
     "ik": "statin",
     "cls": "Statin (cholesterol)",
     "uses": {
+      "en": "High cholesterol; cardiovascular risk reduction",
+      "ur": "کولیسٹرول کی زیادتی؛ دل کی بیماری کے خطرے میں کمی"
+    },
+    "counsel": {
+      "en": "Once daily at a fixed time. Report muscle pain or weakness. It is stronger per milligram than atorvastatin — never swap mg for mg.",
+      "ur": "روز ایک بار مقررہ وقت پر۔ پٹھوں میں درد یا کمزوری ہو تو بتائیں۔ یہ اٹورواسٹیٹن سے زیادہ طاقتور ہے — ملی گرام برابر سمجھ کر نہ بدلیں۔"
+    },
+    "tags": [
+      "cholesterol",
