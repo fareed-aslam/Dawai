@@ -639,3 +639,12 @@
     "en": "Atorvastatin",
     "ur": "اٹورواسٹیٹن",
     "tc": "heart",
+    "ik": "statin",
+    "cls": "Statin (cholesterol)",
+    "uses": {
+      "en": "High cholesterol; prevention of heart attack and stroke",
+      "ur": "کولیسٹرول کی زیادتی؛ دل کے حملے اور فالج سے بچاؤ"
+    },
+    "counsel": {
+      "en": "Take at the same time each day. Report unexplained muscle pain or dark urine. Avoid large amounts of grapefruit juice.",
+      "ur": "روزانہ ایک ہی وقت پر لیں۔ بلا وجہ پٹھوں میں درد یا پیشاب گہرا ہو تو ڈاکٹر کو بتائیں۔"
