@@ -630,3 +630,12 @@
       "heart failure",
       "kidney"
     ],
+    "groups": [
+      "SGLT2"
+    ]
+  },
+  {
+    "id": "atorvastatin",
+    "en": "Atorvastatin",
+    "ur": "اٹورواسٹیٹن",
+    "tc": "heart",
