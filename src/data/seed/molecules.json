@@ -712,3 +712,13 @@
     "tc": "heart",
     "ik": "arb",
     "cls": "ARB (blood pressure)",
+    "uses": {
+      "en": "High blood pressure; kidney protection in diabetes",
+      "ur": "ہائی بلڈ پریشر؛ ذیابیطس میں گردوں کی حفاظت"
+    },
+    "counsel": {
+      "en": "Avoid potassium supplements and salt substitutes unless advised. Not safe in pregnancy. Have kidney tests as advised.",
+      "ur": "پوٹاشیم کی گولیاں اور نمک کے متبادل مشورے کے بغیر نہ لیں۔ حمل میں محفوظ نہیں۔ گردوں کے ٹیسٹ ہدایت کے مطابق کرائیں۔"
+    },
+    "tags": [
+      "blood pressure",
