@@ -905,3 +905,12 @@
       "heart failure",
       "fluid",
       "pani"
+    ],
+    "groups": [
+      "DIURETIC",
+      "LOOP"
+    ]
+  },
+  {
+    "id": "spironolactone",
+    "en": "Spironolactone",
