@@ -841,3 +841,12 @@
     "ik": "bb",
     "cls": "Beta blocker",
     "uses": {
+      "en": "Angina, after heart attack, high blood pressure, palpitations",
+      "ur": "انجائنا، دل کے حملے کے بعد، ہائی بلڈ پریشر، دھڑکن"
+    },
+    "counsel": {
+      "en": "Take with food at the same times daily. Do not stop abruptly. Cold hands and tiredness are common early on.",
+      "ur": "روزانہ ایک ہی اوقات پر کھانے کے ساتھ لیں۔ اچانک بند نہ کریں۔ ہاتھ ٹھنڈے اور تھکن شروع میں عام ہیں۔"
+    },
+    "tags": [
+      "angina",
