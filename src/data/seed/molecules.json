@@ -786,3 +786,12 @@
     "id": "lisinopril",
     "en": "Lisinopril",
     "ur": "لیسینوپرل",
+    "tc": "heart",
+    "ik": "acei",
+    "cls": "ACE inhibitor (blood pressure · heart failure)",
+    "uses": {
+      "en": "High blood pressure, heart failure, kidney protection in diabetes",
+      "ur": "ہائی بلڈ پریشر، دل کی کمزوری، ذیابیطس میں گردوں کی حفاظت"
+    },
+    "counsel": {
+      "en": "A dry tickly cough affects 1 in 10 — tell your doctor, who may switch you to an ARB. Stop and seek help for lip or tongue swelling. Not in pregnancy.",
