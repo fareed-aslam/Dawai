@@ -758,3 +758,12 @@
     ]
   },
   {
+    "id": "telmisartan",
+    "en": "Telmisartan",
+    "ur": "ٹیلمیسارٹن",
+    "tc": "heart",
+    "ik": "arb",
+    "cls": "ARB (blood pressure)",
+    "uses": {
+      "en": "High blood pressure; cardiovascular protection in high-risk patients",
+      "ur": "ہائی بلڈ پریشر؛ زیادہ خطرے والے مریضوں میں دل کی حفاظت"
