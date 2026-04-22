@@ -942,3 +942,12 @@
     "en": "Warfarin",
     "ur": "وارفرین",
     "tc": "heart",
+    "ik": "warfarin",
+    "cls": "Vitamin K antagonist anticoagulant",
+    "uses": {
+      "en": "Blood clots, atrial fibrillation, mechanical heart valves",
+      "ur": "خون کے لوتھڑے، دل کی بے ترتیب دھڑکن (AF)، مصنوعی والو"
+    },
+    "counsel": {
+      "en": "Same time every evening. Regular INR tests decide your dose. Keep green-vegetable intake steady; tell every doctor, dentist and pharmacist you take it. Never switch brands without an INR check.",
+      "ur": "ہر شام ایک ہی وقت۔ آئی این آر (INR) ٹیسٹ خوراک طے کرتا ہے۔ سبز سبزیوں کی مقدار یکساں رکھیں؛ ہر ڈاکٹر، دندان ساز اور فارماسسٹ کو بتائیں۔ INR چیک کے بغیر برانڈ نہ بدلیں۔"
