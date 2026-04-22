@@ -932,3 +932,13 @@
       "liver",
       "BP"
     ],
+    "groups": [
+      "KSPARE",
+      "DIURETIC"
+    ]
+  },
+  {
+    "id": "warfarin",
+    "en": "Warfarin",
+    "ur": "وارفرین",
+    "tc": "heart",
