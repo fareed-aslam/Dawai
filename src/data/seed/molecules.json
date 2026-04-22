@@ -914,3 +914,12 @@
   {
     "id": "spironolactone",
     "en": "Spironolactone",
+    "ur": "اسپائرونولیکٹون",
+    "tc": "heart",
+    "ik": "mra",
+    "cls": "Potassium-sparing diuretic",
+    "uses": {
+      "en": "Heart failure, liver-related fluid, resistant blood pressure",
+      "ur": "دل کی کمزوری، جگر کی وجہ سے پانی جمع ہونا، ضدی بلڈ پریشر"
+    },
+    "counsel": {
