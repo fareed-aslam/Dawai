@@ -832,3 +832,12 @@
     "groups": [
       "BB"
     ]
+  },
+  {
+    "id": "metoprolol",
+    "en": "Metoprolol",
+    "ur": "میٹوپرولول",
+    "tc": "heart",
+    "ik": "bb",
+    "cls": "Beta blocker",
+    "uses": {
