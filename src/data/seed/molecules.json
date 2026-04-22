@@ -1024,3 +1024,12 @@
     "ik": "ppi",
     "cls": "Proton-pump inhibitor",
     "uses": {
+      "en": "Acidity, heartburn, stomach ulcer, reflux",
+      "ur": "تیزابیت، سینے کی جلن، معدے کا السر، ریفلکس"
+    },
+    "counsel": {
+      "en": "Take 30–60 minutes before breakfast. Long-term use needs a review — it is not meant to be taken for years without a reason.",
+      "ur": "ناشتے سے 30 سے 60 منٹ پہلے لیں۔ لمبے عرصے کے استعمال پر ڈاکٹر سے نظرثانی ضروری ہے۔"
+    },
+    "tags": [
+      "acidity",
