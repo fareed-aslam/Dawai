@@ -859,3 +859,12 @@
     ]
   },
   {
+    "id": "hctz",
+    "en": "Hydrochlorothiazide",
+    "ur": "ہائیڈروکلوروتھایازائیڈ",
+    "tc": "heart",
+    "ik": "thiazide",
+    "cls": "Thiazide diuretic (blood pressure)",
+    "uses": {
+      "en": "High blood pressure, mild fluid retention",
+      "ur": "ہائی بلڈ پریشر، ہلکی سوجن (پانی جمع ہونا)"
