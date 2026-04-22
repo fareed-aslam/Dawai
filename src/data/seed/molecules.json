@@ -813,3 +813,12 @@
     "en": "Bisoprolol",
     "ur": "بائسوپرولول",
     "tc": "heart",
+    "ik": "bb",
+    "cls": "Beta blocker",
+    "uses": {
+      "en": "High blood pressure, heart failure, fast heart rate",
+      "ur": "ہائی بلڈ پریشر، دل کی کمزوری، تیز دھڑکن"
+    },
+    "counsel": {
+      "en": "Never stop suddenly — taper under medical advice. Tell your doctor if you have asthma or a very slow pulse.",
+      "ur": "اچانک کبھی بند نہ کریں — ڈاکٹر کے مشورے سے آہستہ کم کریں۔ دمہ یا بہت سست نبض ہو تو ڈاکٹر کو بتائیں۔"
