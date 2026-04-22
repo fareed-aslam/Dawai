@@ -887,3 +887,12 @@
   {
     "id": "furosemide",
     "en": "Furosemide",
+    "ur": "فیوروسیمائیڈ",
+    "tc": "heart",
+    "ik": "loop",
+    "cls": "Loop diuretic",
+    "uses": {
+      "en": "Fluid overload in heart, kidney or liver failure; swelling",
+      "ur": "دل، گردے یا جگر کی کمزوری میں پانی کا جمع ہونا؛ سوجن"
+    },
+    "counsel": {
