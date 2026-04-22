@@ -997,3 +997,12 @@
     "ur": "اسپرین (کم خوراک)",
     "tc": "heart",
     "ik": "antiplatelet",
+    "cls": "Antiplatelet (low dose)",
+    "uses": {
+      "en": "Prevention of heart attack and stroke in people at high risk",
+      "ur": "زیادہ خطرے والے افراد میں دل کے حملے اور فالج سے بچاؤ"
+    },
+    "counsel": {
+      "en": "Take after food. Not for children under 16. Report black stools or vomiting blood. Do not combine with ibuprofen or diclofenac without advice.",
+      "ur": "کھانے کے بعد لیں۔ 16 سال سے کم بچوں کو نہ دیں۔ کالا پاخانہ یا خون کی قے ہو تو فوراً بتائیں۔ آئبوپروفین یا ڈائیکلوفینیک کے ساتھ مشورے کے بغیر نہ لیں۔"
+    },
