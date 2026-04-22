@@ -804,3 +804,12 @@
       "kidney"
     ],
     "groups": [
+      "ACEI",
+      "RAAS"
+    ]
+  },
+  {
+    "id": "bisoprolol",
+    "en": "Bisoprolol",
+    "ur": "بائسوپرولول",
+    "tc": "heart",
