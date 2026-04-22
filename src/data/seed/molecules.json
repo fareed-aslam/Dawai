@@ -1015,3 +1015,12 @@
     "groups": [
       "ANTIPLATELET"
     ]
+  },
+  {
+    "id": "omeprazole",
+    "en": "Omeprazole",
+    "ur": "اومیپرازول",
+    "tc": "gut",
+    "ik": "ppi",
+    "cls": "Proton-pump inhibitor",
+    "uses": {
