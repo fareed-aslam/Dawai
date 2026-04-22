@@ -987,3 +987,13 @@
       "falij",
       "دل"
     ],
+    "groups": [
+      "ANTIPLATELET"
+    ]
+  },
+  {
+    "id": "aspirin",
+    "en": "Aspirin (low dose)",
+    "ur": "اسپرین (کم خوراک)",
+    "tc": "heart",
+    "ik": "antiplatelet",
