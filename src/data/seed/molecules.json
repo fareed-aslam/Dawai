@@ -777,3 +777,12 @@
       "BP",
       "hypertension"
     ],
+    "groups": [
+      "ARB",
+      "RAAS"
+    ]
+  },
+  {
+    "id": "lisinopril",
+    "en": "Lisinopril",
+    "ur": "لیسینوپرل",
