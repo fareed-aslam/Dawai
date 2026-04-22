@@ -877,3 +877,13 @@
       "blood pressure",
       "BP",
       "swelling",
+      "water retention"
+    ],
+    "groups": [
+      "DIURETIC",
+      "THIAZIDE"
+    ]
+  },
+  {
+    "id": "furosemide",
+    "en": "Furosemide",
