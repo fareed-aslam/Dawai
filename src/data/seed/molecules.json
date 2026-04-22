@@ -868,3 +868,12 @@
     "uses": {
       "en": "High blood pressure, mild fluid retention",
       "ur": "ہائی بلڈ پریشر، ہلکی سوجن (پانی جمع ہونا)"
+    },
+    "counsel": {
+      "en": "Take in the morning so you are not up at night. Eat potassium-rich food (banana, orange). Check sugar and uric acid if diabetic or gouty.",
+      "ur": "صبح لیں تاکہ رات کو پیشاب کے لیے نہ اٹھنا پڑے۔ پوٹاشیم والی غذا (کیلا، مالٹا) لیں۔ ذیابیطس یا گاؤٹ ہو تو شوگر اور یورک ایسڈ چیک کرائیں۔"
+    },
+    "tags": [
+      "blood pressure",
+      "BP",
+      "swelling",
