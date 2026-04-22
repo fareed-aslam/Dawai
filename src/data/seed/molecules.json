@@ -740,3 +740,12 @@
     "ik": "arb",
     "cls": "ARB (blood pressure · heart failure)",
     "uses": {
+      "en": "High blood pressure, heart failure, after heart attack",
+      "ur": "ہائی بلڈ پریشر، دل کی کمزوری، دل کے حملے کے بعد"
+    },
+    "counsel": {
+      "en": "Take at the same time daily. Dizziness on standing is common at first. Not in pregnancy. Avoid potassium supplements.",
+      "ur": "روزانہ ایک ہی وقت لیں۔ شروع میں کھڑے ہونے پر سر چکرانا عام ہے۔ حمل میں نہیں۔ پوٹاشیم سپلیمنٹ سے پرہیز۔"
+    },
+    "tags": [
+      "blood pressure",
