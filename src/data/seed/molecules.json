@@ -749,3 +749,12 @@
     },
     "tags": [
       "blood pressure",
+      "heart failure",
+      "BP"
+    ],
+    "groups": [
+      "ARB",
+      "RAAS"
+    ]
+  },
+  {
