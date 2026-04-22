@@ -767,3 +767,13 @@
     "uses": {
       "en": "High blood pressure; cardiovascular protection in high-risk patients",
       "ur": "ہائی بلڈ پریشر؛ زیادہ خطرے والے مریضوں میں دل کی حفاظت"
+    },
+    "counsel": {
+      "en": "Longest-acting ARB — once daily, any time. Not in pregnancy. Check potassium and kidney function as advised.",
+      "ur": "سب سے دیر اثر رکھنے والی ARB — روز ایک بار، کسی بھی وقت۔ حمل میں نہیں۔ پوٹاشیم اور گردے کے ٹیسٹ ہدایت کے مطابق۔"
+    },
+    "tags": [
+      "blood pressure",
+      "BP",
+      "hypertension"
+    ],
