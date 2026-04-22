@@ -731,3 +731,12 @@
       "ARB",
       "RAAS"
     ]
+  },
+  {
+    "id": "valsartan",
+    "en": "Valsartan",
+    "ur": "والسارٹن",
+    "tc": "heart",
+    "ik": "arb",
+    "cls": "ARB (blood pressure · heart failure)",
+    "uses": {
