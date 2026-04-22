@@ -1052,3 +1052,12 @@
     "tc": "gut",
     "ik": "ppi",
     "cls": "Proton-pump inhibitor",
+    "uses": {
+      "en": "Reflux, acidity, ulcer healing",
+      "ur": "ریفلکس، تیزابیت، السر کا علاج"
+    },
+    "counsel": {
+      "en": "Take before a meal. Esomeprazole and omeprazole are near-identical — never take both. Review long-term use.",
+      "ur": "کھانے سے پہلے لیں۔ ایسومیپرازول اور اومیپرازول تقریباً ایک ہی دوا ہیں — دونوں کبھی ایک ساتھ نہ لیں۔"
+    },
+    "tags": [
