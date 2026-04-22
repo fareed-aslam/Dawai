@@ -960,3 +960,12 @@
       "khoon patla"
     ],
     "nti": true,
+    "groups": [
+      "ANTICOAG"
+    ]
+  },
+  {
+    "id": "clopidogrel",
+    "en": "Clopidogrel",
+    "ur": "کلوپیڈوگرل",
+    "tc": "heart",
