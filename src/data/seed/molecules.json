@@ -1125,3 +1125,12 @@
     "ik": "antiemetic",
     "cls": "Antiemetic · prokinetic",
     "uses": {
+      "en": "Nausea, vomiting, bloating and slow stomach emptying",
+      "ur": "متلی، قے، پیٹ کا پھولنا"
+    },
+    "counsel": {
+      "en": "Take 15–30 minutes before meals. Lowest dose for the shortest time (max 1 week) — higher doses affect heart rhythm.",
+      "ur": "کھانے سے 15 سے 30 منٹ پہلے لیں۔ کم سے کم خوراک کم سے کم وقت (زیادہ سے زیادہ ایک ہفتہ) — زیادہ خوراک دل کی دھڑکن پر اثر کرتی ہے۔"
+    },
+    "tags": [
+      "vomiting",
