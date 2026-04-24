@@ -1079,3 +1079,12 @@
     "cls": "Proton-pump inhibitor",
     "uses": {
       "en": "Reflux, ulcer, stomach protection with NSAIDs or clopidogrel",
+      "ur": "ریفلکس، السر، درد کش یا کلوپیڈوگرل کے ساتھ معدے کی حفاظت"
+    },
+    "counsel": {
+      "en": "Once daily before breakfast. The PPI of choice alongside clopidogrel. Review after 8 weeks.",
+      "ur": "روز ایک بار ناشتے سے پہلے۔ کلوپیڈوگرل کے ساتھ یہی PPI بہتر ہے۔ 8 ہفتے بعد ڈاکٹر سے نظرثانی۔"
+    },
+    "tags": [
+      "acidity",
+      "reflux",
