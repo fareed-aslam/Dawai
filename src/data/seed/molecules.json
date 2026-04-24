@@ -1116,3 +1116,12 @@
       "gas",
       "تیزابیت"
     ]
+  },
+  {
+    "id": "domperidone",
+    "en": "Domperidone",
+    "ur": "ڈومپیریڈون",
+    "tc": "gut",
+    "ik": "antiemetic",
+    "cls": "Antiemetic · prokinetic",
+    "uses": {
