@@ -1070,3 +1070,12 @@
       "PPI"
     ]
   },
+  {
+    "id": "pantoprazole",
+    "en": "Pantoprazole",
+    "ur": "پینٹوپرازول",
+    "tc": "gut",
+    "ik": "ppi",
+    "cls": "Proton-pump inhibitor",
+    "uses": {
+      "en": "Reflux, ulcer, stomach protection with NSAIDs or clopidogrel",
