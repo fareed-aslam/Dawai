@@ -1171,3 +1171,12 @@
     ]
   },
   {
+    "id": "ondansetron",
+    "en": "Ondansetron",
+    "ur": "اونڈینسیٹرون",
+    "tc": "gut",
+    "ik": "ondansetron",
+    "cls": "5-HT3 antagonist antiemetic",
+    "uses": {
+      "en": "Vomiting from gastroenteritis, chemotherapy or surgery",
+      "ur": "گیسٹرو، کیموتھراپی یا سرجری کی قے"
