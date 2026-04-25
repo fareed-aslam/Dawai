@@ -1217,3 +1217,12 @@
       "loose motions",
       "travel diarrhoea"
     ]
+  },
+  {
+    "id": "lactulose",
+    "en": "Lactulose",
+    "ur": "لیکٹولوز",
+    "tc": "gut",
+    "ik": "laxative",
+    "cls": "Osmotic laxative",
+    "uses": {
