@@ -1180,3 +1180,12 @@
     "uses": {
       "en": "Vomiting from gastroenteritis, chemotherapy or surgery",
       "ur": "گیسٹرو، کیموتھراپی یا سرجری کی قے"
+    },
+    "counsel": {
+      "en": "Dissolvable tablets go on the tongue. Constipation and headache are common. Does not treat the cause of vomiting — rehydrate with ORS.",
+      "ur": "گھلنے والی گولی زبان پر رکھیں۔ قبض اور سر درد عام ہیں۔ قے کی وجہ کا علاج نہیں — او آر ایس سے پانی پورا کریں۔"
+    },
+    "tags": [
+      "vomiting",
+      "ulti",
+      "قے",
