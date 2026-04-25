@@ -1207,3 +1207,13 @@
       "en": "Short-term relief of non-infective adult diarrhoea",
       "ur": "بالغوں کے غیر انفیکشن والے دست میں مختصر آرام"
     },
+    "counsel": {
+      "en": "Adults only; never for children under 12 or when there is fever or blood in the stool. ORS is the real treatment. Stop after 48 hours.",
+      "ur": "صرف بالغوں کے لیے؛ 12 سال سے کم بچوں کو یا بخار یا پاخانے میں خون ہو تو کبھی نہ دیں۔ اصل علاج او آر ایس ہے۔ 48 گھنٹے بعد روک دیں۔"
+    },
+    "tags": [
+      "diarrhoea",
+      "dast",
+      "loose motions",
+      "travel diarrhoea"
+    ]
