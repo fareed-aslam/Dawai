@@ -1152,3 +1152,13 @@
     "tc": "gut",
     "ik": "antiemetic",
     "cls": "Antiemetic · prokinetic",
+    "uses": {
+      "en": "Nausea and vomiting, migraine-related sickness",
+      "ur": "متلی اور قے، درد شقیقہ کی متلی"
+    },
+    "counsel": {
+      "en": "Maximum 5 days. Stop at once for muscle spasms of the face, neck or eyes (dystonia) — more common in children and young adults.",
+      "ur": "زیادہ سے زیادہ 5 دن۔ چہرے، گردن یا آنکھوں کے پٹھے اکڑیں تو فوراً روک دیں — بچوں اور نوجوانوں میں زیادہ عام۔"
+    },
+    "tags": [
+      "vomiting",
