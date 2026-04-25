@@ -1226,3 +1226,12 @@
     "ik": "laxative",
     "cls": "Osmotic laxative",
     "uses": {
+      "en": "Constipation; hepatic encephalopathy",
+      "ur": "قبض؛ جگر کی خرابی سے ذہنی الجھن"
+    },
+    "counsel": {
+      "en": "Takes 1–2 days to work; drink plenty of water. Bloating settles with time. Safe in pregnancy and for children on advice.",
+      "ur": "اثر 1 سے 2 دن میں؛ پانی زیادہ پیئں۔ پیٹ کا پھولنا وقت کے ساتھ ٹھیک ہو جاتا ہے۔ حمل میں اور مشورے پر بچوں کے لیے محفوظ۔"
+    },
+    "tags": [
+      "constipation",
