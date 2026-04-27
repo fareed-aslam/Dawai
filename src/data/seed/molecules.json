@@ -1262,3 +1262,13 @@
       "vomiting",
       "loose motions",
       "heat stroke"
+    ]
+  },
+  {
+    "id": "cetirizine",
+    "en": "Cetirizine",
+    "ur": "سیٹریزین",
+    "tc": "allergy",
+    "ik": "antihistamine",
+    "cls": "Antihistamine (allergy)",
+    "uses": {
