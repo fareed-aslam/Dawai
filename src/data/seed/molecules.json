@@ -1327,3 +1327,12 @@
     "cls": "Antihistamine (non-drowsy)",
     "uses": {
       "en": "Seasonal allergy, chronic hives",
+      "ur": "موسمی الرجی، پرانی پتی"
+    },
+    "counsel": {
+      "en": "Take with water, not fruit juice (juice cuts absorption). Keep 2 hours away from antacids.",
+      "ur": "پانی کے ساتھ لیں، جوس کے ساتھ نہیں (جوس جذب کم کرتا ہے)۔ اینٹاسڈ سے 2 گھنٹے کا فاصلہ۔"
+    },
+    "tags": [
+      "allergy",
+      "hives",
