@@ -1317,3 +1317,13 @@
     "groups": [
       "ANTIHIST"
     ]
+  },
+  {
+    "id": "fexofenadine",
+    "en": "Fexofenadine",
+    "ur": "فیکسوفیناڈین",
+    "tc": "allergy",
+    "ik": "antihistamine",
+    "cls": "Antihistamine (non-drowsy)",
+    "uses": {
+      "en": "Seasonal allergy, chronic hives",
