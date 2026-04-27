@@ -1272,3 +1272,12 @@
     "ik": "antihistamine",
     "cls": "Antihistamine (allergy)",
     "uses": {
+      "en": "Allergic rhinitis, hives, itching, sneezing",
+      "ur": "الرجی، چھینکیں، خارش، پتی اچھلنا"
+    },
+    "counsel": {
+      "en": "Once daily; may cause drowsiness — take care driving. Avoid alcohol.",
+      "ur": "روز ایک بار؛ نیند آ سکتی ہے — گاڑی چلانے میں احتیاط کریں۔ الکحل سے پرہیز کریں۔"
+    },
+    "tags": [
+      "allergy",
