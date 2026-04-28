@@ -1501,3 +1501,12 @@
     "ik": "calcium",
     "cls": "Mineral + vitamin supplement",
     "uses": {
+      "en": "Bone health, osteoporosis prevention, pregnancy and breastfeeding",
+      "ur": "ہڈیوں کی صحت، آسٹیوپوروسس سے بچاؤ، حمل اور دودھ پلانا"
+    },
+    "counsel": {
+      "en": "Take with food; separate from iron, levothyroxine and some antibiotics by 2–4 hours. Constipation is common — drink more water.",
+      "ur": "کھانے کے ساتھ لیں؛ آئرن، تھائیرائیڈ کی دوا اور کچھ اینٹی بایوٹکس سے 2 سے 4 گھنٹے کا فاصلہ۔ قبض عام ہے — پانی زیادہ پیئں۔"
+    },
+    "tags": [
+      "bones",
