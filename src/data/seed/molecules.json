@@ -1464,3 +1464,12 @@
       "anaemia",
       "khoon ki kami",
       "خون کی کمی",
+      "iron",
+      "weakness"
+    ],
+    "groups": [
+      "IRON"
+    ]
+  },
+  {
+    "id": "folic",
