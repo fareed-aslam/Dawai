@@ -1666,3 +1666,12 @@
       "seizure",
       "nerve pain"
     ],
+    "nti": true,
+    "groups": [
+      "CYP_INDUCER",
+      "AED"
+    ]
+  },
+  {
+    "id": "valproate",
+    "en": "Sodium valproate",
