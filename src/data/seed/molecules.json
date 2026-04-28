@@ -1519,3 +1519,12 @@
     ]
   },
   {
+    "id": "vitd",
+    "en": "Vitamin D3 (cholecalciferol)",
+    "ur": "وٹامن ڈی 3",
+    "tc": "supp",
+    "ik": "vitd",
+    "cls": "Vitamin supplement",
+    "uses": {
+      "en": "Vitamin D deficiency, bone pain, rickets prevention",
+      "ur": "وٹامن ڈی کی کمی، ہڈیوں کا درد، بچوں میں ہڈیوں کی کمزوری سے بچاؤ"
