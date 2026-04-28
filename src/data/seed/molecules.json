@@ -1492,3 +1492,12 @@
       "anaemia",
       "folic"
     ]
+  },
+  {
+    "id": "calcium_d",
+    "en": "Calcium + vitamin D",
+    "ur": "کیلشیم + وٹامن ڈی",
+    "tc": "supp",
+    "ik": "calcium",
+    "cls": "Mineral + vitamin supplement",
+    "uses": {
