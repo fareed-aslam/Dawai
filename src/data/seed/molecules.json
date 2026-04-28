@@ -1372,3 +1372,13 @@
   },
   {
     "id": "montelukast",
+    "en": "Montelukast",
+    "ur": "مونٹیلوکاسٹ",
+    "tc": "allergy",
+    "ik": "ltra",
+    "cls": "Leukotriene receptor antagonist",
+    "uses": {
+      "en": "Asthma prevention, allergic rhinitis",
+      "ur": "دمہ سے بچاؤ، الرجی والا نزلہ"
+    },
+    "counsel": {
