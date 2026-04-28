@@ -1721,3 +1721,12 @@
       "goitre"
     ],
     "nti": true
+  },
+  {
+    "id": "allopurinol",
+    "en": "Allopurinol",
+    "ur": "ایلوپیورینول",
+    "tc": "other",
+    "ik": "allopurinol",
+    "cls": "Xanthine-oxidase inhibitor (gout)",
+    "uses": {
