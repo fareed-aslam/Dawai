@@ -1620,3 +1620,12 @@
   {
     "id": "pregabalin",
     "en": "Pregabalin",
+    "ur": "پریگابالن",
+    "tc": "neuro",
+    "ik": "gabapentinoid",
+    "cls": "Gabapentinoid",
+    "uses": {
+      "en": "Nerve pain (diabetic neuropathy, sciatica), anxiety, epilepsy add-on",
+      "ur": "اعصابی درد (شوگر کی نیوروپیتھی، سائیٹیکا)، بے چینی، مرگی میں اضافی"
+    },
+    "counsel": {
