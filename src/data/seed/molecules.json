@@ -1592,3 +1592,13 @@
   {
     "id": "amitriptyline",
     "en": "Amitriptyline",
+    "ur": "ایمی ٹرپٹیلین",
+    "tc": "neuro",
+    "ik": "tca",
+    "cls": "Tricyclic antidepressant",
+    "uses": {
+      "en": "Nerve pain, migraine prevention, sleep in chronic pain (low dose)",
+      "ur": "اعصابی درد، درد شقیقہ سے بچاؤ، پرانے درد میں نیند (کم خوراک)"
+    },
+    "counsel": {
+      "en": "Take at night; dry mouth and morning drowsiness are common. Dangerous in overdose — keep away from children. Caution in older adults and heart disease.",
