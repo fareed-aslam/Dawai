@@ -1565,3 +1565,12 @@
   {
     "id": "escitalopram",
     "en": "Escitalopram",
+    "ur": "ایسکیٹالوپرام",
+    "tc": "neuro",
+    "ik": "ssri",
+    "cls": "SSRI antidepressant",
+    "uses": {
+      "en": "Depression, anxiety, panic disorder",
+      "ur": "ڈپریشن، بے چینی (اینگزائٹی)، پینک"
+    },
+    "counsel": {
