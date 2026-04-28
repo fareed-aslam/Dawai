@@ -1537,3 +1537,13 @@
       "vitamin d",
       "bone pain",
       "haddi dard",
+      "weakness"
+    ]
+  },
+  {
+    "id": "zinc",
+    "en": "Zinc sulfate",
+    "ur": "زنک سلفیٹ",
+    "tc": "supp",
+    "ik": "zinc",
+    "cls": "Mineral supplement",
