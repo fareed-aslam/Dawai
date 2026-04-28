@@ -1354,3 +1354,12 @@
       "en": "Allergic reactions, itching, runny nose; night-time allergy relief",
       "ur": "الرجی کا ردعمل، خارش، ناک بہنا؛ رات کی الرجی"
     },
+    "counsel": {
+      "en": "Causes drowsiness — do not drive or give to a child to sleep. Not for children under 2. Avoid with alcohol or other sedatives.",
+      "ur": "نیند لاتی ہے — گاڑی نہ چلائیں اور بچے کو سلانے کے لیے نہ دیں۔ 2 سال سے کم بچوں کو نہیں۔ الکحل یا دیگر نیند کی دواؤں کے ساتھ نہیں۔"
+    },
+    "tags": [
+      "allergy",
+      "itching",
+      "runny nose",
+      "nazla",
