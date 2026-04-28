@@ -1730,3 +1730,12 @@
     "ik": "allopurinol",
     "cls": "Xanthine-oxidase inhibitor (gout)",
     "uses": {
+      "en": "Gout prevention, high uric acid, kidney stones",
+      "ur": "گاؤٹ سے بچاؤ، یورک ایسڈ کی زیادتی، گردے کی پتھری"
+    },
+    "counsel": {
+      "en": "Start after a gout attack has settled, not during one. Drink 2–3 litres of water a day. Stop immediately for any rash.",
+      "ur": "گاؤٹ کا حملہ ختم ہونے کے بعد شروع کریں، دوران نہیں۔ روز 2 سے 3 لیٹر پانی پیئں۔ کوئی بھی خارش ہو تو فوراً روک دیں۔"
+    },
+    "tags": [
+      "gout",
