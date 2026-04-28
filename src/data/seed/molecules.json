@@ -1391,3 +1391,12 @@
       "دمہ",
       "wheezing",
       "allergy"
+    ]
+  },
+  {
+    "id": "salbutamol",
+    "en": "Salbutamol",
+    "ur": "سالبیوٹامول",
+    "tc": "allergy",
+    "ik": "saba",
+    "cls": "Short-acting bronchodilator",
