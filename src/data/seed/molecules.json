@@ -1547,3 +1547,12 @@
     "tc": "supp",
     "ik": "zinc",
     "cls": "Mineral supplement",
+    "uses": {
+      "en": "Childhood diarrhoea (with ORS), zinc deficiency",
+      "ur": "بچوں کے دست (او آر ایس کے ساتھ)، زنک کی کمی"
+    },
+    "counsel": {
+      "en": "For diarrhoea: 20 mg daily for 10–14 days (10 mg under 6 months) alongside ORS — it shortens the illness and prevents the next one.",
+      "ur": "دست میں: 20 ملی گرام روزانہ 10 سے 14 دن (6 ماہ سے کم کو 10 ملی گرام) او آر ایس کے ساتھ — بیماری مختصر اور اگلی سے بچاؤ۔"
+    },
+    "tags": [
