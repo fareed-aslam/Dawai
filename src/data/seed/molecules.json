@@ -1712,3 +1712,12 @@
     },
     "counsel": {
       "en": "Empty stomach, 30–60 minutes before breakfast, with water only. Keep 4 hours away from iron, calcium and antacids. Do not switch brands without your doctor and a repeat TSH test.",
+      "ur": "خالی پیٹ، ناشتے سے 30 سے 60 منٹ پہلے، صرف پانی کے ساتھ۔ آئرن، کیلشیم اور تیزابیت کی دوا سے 4 گھنٹے کا فاصلہ رکھیں۔ ڈاکٹر کے مشورے اور دوبارہ TSH ٹیسٹ کے بغیر برانڈ نہ بدلیں۔"
+    },
+    "tags": [
+      "thyroid",
+      "تھائیرائیڈ",
+      "hypothyroid",
+      "goitre"
+    ],
+    "nti": true
