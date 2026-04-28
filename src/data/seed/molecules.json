@@ -1427,3 +1427,13 @@
     "tc": "allergy",
     "ik": "steroid",
     "cls": "Corticosteroid",
+    "uses": {
+      "en": "Asthma flare, severe allergy, inflammatory conditions",
+      "ur": "دمہ کا شدید حملہ، شدید الرجی، سوزش کی بیماریاں"
+    },
+    "counsel": {
+      "en": "Take in the morning with food. Short courses are safe; longer courses must be tapered, never stopped suddenly. Carries a steroid card if long term.",
+      "ur": "صبح کھانے کے ساتھ لیں۔ مختصر کورس محفوظ ہے؛ لمبا کورس آہستہ کم کریں، اچانک کبھی نہ روکیں۔ لمبے استعمال پر اسٹیرائیڈ کارڈ رکھیں۔"
+    },
+    "tags": [
+      "asthma attack",
