@@ -1400,3 +1400,12 @@
     "tc": "allergy",
     "ik": "saba",
     "cls": "Short-acting bronchodilator",
+    "uses": {
+      "en": "Asthma attack relief, wheeze, COPD",
+      "ur": "دمہ کے حملے میں فوری آرام، سانس کی گھرگھراہٹ، COPD"
+    },
+    "counsel": {
+      "en": "Reliever only — if you need it more than twice a week your asthma is not controlled; see a doctor for a preventer. Shake the inhaler; use a spacer for children.",
+      "ur": "صرف فوری آرام کے لیے — ہفتے میں دو بار سے زیادہ ضرورت ہو تو دمہ کنٹرول نہیں؛ ڈاکٹر سے بچاؤ کی دوا لیں۔ انہیلر ہلائیں؛ بچوں کے لیے اسپیسر استعمال کریں۔"
+    },
+    "tags": [
