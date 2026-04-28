@@ -1345,3 +1345,12 @@
   },
   {
     "id": "chlorpheniramine",
+    "en": "Chlorpheniramine",
+    "ur": "کلورفینرامین",
+    "tc": "allergy",
+    "ik": "antihist_sed",
+    "cls": "Sedating antihistamine",
+    "uses": {
+      "en": "Allergic reactions, itching, runny nose; night-time allergy relief",
+      "ur": "الرجی کا ردعمل، خارش، ناک بہنا؛ رات کی الرجی"
+    },
