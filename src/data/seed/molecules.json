@@ -1418,3 +1418,12 @@
     ],
     "groups": [
       "SABA"
+    ]
+  },
+  {
+    "id": "prednisolone",
+    "en": "Prednisolone",
+    "ur": "پریڈنیسولون",
+    "tc": "allergy",
+    "ik": "steroid",
+    "cls": "Corticosteroid",
