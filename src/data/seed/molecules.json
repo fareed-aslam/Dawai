@@ -1702,3 +1702,13 @@
   {
     "id": "levothyroxine",
     "en": "Levothyroxine",
+    "ur": "لیووتھائیروکسین",
+    "tc": "other",
+    "ik": "thyroid",
+    "cls": "Thyroid hormone",
+    "uses": {
+      "en": "Hypothyroidism (underactive thyroid)",
+      "ur": "تھائیرائیڈ کی کمی"
+    },
+    "counsel": {
+      "en": "Empty stomach, 30–60 minutes before breakfast, with water only. Keep 4 hours away from iron, calcium and antacids. Do not switch brands without your doctor and a repeat TSH test.",
