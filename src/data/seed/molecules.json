@@ -1446,3 +1446,12 @@
     ]
   },
   {
+    "id": "ferrous",
+    "en": "Ferrous sulfate (iron)",
+    "ur": "آئرن (فیرس سلفیٹ)",
+    "tc": "supp",
+    "ik": "iron",
+    "cls": "Iron supplement",
+    "uses": {
+      "en": "Iron-deficiency anaemia, pregnancy anaemia",
+      "ur": "خون کی کمی (آئرن کی کمی)، حمل میں خون کی کمی"
