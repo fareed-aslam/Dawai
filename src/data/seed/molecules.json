@@ -1675,3 +1675,12 @@
   {
     "id": "valproate",
     "en": "Sodium valproate",
+    "ur": "سوڈیم والپروایٹ",
+    "tc": "neuro",
+    "ik": "valproate",
+    "cls": "Anti-epileptic · mood stabiliser",
+    "uses": {
+      "en": "Epilepsy (generalised), bipolar disorder, migraine prevention",
+      "ur": "مرگی (عمومی)، بائی پولر، درد شقیقہ سے بچاؤ"
+    },
+    "counsel": {
