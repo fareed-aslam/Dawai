@@ -1611,3 +1611,12 @@
       "neend",
       "depression"
     ],
+    "groups": [
+      "TCA",
+      "SEDATING",
+      "QT"
+    ]
+  },
+  {
+    "id": "pregabalin",
+    "en": "Pregabalin",
