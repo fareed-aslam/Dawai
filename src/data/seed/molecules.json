@@ -1693,3 +1693,12 @@
       "مرگی",
       "bipolar",
       "migraine"
+    ],
+    "nti": true,
+    "groups": [
+      "AED"
+    ]
+  },
+  {
+    "id": "levothyroxine",
+    "en": "Levothyroxine",
