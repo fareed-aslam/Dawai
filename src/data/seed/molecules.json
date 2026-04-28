@@ -1473,3 +1473,12 @@
   },
   {
     "id": "folic",
+    "en": "Folic acid",
+    "ur": "فولک ایسڈ",
+    "tc": "supp",
+    "ik": "folic",
+    "cls": "Vitamin B9",
+    "uses": {
+      "en": "Before and during pregnancy to prevent spina bifida; some anaemias",
+      "ur": "حمل سے پہلے اور دوران ریڑھ کی ہڈی کے نقص سے بچاؤ؛ کچھ قسم کی خون کی کمی"
+    },
