@@ -1748,3 +1748,12 @@
     "id": "tamsulosin",
     "en": "Tamsulosin",
     "ur": "ٹیمسولوسن",
+    "tc": "other",
+    "ik": "alpha",
+    "cls": "Alpha blocker (prostate)",
+    "uses": {
+      "en": "Enlarged prostate — difficulty passing urine; helps pass small kidney stones",
+      "ur": "پروسٹیٹ کا بڑھنا — پیشاب میں رکاوٹ؛ چھوٹی پتھری نکالنے میں مدد"
+    },
+    "counsel": {
+      "en": "Take 30 minutes after the same meal daily. Dizziness on standing is common at first — rise slowly. Tell the eye surgeon before cataract surgery.",
