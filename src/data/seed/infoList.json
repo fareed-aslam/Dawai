@@ -27,3 +27,10 @@
         "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
       }
     },
+    {
+      "key": "nsaid",
+      "se": {
+        "en": "Heartburn, stomach pain, nausea; fluid retention; raised blood pressure. Stomach bleeding and kidney injury with long use or dehydration.",
+        "ur": "سینے کی جلن، پیٹ درد، متلی؛ پانی جمع ہونا؛ بلڈ پریشر بڑھنا۔ لمبے استعمال یا پانی کی کمی میں معدے سے خون اور گردوں کو نقصان۔"
+      },
+      "ci": {
