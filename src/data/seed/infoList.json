@@ -63,3 +63,11 @@
       "ci": {
         "en": "Known penicillin allergy. Tell the doctor about glandular fever or kidney disease.",
         "ur": "پینسلین کی معلوم الرجی۔ گلینڈولر فیور یا گردے کی بیماری ڈاکٹر کو بتائیں۔"
+      },
+      "preg": {
+        "en": "Widely used in pregnancy when needed; considered safe.",
+        "ur": "ضرورت پر حمل میں عام استعمال؛ محفوظ سمجھی جاتی ہے۔"
+      },
+      "lact": {
+        "en": "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
+        "ur": "تھوڑی مقدار دودھ میں جاتی ہے؛ عام خوراک پر دودھ پلانے کے ساتھ عموماً مناسب سمجھی جاتی ہے۔"
