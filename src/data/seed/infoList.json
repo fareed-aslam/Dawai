@@ -56,3 +56,10 @@
     },
     {
       "key": "penicillin",
+      "se": {
+        "en": "Diarrhoea, nausea, rash. Rare but serious allergy: hives, swelling of lips or face, wheeze — stop and seek help.",
+        "ur": "دست، متلی، خارش۔ نایاب مگر سنگین الرجی: پتی، ہونٹ یا چہرے کی سوجن، سانس میں سیٹی — روک کر فوراً مدد لیں۔"
+      },
+      "ci": {
+        "en": "Known penicillin allergy. Tell the doctor about glandular fever or kidney disease.",
+        "ur": "پینسلین کی معلوم الرجی۔ گلینڈولر فیور یا گردے کی بیماری ڈاکٹر کو بتائیں۔"
