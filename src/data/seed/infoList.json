@@ -305,3 +305,10 @@
       },
       "ci": {
         "en": "Pregnancy (especially first trimester), children under 1 year unless prescribed.",
+        "ur": "حمل (خاص طور پر پہلے تین ماہ)، ایک سال سے کم بچے جب تک نسخہ نہ ہو۔"
+      },
+      "preg": {
+        "en": "Avoid — teratogenic in animals; defer deworming until after delivery unless advised.",
+        "ur": "نہ لیں — جانوروں میں نقص پیدا کرتی ہے؛ مشورے کے بغیر ڈی ورمنگ زچگی تک ٹالیں۔"
+      },
+      "lact": {
