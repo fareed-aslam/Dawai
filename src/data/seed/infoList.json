@@ -297,3 +297,11 @@
         "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
       }
     },
+    {
+      "key": "anthelmintic",
+      "se": {
+        "en": "Mild stomach pain, headache, dizziness. Rarely raised liver enzymes with long courses.",
+        "ur": "ہلکا پیٹ درد، سر درد، سر چکرانا۔ لمبے کورس میں نایاب جگر کے انزائم بڑھنا۔"
+      },
+      "ci": {
+        "en": "Pregnancy (especially first trimester), children under 1 year unless prescribed.",
