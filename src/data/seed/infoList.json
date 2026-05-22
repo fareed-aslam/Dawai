@@ -326,3 +326,11 @@
     },
     {
       "key": "metformin",
+      "se": {
+        "en": "Nausea, diarrhoea, metallic taste — usually settle in 2 weeks; take with food. Vitamin B12 deficiency with years of use.",
+        "ur": "متلی، دست، دھاتی ذائقہ — عموماً 2 ہفتے میں ٹھیک؛ کھانے کے ساتھ لیں۔ برسوں کے استعمال میں وٹامن B12 کی کمی۔"
+      },
+      "ci": {
+        "en": "Severe kidney disease, severe dehydration or infection, heavy alcohol use; pause for contrast scans and surgery.",
+        "ur": "گردوں کی شدید بیماری، شدید پانی کی کمی یا انفیکشن، زیادہ الکحل؛ کنٹراسٹ اسکین اور سرجری پر روکیں۔"
+      },
