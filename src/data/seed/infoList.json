@@ -224,3 +224,10 @@
       },
       "ci": {
         "en": "Sulfa allergy, G6PD deficiency, severe kidney or liver disease, folate deficiency, babies under 6 weeks.",
+        "ur": "سلفا الرجی، G6PD کی کمی، گردے یا جگر کی شدید بیماری، فولیٹ کی کمی، 6 ہفتے سے کم بچے۔"
+      },
+      "preg": {
+        "en": "Avoid near term and in the first trimester (folate antagonist) unless no alternative.",
+        "ur": "آخری دنوں اور پہلے تین مہینوں میں نہ لیں جب تک متبادل نہ ہو۔"
+      },
+      "lact": {
