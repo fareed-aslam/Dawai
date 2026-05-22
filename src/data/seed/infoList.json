@@ -71,3 +71,10 @@
       "lact": {
         "en": "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
         "ur": "تھوڑی مقدار دودھ میں جاتی ہے؛ عام خوراک پر دودھ پلانے کے ساتھ عموماً مناسب سمجھی جاتی ہے۔"
+      },
+      "store": {
+        "en": "Keep the bottle tightly closed below 25 °C; write the opening date and discard after 4 weeks (reconstituted antibiotic suspensions: 7 days, fridge).",
+        "ur": "بوتل مضبوطی سے بند، 25 ڈگری سے نیچے؛ کھولنے کی تاریخ لکھیں اور 4 ہفتے بعد پھینک دیں (پانی ملا کر بنائی اینٹی بایوٹک سسپنشن: 7 دن، فریج میں)۔"
+      },
+      "missed": {
+        "en": "Take the missed dose as soon as you remember, then space the remaining doses evenly. Do not double up, and extend the course so the total number of doses is completed.",
