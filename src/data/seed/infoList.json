@@ -78,3 +78,10 @@
       },
       "missed": {
         "en": "Take the missed dose as soon as you remember, then space the remaining doses evenly. Do not double up, and extend the course so the total number of doses is completed.",
+        "ur": "یاد آتے ہی لے لیں، پھر باقی خوراکیں برابر وقفوں سے لیں۔ دوہری نہ لیں، اور کورس اتنا بڑھائیں کہ کل خوراکیں پوری ہوں۔"
+      }
+    },
+    {
+      "key": "macrolide",
+      "se": {
+        "en": "Stomach upset, diarrhoea, altered taste. Can lengthen the heart's QT interval — palpitations or fainting need urgent review.",
