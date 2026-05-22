@@ -93,3 +93,10 @@
       },
       "preg": {
         "en": "Azithromycin is generally used when needed; clarithromycin is avoided unless no alternative.",
+        "ur": "ایزیتھرومائسین ضرورت پر دی جاتی ہے؛ کلیریتھرومائسین متبادل نہ ہونے پر ہی۔"
+      },
+      "lact": {
+        "en": "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
+        "ur": "تھوڑی مقدار دودھ میں جاتی ہے؛ عام خوراک پر دودھ پلانے کے ساتھ عموماً مناسب سمجھی جاتی ہے۔"
+      },
+      "store": {
