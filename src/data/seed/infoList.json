@@ -144,3 +144,10 @@
       "ci": {
         "en": "Alcohol during and 48 h after; severe liver disease; first trimester unless essential.",
         "ur": "دوران اور 48 گھنٹے بعد الکحل؛ جگر کی شدید بیماری؛ پہلے تین مہینے جب تک ضروری نہ ہو۔"
+      },
+      "preg": {
+        "en": "Avoid in the first trimester unless essential; later use is accepted.",
+        "ur": "پہلے تین مہینوں میں ضروری نہ ہو تو نہ لیں؛ بعد میں قابلِ قبول۔"
+      },
+      "lact": {
+        "en": "Enters milk and gives it a bitter taste; a single high dose means pausing feeds for 12–24 hours.",
