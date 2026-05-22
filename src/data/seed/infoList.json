@@ -217,3 +217,10 @@
       }
     },
     {
+      "key": "sulfa",
+      "se": {
+        "en": "Nausea, rash, raised potassium. Rare severe skin reactions (Stevens–Johnson) — any blistering rash is an emergency.",
+        "ur": "متلی، خارش، پوٹاشیم بڑھنا۔ نایاب شدید جلدی ردعمل — چھالوں والی خارش ایمرجنسی ہے۔"
+      },
+      "ci": {
+        "en": "Sulfa allergy, G6PD deficiency, severe kidney or liver disease, folate deficiency, babies under 6 weeks.",
