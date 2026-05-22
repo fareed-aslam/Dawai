@@ -188,3 +188,10 @@
         "en": "Take the missed dose as soon as you remember, then space the remaining doses evenly. Do not double up, and extend the course so the total number of doses is completed.",
         "ur": "یاد آتے ہی لے لیں، پھر باقی خوراکیں برابر وقفوں سے لیں۔ دوہری نہ لیں، اور کورس اتنا بڑھائیں کہ کل خوراکیں پوری ہوں۔"
       }
+    },
+    {
+      "key": "tetracycline",
+      "se": {
+        "en": "Nausea, heartburn, severe sunburn, thrush. Permanent tooth staining in young children.",
+        "ur": "متلی، سینے کی جلن، شدید سن برن، فنگس۔ چھوٹے بچوں کے دانتوں پر مستقل داغ۔"
+      },
