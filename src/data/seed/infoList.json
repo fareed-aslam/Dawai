@@ -166,3 +166,10 @@
       "key": "cephalosporin",
       "se": {
         "en": "Diarrhoea, nausea, rash; thrush. Allergy possible, more likely if penicillin-allergic.",
+        "ur": "دست، متلی، خارش؛ فنگس۔ الرجی ممکن، پینسلین الرجی والوں میں زیادہ۔"
+      },
+      "ci": {
+        "en": "Severe (anaphylactic) penicillin allergy; severe kidney disease needs dose adjustment.",
+        "ur": "پینسلین کی شدید الرجی؛ گردوں کی شدید بیماری میں خوراک کم کرنا ضروری۔"
+      },
+      "preg": {
