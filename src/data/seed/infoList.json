@@ -348,3 +348,11 @@
       },
       "missed": {
         "en": "Skip the missed dose and take the next one with the next meal — do not double.",
+        "ur": "چھوٹی خوراک چھوڑ دیں اور اگلی کھانے کے ساتھ لیں — دوہری نہ لیں۔"
+      }
+    },
+    {
+      "key": "su",
+      "se": {
+        "en": "Low blood sugar (sweating, shaking, hunger, confusion), weight gain. Hypoglycaemia is more likely in the elderly and with missed meals.",
+        "ur": "شوگر کم ہونا (پسینہ، کپکپی، بھوک، الجھن)، وزن بڑھنا۔ معمر افراد اور کھانا چھوڑنے پر زیادہ خطرہ۔"
