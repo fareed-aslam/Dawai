@@ -85,3 +85,11 @@
       "key": "macrolide",
       "se": {
         "en": "Stomach upset, diarrhoea, altered taste. Can lengthen the heart's QT interval — palpitations or fainting need urgent review.",
+        "ur": "معدے کی خرابی، دست، ذائقہ بدلنا۔ دل کے QT وقفے کو بڑھا سکتی ہے — دھڑکن یا بے ہوشی پر فوری معائنہ۔"
+      },
+      "ci": {
+        "en": "Known heart-rhythm problems, very low potassium, severe liver disease; many interactions (statins, warfarin, carbamazepine).",
+        "ur": "دل کی دھڑکن کے مسائل، بہت کم پوٹاشیم، جگر کی شدید بیماری؛ بہت سے تعاملات (اسٹیٹن، وارفرین، کاربامازیپین)۔"
+      },
+      "preg": {
+        "en": "Azithromycin is generally used when needed; clarithromycin is avoided unless no alternative.",
