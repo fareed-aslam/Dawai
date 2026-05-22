@@ -253,3 +253,11 @@
         "en": "Poor kidney function (it will not reach the urine), G6PD deficiency, babies under 3 months.",
         "ur": "گردے کمزور (پیشاب تک نہیں پہنچتی)، G6PD کی کمی، 3 ماہ سے کم بچے۔"
       },
+      "preg": {
+        "en": "Used in pregnancy except in the last weeks before delivery.",
+        "ur": "حمل میں استعمال ہوتی ہے سوائے زچگی سے پہلے کے آخری ہفتوں کے۔"
+      },
+      "lact": {
+        "en": "Avoid if the baby is under 1 month or has G6PD deficiency.",
+        "ur": "بچہ ایک مہینے سے کم یا G6PD کی کمی ہو تو نہ لیں۔"
+      },
