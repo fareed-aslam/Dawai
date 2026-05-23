@@ -363,3 +363,10 @@
       },
       "preg": {
         "en": "Usually switched to insulin or metformin in pregnancy.",
+        "ur": "حمل میں عموماً انسولین یا میٹفارمن پر بدل دی جاتی ہے۔"
+      },
+      "lact": {
+        "en": "Passes into breast milk — ask a doctor before use and watch the baby for drowsiness or feeding problems.",
+        "ur": "دودھ میں جاتی ہے — استعمال سے پہلے ڈاکٹر سے پوچھیں اور بچے میں غنودگی یا دودھ نہ پینے پر نظر رکھیں۔"
+      },
+      "store": {
