@@ -414,3 +414,11 @@
       "ci": {
         "en": "Type 1 diabetes, severe kidney disease, recurrent genital infections; pause when unwell, fasting or before surgery.",
         "ur": "ٹائپ 1 ذیابیطس، گردوں کی شدید بیماری، بار بار فنگس؛ بیماری، روزے یا سرجری پر روکیں۔"
+      },
+      "preg": {
+        "en": "Avoid — limited data and animal kidney effects.",
+        "ur": "نہ لیں — محدود معلومات اور جانوروں میں گردوں پر اثر۔"
+      },
+      "lact": {
+        "en": "Avoid — no safety data.",
+        "ur": "نہ لیں — حفاظتی معلومات نہیں۔"
