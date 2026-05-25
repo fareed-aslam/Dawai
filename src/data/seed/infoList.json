@@ -575,3 +575,10 @@
       },
       "ci": {
         "en": "Gout, severe kidney disease, very low potassium, sulfa allergy (caution).",
+        "ur": "گاؤٹ، گردوں کی شدید بیماری، بہت کم پوٹاشیم، سلفا الرجی (احتیاط)۔"
+      },
+      "preg": {
+        "en": "Avoid — reduces placental blood flow; other drugs are preferred.",
+        "ur": "نہ لیں — بچے تک خون کم؛ دوسری دوائیں بہتر۔"
+      },
+      "lact": {
