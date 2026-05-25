@@ -517,3 +517,10 @@
       "key": "acei",
       "se": {
         "en": "Dry cough (1 in 10), dizziness, high potassium, taste change. Lip/tongue/throat swelling (angioedema) is an emergency.",
+        "ur": "خشک کھانسی (10 میں 1)، سر چکرانا، پوٹاشیم بڑھنا، ذائقہ بدلنا۔ ہونٹ/زبان/گلے کی سوجن ایمرجنسی ہے۔"
+      },
+      "ci": {
+        "en": "Pregnancy, previous angioedema, bilateral renal artery stenosis, high potassium.",
+        "ur": "حمل، پہلے اینجیو ایڈیما، دونوں گردوں کی شریانوں کی تنگی، پوٹاشیم زیادہ۔"
+      },
+      "preg": {
