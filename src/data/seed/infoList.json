@@ -495,3 +495,10 @@
       "ci": {
         "en": "Pregnancy, narrowing of both kidney arteries, high potassium, with potassium supplements or spironolactone without monitoring.",
         "ur": "حمل، دونوں گردوں کی شریانوں کی تنگی، پوٹاشیم زیادہ، نگرانی کے بغیر پوٹاشیم یا اسپائرونولیکٹون کے ساتھ۔"
+      },
+      "preg": {
+        "en": "Contraindicated — damages the baby's kidneys; stop as soon as pregnancy is known.",
+        "ur": "ممنوع — بچے کے گردوں کو نقصان؛ حمل معلوم ہوتے ہی روک دیں۔"
+      },
+      "lact": {
+        "en": "Passes into breast milk — ask a doctor before use and watch the baby for drowsiness or feeding problems.",
