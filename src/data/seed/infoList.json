@@ -436,3 +436,10 @@
       "key": "statin",
       "se": {
         "en": "Muscle aches, headache, stomach upset. Rare muscle breakdown (severe pain, dark urine) — stop and test.",
+        "ur": "پٹھوں کا درد، سر درد، معدے کی خرابی۔ نایاب پٹھوں کا ٹوٹنا (شدید درد، گہرا پیشاب) — روک کر ٹیسٹ کرائیں۔"
+      },
+      "ci": {
+        "en": "Active liver disease, pregnancy, with macrolides or azole antifungals (pause or lower dose).",
+        "ur": "جگر کی فعال بیماری، حمل، میکرولائیڈ یا ایزول اینٹی فنگل کے ساتھ (روکیں یا کم کریں)۔"
+      },
+      "preg": {
