@@ -809,3 +809,10 @@
         "en": "Take it as soon as you remember unless the next dose is due within a few hours — then skip it. Never take a double dose.",
         "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
       }
+    },
+    {
+      "key": "loperamide",
+      "se": {
+        "en": "Constipation, bloating, dizziness, dry mouth. Dangerous heart rhythms at excessive doses.",
+        "ur": "قبض، پیٹ پھولنا، سر چکرانا، منہ خشک۔ زیادہ مقدار پر خطرناک دھڑکن۔"
+      },
