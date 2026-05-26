@@ -867,3 +867,11 @@
     {
       "key": "ors",
       "se": {
+        "en": "None at the correct dilution. Too-strong solutions worsen dehydration; too-weak ones do not work.",
+        "ur": "درست مقدار پر کوئی نہیں۔ زیادہ گاڑھا محلول پانی کی کمی بڑھاتا ہے؛ پتلا کام نہیں کرتا۔"
+      },
+      "ci": {
+        "en": "Severe dehydration with shock or inability to drink needs IV fluids — go to hospital. Blood in stool or fever over 3 days needs a doctor.",
+        "ur": "شدید پانی کی کمی، شاک یا پی نہ سکنا — IV ڈرپ، ہسپتال جائیں۔ پاخانے میں خون یا 3 دن سے بخار پر ڈاکٹر۔"
+      },
+      "preg": {
