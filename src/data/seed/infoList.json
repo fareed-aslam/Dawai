@@ -787,3 +787,10 @@
       "key": "ondansetron",
       "se": {
         "en": "Headache, constipation, flushing. QT prolongation at high doses or with other QT drugs.",
+        "ur": "سر درد، قبض، چہرہ سرخ۔ بڑی خوراک یا دیگر QT دواؤں کے ساتھ QT بڑھنا۔"
+      },
+      "ci": {
+        "en": "Congenital long-QT, with apomorphine; severe liver disease (max 8 mg/day).",
+        "ur": "پیدائشی لانگ QT، اپومورفین کے ساتھ؛ جگر کی شدید بیماری (زیادہ سے زیادہ 8 ملی گرام روزانہ)۔"
+      },
+      "preg": {
