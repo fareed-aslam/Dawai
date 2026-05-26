@@ -699,3 +699,11 @@
       },
       "missed": {
         "en": "Take it as soon as you remember unless the next dose is due within a few hours — then skip it. Never take a double dose.",
+        "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
+      }
+    },
+    {
+      "key": "ppi",
+      "se": {
+        "en": "Headache, diarrhoea, constipation, bloating. Long term: low magnesium and B12, bone fractures, gut infections.",
+        "ur": "سر درد، دست، قبض، پیٹ پھولنا۔ لمبے عرصے: میگنیشیم اور B12 کم، ہڈی ٹوٹنا، آنتوں کے انفیکشن۔"
