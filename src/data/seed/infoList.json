@@ -889,3 +889,11 @@
       "missed": {
         "en": "There is no fixed schedule — give small sips after every loose stool or vomit.",
         "ur": "کوئی مقررہ شیڈول نہیں — ہر دست یا قے کے بعد تھوڑے گھونٹ دیں۔"
+      }
+    },
+    {
+      "key": "antihistamine",
+      "se": {
+        "en": "Mild drowsiness (cetirizine), dry mouth, headache, tiredness.",
+        "ur": "ہلکی غنودگی (سیٹریزین)، منہ خشک، سر درد، تھکن۔"
+      },
