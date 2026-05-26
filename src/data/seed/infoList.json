@@ -692,3 +692,10 @@
       "lact": {
         "en": "Passes into breast milk — ask a doctor before use and watch the baby for drowsiness or feeding problems.",
         "ur": "دودھ میں جاتی ہے — استعمال سے پہلے ڈاکٹر سے پوچھیں اور بچے میں غنودگی یا دودھ نہ پینے پر نظر رکھیں۔"
+      },
+      "store": {
+        "en": "Below 25–30 °C in the original pack, away from sunlight and damp; out of children's reach.",
+        "ur": "25 سے 30 ڈگری سے نیچے اصل ڈبے میں، سورج اور نمی سے دور؛ بچوں کی پہنچ سے باہر۔"
+      },
+      "missed": {
+        "en": "Take it as soon as you remember unless the next dose is due within a few hours — then skip it. Never take a double dose.",
