@@ -655,3 +655,11 @@
         "ur": "نیل پڑنا، مسوڑھوں سے خون، نکسیر۔ سنگین: کالا پاخانہ، پیشاب میں خون، شدید سر درد — ایمرجنسی۔"
       },
       "ci": {
+        "en": "Pregnancy, active bleeding, recent major surgery, uncontrolled blood pressure, inability to attend INR tests; countless drug and food interactions.",
+        "ur": "حمل، جاری خون، حالیہ بڑی سرجری، بے قابو بلڈ پریشر، INR ٹیسٹ نہ کرا سکنا؛ بے شمار دوا اور غذا کے تعاملات۔"
+      },
+      "preg": {
+        "en": "Contraindicated — causes birth defects; specialists switch to heparin injections.",
+        "ur": "ممنوع — پیدائشی نقص؛ ماہر ہیپرین انجیکشن پر بدل دیتے ہیں۔"
+      },
+      "lact": {
