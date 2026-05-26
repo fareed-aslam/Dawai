@@ -677,3 +677,11 @@
     },
     {
       "key": "antiplatelet",
+      "se": {
+        "en": "Bruising, nosebleeds, stomach irritation. Black stools or vomiting blood need urgent care.",
+        "ur": "نیل، نکسیر، معدے کی جلن۔ کالا پاخانہ یا خون کی قے پر فوری علاج۔"
+      },
+      "ci": {
+        "en": "Active bleeding, peptic ulcer, severe liver disease, bleeding disorders; aspirin not for children under 16 (Reye syndrome).",
+        "ur": "جاری خون، معدے کا السر، جگر کی شدید بیماری، خون بہنے کے مسائل؛ اسپرین 16 سال سے کم بچوں کو نہیں (رے سنڈروم)۔"
+      },
