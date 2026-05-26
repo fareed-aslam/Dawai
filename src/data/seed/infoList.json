@@ -846,3 +846,10 @@
       "ci": {
         "en": "Bowel obstruction, galactosaemia; caution in diabetes (contains sugars).",
         "ur": "آنتوں کی رکاوٹ، گیلیکٹوسیمیا؛ ذیابیطس میں احتیاط (شکر ہوتی ہے)۔"
+      },
+      "preg": {
+        "en": "Safe — the usual choice for constipation in pregnancy.",
+        "ur": "محفوظ — حمل میں قبض کی عام پسند۔"
+      },
+      "lact": {
+        "en": "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
