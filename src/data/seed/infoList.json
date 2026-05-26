@@ -765,3 +765,10 @@
       "ci": {
         "en": "Gut obstruction or bleeding, heart-rhythm disease (domperidone), epilepsy and Parkinson's (metoclopramide), children under 1 year.",
         "ur": "آنتوں کی رکاوٹ یا خون، دل کی دھڑکن کی بیماری (ڈومپیریڈون)، مرگی اور پارکنسن (میٹوکلوپرامائیڈ)، ایک سال سے کم بچے۔"
+      },
+      "preg": {
+        "en": "Metoclopramide is used for pregnancy sickness when needed; domperidone only on advice.",
+        "ur": "میٹوکلوپرامائیڈ حمل کی متلی میں ضرورت پر؛ ڈومپیریڈون صرف مشورے پر۔"
+      },
+      "lact": {
+        "en": "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
