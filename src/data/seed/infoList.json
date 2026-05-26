@@ -758,3 +758,10 @@
     },
     {
       "key": "antiemetic",
+      "se": {
+        "en": "Dry mouth, drowsiness (metoclopramide), restlessness. Movement disorders of face and neck — more in young people; heart-rhythm effects at high doses (domperidone).",
+        "ur": "منہ خشک، غنودگی (میٹوکلوپرامائیڈ)، بے چینی۔ چہرے اور گردن کی حرکت کے مسائل — نوجوانوں میں زیادہ؛ بڑی خوراک پر دل کی دھڑکن (ڈومپیریڈون)۔"
+      },
+      "ci": {
+        "en": "Gut obstruction or bleeding, heart-rhythm disease (domperidone), epilepsy and Parkinson's (metoclopramide), children under 1 year.",
+        "ur": "آنتوں کی رکاوٹ یا خون، دل کی دھڑکن کی بیماری (ڈومپیریڈون)، مرگی اور پارکنسن (میٹوکلوپرامائیڈ)، ایک سال سے کم بچے۔"
