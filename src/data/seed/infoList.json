@@ -648,3 +648,10 @@
         "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
       }
     },
+    {
+      "key": "warfarin",
+      "se": {
+        "en": "Bruising, bleeding gums, nosebleeds. Serious: black stools, blood in urine, severe headache — emergency.",
+        "ur": "نیل پڑنا، مسوڑھوں سے خون، نکسیر۔ سنگین: کالا پاخانہ، پیشاب میں خون، شدید سر درد — ایمرجنسی۔"
+      },
+      "ci": {
