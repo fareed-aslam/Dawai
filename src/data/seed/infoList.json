@@ -670,3 +670,10 @@
         "en": "Below 25–30 °C in the original pack, away from sunlight and damp; out of children's reach.",
         "ur": "25 سے 30 ڈگری سے نیچے اصل ڈبے میں، سورج اور نمی سے دور؛ بچوں کی پہنچ سے باہر۔"
       },
+      "missed": {
+        "en": "Take it the same day if you remember; never double the next day. Note it in your INR diary and tell the clinic.",
+        "ur": "اسی دن یاد آئے تو لیں؛ اگلے دن دوہری نہیں۔ INR ڈائری میں لکھیں اور کلینک کو بتائیں۔"
+      }
+    },
+    {
+      "key": "antiplatelet",
