@@ -992,3 +992,10 @@
       },
       "store": {
         "en": "Inhaler: below 30 °C, away from heat and direct sun (pressurised canister). Syrup: see liquid rules.",
+        "ur": "انہیلر: 30 ڈگری سے نیچے، گرمی اور دھوپ سے دور (پریشر والا کین)۔ سیرپ: مائع کے اصول۔"
+      },
+      "missed": {
+        "en": "Used as needed — there is no missed dose; carry it with you at all times.",
+        "ur": "ضرورت پر استعمال — کوئی چھوٹی خوراک نہیں؛ ہمیشہ ساتھ رکھیں۔"
+      }
+    },
