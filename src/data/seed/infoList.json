@@ -970,3 +970,10 @@
       "missed": {
         "en": "Take it as soon as you remember unless the next dose is due within a few hours — then skip it. Never take a double dose.",
         "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
+      }
+    },
+    {
+      "key": "saba",
+      "se": {
+        "en": "Tremor, fast heartbeat, headache, muscle cramps — more with syrup than inhaler.",
+        "ur": "کپکپی، تیز دھڑکن، سر درد، پٹھوں کی اکڑن — انہیلر سے زیادہ سیرپ میں۔"
