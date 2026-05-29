@@ -919,3 +919,10 @@
       }
     },
     {
+      "key": "antihist_sed",
+      "se": {
+        "en": "Marked drowsiness, dry mouth, blurred vision, constipation, difficulty passing urine; paradoxical excitement in children.",
+        "ur": "نمایاں غنودگی، منہ خشک، نظر دھندلی، قبض، پیشاب میں دشواری؛ بچوں میں الٹا جوش۔"
+      },
+      "ci": {
+        "en": "Children under 2, glaucoma, enlarged prostate, epilepsy; older adults (falls, confusion).",
