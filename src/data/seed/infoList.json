@@ -941,3 +941,10 @@
         "ur": "بوتل مضبوطی سے بند، 25 ڈگری سے نیچے؛ کھولنے کی تاریخ لکھیں اور 4 ہفتے بعد پھینک دیں (پانی ملا کر بنائی اینٹی بایوٹک سسپنشن: 7 دن، فریج میں)۔"
       },
       "missed": {
+        "en": "Take it as soon as you remember unless the next dose is due within a few hours — then skip it. Never take a double dose.",
+        "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
+      }
+    },
+    {
+      "key": "ltra",
+      "se": {
