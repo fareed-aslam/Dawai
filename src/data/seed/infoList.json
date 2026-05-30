@@ -1021,3 +1021,10 @@
         "en": "Below 25–30 °C in the original pack, away from sunlight and damp; out of children's reach.",
         "ur": "25 سے 30 ڈگری سے نیچے اصل ڈبے میں، سورج اور نمی سے دور؛ بچوں کی پہنچ سے باہر۔"
       },
+      "missed": {
+        "en": "Take it when remembered the same day; if a whole day was missed, carry on and tell your doctor if you are on a tapering course.",
+        "ur": "اسی دن یاد آئے تو لیں؛ پورا دن رہ گیا ہو تو جاری رکھیں اور خوراک کم کرنے والے کورس پر ہوں تو ڈاکٹر کو بتائیں۔"
+      }
+    },
+    {
+      "key": "iron",
