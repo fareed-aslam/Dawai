@@ -1116,3 +1116,10 @@
       "ci": {
         "en": "High blood calcium, sarcoidosis, some kidney stones; do not repeat mega-doses without a blood level.",
         "ur": "کیلشیم زیادہ، سارکوئڈوسس، کچھ پتھریاں؛ خون کے ٹیسٹ کے بغیر بڑی خوراک نہ دہرائیں۔"
+      },
+      "preg": {
+        "en": "Daily supplement doses are safe; mega-doses only on advice.",
+        "ur": "روزانہ کی خوراک محفوظ؛ بڑی خوراک صرف مشورے پر۔"
+      },
+      "lact": {
+        "en": "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
