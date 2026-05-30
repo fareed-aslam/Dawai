@@ -1028,3 +1028,11 @@
     },
     {
       "key": "iron",
+      "se": {
+        "en": "Constipation, black stools, nausea, stomach pain. Liquid stains teeth — use a straw.",
+        "ur": "قبض، کالا پاخانہ، متلی، پیٹ درد۔ مائع دانت داغ دار کرتا ہے — اسٹرا استعمال کریں۔"
+      },
+      "ci": {
+        "en": "Thalassaemia or other iron-overload states, anaemia not due to iron deficiency; keep away from children (fatal overdose).",
+        "ur": "تھیلیسیمیا یا آئرن کی زیادتی، آئرن کی کمی کے بغیر خون کی کمی؛ بچوں سے دور (جان لیوا زیادتی)۔"
+      },
