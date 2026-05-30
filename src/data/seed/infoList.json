@@ -1109,3 +1109,10 @@
     },
     {
       "key": "vitd",
+      "se": {
+        "en": "Rare at normal doses. Excess: nausea, thirst, constipation, confusion from high calcium.",
+        "ur": "عام خوراک پر نایاب۔ زیادتی: متلی، پیاس، قبض، کیلشیم بڑھنے سے الجھن۔"
+      },
+      "ci": {
+        "en": "High blood calcium, sarcoidosis, some kidney stones; do not repeat mega-doses without a blood level.",
+        "ur": "کیلشیم زیادہ، سارکوئڈوسس، کچھ پتھریاں؛ خون کے ٹیسٹ کے بغیر بڑی خوراک نہ دہرائیں۔"
