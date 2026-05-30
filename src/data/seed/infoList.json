@@ -1160,3 +1160,10 @@
         "en": "Take it as soon as you remember unless the next dose is due within a few hours — then skip it. Never take a double dose.",
         "ur": "یاد آتے ہی لے لیں، مگر اگلی خوراک چند گھنٹوں میں ہو تو چھوڑ دیں۔ کبھی دوہری خوراک نہ لیں۔"
       }
+    },
+    {
+      "key": "ssri",
+      "se": {
+        "en": "Nausea, headache, sleep changes, sexual side effects, sweating — many settle in 2 weeks. Rare bleeding, low sodium in the elderly.",
+        "ur": "متلی، سر درد، نیند میں تبدیلی، جنسی اثرات، پسینہ — اکثر 2 ہفتے میں ٹھیک۔ نایاب خون بہنا، معمر افراد میں سوڈیم کم۔"
+      },
