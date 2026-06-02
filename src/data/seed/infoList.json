@@ -1401,3 +1401,11 @@
     ],
     "LACT_OK": [
       "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
+      "تھوڑی مقدار دودھ میں جاتی ہے؛ عام خوراک پر دودھ پلانے کے ساتھ عموماً مناسب سمجھی جاتی ہے۔"
+    ],
+    "LACT_CAUTION": [
+      "Passes into breast milk — ask a doctor before use and watch the baby for drowsiness or feeding problems.",
+      "دودھ میں جاتی ہے — استعمال سے پہلے ڈاکٹر سے پوچھیں اور بچے میں غنودگی یا دودھ نہ پینے پر نظر رکھیں۔"
+    ]
+  }
+}
