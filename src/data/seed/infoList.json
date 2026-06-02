@@ -1394,3 +1394,10 @@
     "MISSED_ABX": [
       "Take the missed dose as soon as you remember, then space the remaining doses evenly. Do not double up, and extend the course so the total number of doses is completed.",
       "یاد آتے ہی لے لیں، پھر باقی خوراکیں برابر وقفوں سے لیں۔ دوہری نہ لیں، اور کورس اتنا بڑھائیں کہ کل خوراکیں پوری ہوں۔"
+    ],
+    "PREG_ASK": [
+      "Only when a doctor judges the benefit outweighs the risk; tell the doctor if you are or could be pregnant.",
+      "صرف جب ڈاکٹر فائدہ خطرے سے زیادہ سمجھے؛ حاملہ ہیں یا ہو سکتی ہیں تو ڈاکٹر کو بتائیں۔"
+    ],
+    "LACT_OK": [
+      "Small amounts pass into milk; generally considered compatible with breastfeeding at normal doses.",
