@@ -1262,3 +1262,11 @@
       },
       "store": {
         "en": "Below 25–30 °C in the original pack, away from sunlight and damp; out of children's reach.",
+        "ur": "25 سے 30 ڈگری سے نیچے اصل ڈبے میں، سورج اور نمی سے دور؛ بچوں کی پہنچ سے باہر۔"
+      },
+      "missed": {
+        "en": "Take it when remembered unless the next dose is near. Missed doses can trigger seizures — never run out.",
+        "ur": "یاد آتے ہی لیں جب تک اگلی قریب نہ ہو۔ چھوٹی خوراک سے دورے پڑ سکتے ہیں — دوا کبھی ختم نہ ہونے دیں۔"
+      }
+    },
+    {
