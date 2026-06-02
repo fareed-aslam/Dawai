@@ -1299,3 +1299,10 @@
     {
       "key": "thyroid",
       "se": {
+        "en": "Only if the dose is too high: palpitations, sweating, weight loss, anxiety, diarrhoea. Too low: tiredness, weight gain, feeling cold.",
+        "ur": "صرف خوراک زیادہ ہو تو: دھڑکن، پسینہ، وزن کم، بے چینی، دست۔ کم ہو تو: تھکن، وزن، سردی لگنا۔"
+      },
+      "ci": {
+        "en": "Untreated adrenal insufficiency, thyrotoxicosis; start low in heart disease and the elderly.",
+        "ur": "بے علاج ایڈرینل کمی، تھائیرائیڈ کی زیادتی؛ دل کے مریض اور معمر میں کم سے شروع۔"
+      },
