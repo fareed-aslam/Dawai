@@ -1218,3 +1218,11 @@
     {
       "key": "gabapentinoid",
       "se": {
+        "en": "Dizziness, sleepiness, blurred vision, weight gain, swollen ankles, poor concentration.",
+        "ur": "سر چکرانا، نیند، نظر دھندلی، وزن، ٹخنوں کی سوجن، توجہ کم۔"
+      },
+      "ci": {
+        "en": "Severe kidney disease needs dose reduction; history of substance misuse; with opioids (breathing depression).",
+        "ur": "گردوں کی شدید بیماری میں خوراک کم؛ نشے کی تاریخ؛ اوپیوئڈ کے ساتھ (سانس کمزور)۔"
+      },
+      "preg": {
