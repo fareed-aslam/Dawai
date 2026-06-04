@@ -34,3 +34,9 @@
   "INTERACTIONS": [
     {
       "a": [
+        "NSAID"
+      ],
+      "b": [
+        "aspirin"
+      ],
+      "sev": "high",
