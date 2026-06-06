@@ -124,3 +124,8 @@
       ],
       "b": [
         "MACROLIDE",
+        "AZOLE"
+      ],
+      "sev": "moderate",
+      "t": "Statin + macrolide antibiotic / azole antifungal",
+      "en": "They raise statin levels and the risk of muscle damage. Report muscle pain or dark urine; many doctors pause the statin during a short course.",
