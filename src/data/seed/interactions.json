@@ -98,3 +98,8 @@
         "metronidazole"
       ],
       "b": [
+        "alcohol"
+      ],
+      "sev": "high",
+      "t": "Metronidazole + alcohol",
+      "en": "Disulfiram-like reaction: flushing, pounding heart, vomiting. No alcohol during the course and for 48 hours after.",
