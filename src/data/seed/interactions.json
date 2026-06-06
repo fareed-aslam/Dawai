@@ -161,3 +161,8 @@
       ],
       "b": [
         "potassium",
+        "KSPARE"
+      ],
+      "sev": "high",
+      "t": "ACE inhibitor / ARB + potassium or spironolactone",
+      "en": "Both raise potassium; together it can climb to levels that stop the heart. Only with regular blood tests ordered by the doctor.",
