@@ -129,3 +129,9 @@
       "sev": "moderate",
       "t": "Statin + macrolide antibiotic / azole antifungal",
       "en": "They raise statin levels and the risk of muscle damage. Report muscle pain or dark urine; many doctors pause the statin during a short course.",
+      "ur": "یہ خون میں اسٹیٹن کی مقدار اور پٹھوں کے نقصان کا خطرہ بڑھاتی ہیں۔ پٹھوں میں درد یا گہرا پیشاب ہو تو بتائیں؛ اکثر ڈاکٹر مختصر کورس میں اسٹیٹن روک دیتے ہیں۔"
+    },
+    {
+      "a": [
+        "metformin"
+      ],
