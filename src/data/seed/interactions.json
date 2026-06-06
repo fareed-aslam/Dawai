@@ -108,3 +108,9 @@
     {
       "a": [
         "clopidogrel"
+      ],
+      "b": [
+        "omeprazole",
+        "esomeprazole"
+      ],
+      "sev": "moderate",
