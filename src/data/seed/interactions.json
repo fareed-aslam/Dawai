@@ -235,3 +235,8 @@
       ],
       "b": [
         "NSAID",
+        "ANTIPLATELET"
+      ],
+      "sev": "high",
+      "t": "Warfarin + NSAID / antiplatelet",
+      "en": "Bleeding risk multiplies — stomach bleeds can be fatal. Use paracetamol for pain; antiplatelets only when a cardiologist prescribes both.",
