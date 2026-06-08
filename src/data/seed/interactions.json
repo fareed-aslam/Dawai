@@ -245,3 +245,9 @@
     {
       "a": [
         "ANTICOAG"
+      ],
+      "b": [
+        "MACROLIDE",
+        "FQ",
+        "metronidazole",
+        "AZOLE",
