@@ -172,3 +172,8 @@
       "a": [
         "spironolactone"
       ],
+      "b": [
+        "cotrimoxazole"
+      ],
+      "sev": "moderate",
+      "t": "Spironolactone + co-trimoxazole",
