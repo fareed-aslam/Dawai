@@ -251,3 +251,8 @@
         "FQ",
         "metronidazole",
         "AZOLE",
+        "cotrimoxazole"
+      ],
+      "sev": "high",
+      "t": "Warfarin + antibiotic / antifungal",
+      "en": "These push the INR up within days and can cause serious bleeding. Ask for an INR check 3–5 days into the course.",
