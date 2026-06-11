@@ -266,3 +266,9 @@
         "NSAID",
         "ANTIPLATELET",
         "ANTICOAG"
+      ],
+      "sev": "moderate",
+      "t": "SSRI + NSAID / blood thinner",
+      "en": "SSRIs impair platelet function; with NSAIDs or blood thinners stomach bleeding becomes more likely. Prefer paracetamol; a PPI may be added for protection.",
+      "ur": "SSRI پلیٹلیٹ کا کام کمزور کرتی ہے؛ NSAID یا خون پتلا کرنے والی کے ساتھ معدے سے خون کا خطرہ۔ پیراسیٹامول بہتر؛ حفاظت کے لیے PPI دی جا سکتی ہے۔"
+    },
