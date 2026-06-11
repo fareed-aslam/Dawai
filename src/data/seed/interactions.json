@@ -351,3 +351,8 @@
       "a": [
         "cetirizine"
       ],
+      "b": [
+        "alcohol"
+      ],
+      "sev": "low",
+      "t": "Cetirizine + alcohol",
