@@ -409,3 +409,8 @@
       "sev": "moderate",
       "t": "Two proton-pump inhibitors",
       "en": "Omeprazole, esomeprazole and pantoprazole are the same medicine family. Taking two is duplicate therapy with no extra benefit.",
+      "ur": "اومیپرازول، ایسومیپرازول اور پینٹوپرازول ایک ہی قسم کی دوائیں ہیں۔ دو لینا دوہری خوراک ہے جس کا کوئی فائدہ نہیں۔"
+    },
+    {
+      "dup": "SU",
+      "sev": "high",
