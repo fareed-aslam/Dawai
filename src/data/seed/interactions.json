@@ -404,3 +404,8 @@
       "en": "Two NSAIDs give no extra pain relief but double the stomach, kidney and heart risk. Keep one.",
       "ur": "دو درد کش دواؤں سے درد میں زیادہ فائدہ نہیں مگر معدے، گردوں اور دل کا خطرہ دوگنا ہو جاتا ہے۔ ایک ہی رکھیں۔"
     },
+    {
+      "dup": "PPI",
+      "sev": "moderate",
+      "t": "Two proton-pump inhibitors",
+      "en": "Omeprazole, esomeprazole and pantoprazole are the same medicine family. Taking two is duplicate therapy with no extra benefit.",
