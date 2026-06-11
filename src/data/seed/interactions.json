@@ -282,3 +282,9 @@
       ],
       "sev": "high",
       "t": "Carbamazepine + clarithromycin / fluconazole",
+      "en": "They block carbamazepine breakdown; levels can double within days causing dizziness, double vision and vomiting. Needs a level check or a different antibiotic.",
+      "ur": "یہ کاربامازیپین کی تحلیل روک دیتی ہیں؛ چند دن میں مقدار دوگنی ہو کر سر چکرانا، دوہری نظر اور قے ہو سکتی ہے۔ لیول چیک یا دوسری اینٹی بایوٹک ضروری۔"
+    },
+    {
+      "a": [
+        "CYP_INDUCER"
