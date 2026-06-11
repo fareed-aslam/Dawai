@@ -288,3 +288,8 @@
     {
       "a": [
         "CYP_INDUCER"
+      ],
+      "b": [
+        "STATIN",
+        "SSRI",
+        "warfarin"
