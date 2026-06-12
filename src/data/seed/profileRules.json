@@ -160,3 +160,8 @@
         "glimepiride",
         "gliclazide"
       ]
+    },
+    "ulcer": {
+      "high": [
+        "ibuprofen",
+        "diclofenac",
