@@ -92,3 +92,8 @@
       "moderate": []
     },
     "fluoroquinolone": {
+      "high": [
+        "ciprofloxacin",
+        "levofloxacin"
+      ],
+      "moderate": []
