@@ -192,3 +192,8 @@
     },
     "diabetes": {
       "high": [],
+      "moderate": [
+        "prednisolone",
+        "hctz",
+        "bisoprolol",
+        "metoprolol",
