@@ -50,3 +50,8 @@
         "amoxicillin",
         "amoxiclav"
       ]
+    },
+    "sulfa": {
+      "high": [
+        "cotrimoxazole"
+      ],
