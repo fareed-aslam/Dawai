@@ -29,3 +29,8 @@
     "teen",
     "adult",
     "senior"
+  ],
+  "ALLERGY_MAP": {
+    "penicillin": {
+      "high": [
+        "amoxicillin",
