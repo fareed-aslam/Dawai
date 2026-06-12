@@ -76,3 +76,8 @@
     "aspirin": {
       "high": [
         "aspirin"
+      ],
+      "moderate": [
+        "ibuprofen",
+        "diclofenac",
+        "naproxen",
