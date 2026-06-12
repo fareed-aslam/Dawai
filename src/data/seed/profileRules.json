@@ -24,3 +24,8 @@
     "gout"
   ],
   "AGE_OPTS": [
+    "infant",
+    "child",
+    "teen",
+    "adult",
+    "senior"
