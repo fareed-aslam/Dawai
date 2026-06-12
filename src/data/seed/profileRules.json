@@ -87,3 +87,8 @@
     "macrolide": {
       "high": [
         "azithromycin",
+        "clarithromycin"
+      ],
+      "moderate": []
+    },
+    "fluoroquinolone": {
