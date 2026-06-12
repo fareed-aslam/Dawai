@@ -45,3 +45,8 @@
       "high": [
         "cefixime",
         "cefuroxime"
+      ],
+      "moderate": [
+        "amoxicillin",
+        "amoxiclav"
+      ]
