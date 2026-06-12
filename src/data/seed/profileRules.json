@@ -108,3 +108,8 @@
       "high": [
         "paracetamol"
       ],
+      "moderate": []
+    }
+  },
+  "COND_MAP": {
+    "asthma": {
