@@ -123,3 +123,9 @@
         "bisoprolol",
         "metoprolol"
       ]
+    },
+    "kidney": {
+      "high": [
+        "nitrofurantoin"
+      ],
+      "moderate": [
