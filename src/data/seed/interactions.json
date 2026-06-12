@@ -446,3 +446,8 @@
       "en": "Both block the same receptor; together they add side effects (movement disorders, heart rhythm) without extra relief.",
       "ur": "دونوں ایک ہی ریسیپٹر روکتی ہیں؛ مل کر ضمنی اثرات (حرکت کے مسائل، دھڑکن) بڑھتے ہیں مگر آرام زیادہ نہیں۔"
     },
+    {
+      "dup": "QT",
+      "sev": "moderate",
+      "t": "Two QT-prolonging medicines",
+      "en": "Each of these can lengthen the heart's QT interval; together the risk of a dangerous rhythm rises. Report palpitations or fainting; the doctor may choose alternatives.",
