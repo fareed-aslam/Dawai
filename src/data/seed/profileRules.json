@@ -8,3 +8,8 @@
     "macrolide",
     "fluoroquinolone",
     "metronidazole",
+    "paracetamol"
+  ],
+  "COND_OPTS": [
+    "asthma",
+    "kidney",
