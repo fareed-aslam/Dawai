@@ -39,3 +39,9 @@
       "moderate": [
         "cefixime",
         "cefuroxime"
+      ]
+    },
+    "cephalosporin": {
+      "high": [
+        "cefixime",
+        "cefuroxime"
