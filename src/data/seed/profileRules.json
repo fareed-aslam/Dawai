@@ -13,3 +13,8 @@
   "COND_OPTS": [
     "asthma",
     "kidney",
+    "liver",
+    "ulcer",
+    "heart",
+    "diabetes",
+    "epilepsy",
