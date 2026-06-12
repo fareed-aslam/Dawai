@@ -113,3 +113,8 @@
   },
   "COND_MAP": {
     "asthma": {
+      "high": [],
+      "moderate": [
+        "aspirin",
+        "ibuprofen",
+        "diclofenac",
