@@ -81,3 +81,9 @@
         "ibuprofen",
         "diclofenac",
         "naproxen",
+        "mefenamic"
+      ]
+    },
+    "macrolide": {
+      "high": [
+        "azithromycin",
