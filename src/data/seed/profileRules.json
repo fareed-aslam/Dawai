@@ -186,3 +186,9 @@
         "mefenamic",
         "domperidone",
         "amitriptyline",
+        "salbutamol",
+        "metoclopramide"
+      ]
+    },
+    "diabetes": {
+      "high": [],
