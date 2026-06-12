@@ -165,3 +165,9 @@
       "high": [
         "ibuprofen",
         "diclofenac",
+        "naproxen",
+        "mefenamic",
+        "aspirin"
+      ],
+      "moderate": [
+        "prednisolone",
