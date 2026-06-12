@@ -34,3 +34,8 @@
     "penicillin": {
       "high": [
         "amoxicillin",
+        "amoxiclav"
+      ],
+      "moderate": [
+        "cefixime",
+        "cefuroxime"
