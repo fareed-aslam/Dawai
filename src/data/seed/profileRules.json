@@ -71,3 +71,8 @@
       ],
       "moderate": [
         "aspirin"
+      ]
+    },
+    "aspirin": {
+      "high": [
+        "aspirin"
