@@ -55,3 +55,8 @@
       "high": [
         "cotrimoxazole"
       ],
+      "moderate": [
+        "furosemide",
+        "hctz",
+        "glimepiride",
+        "gliclazide"
