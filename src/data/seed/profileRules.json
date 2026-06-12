@@ -144,3 +144,9 @@
         "empagliflozin",
         "cotrimoxazole"
       ]
+    },
+    "liver": {
+      "high": [
+        "valproate"
+      ],
+      "moderate": [
