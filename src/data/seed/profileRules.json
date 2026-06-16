@@ -312,3 +312,9 @@
     "nitrofurantoin",
     "ondansetron"
   ],
+  "CHILD_AVOID": [
+    "aspirin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "doxycycline",
+    "loperamide",
