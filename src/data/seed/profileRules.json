@@ -255,3 +255,8 @@
       ]
     }
   },
+  "PREG_HIGH": [
+    "warfarin",
+    "losartan",
+    "valsartan",
+    "telmisartan",
