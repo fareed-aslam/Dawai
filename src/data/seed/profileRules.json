@@ -228,3 +228,9 @@
         "ibuprofen",
         "diclofenac",
         "naproxen",
+        "mefenamic",
+        "aspirin"
+      ],
+      "moderate": [
+        "clopidogrel",
+        "warfarin",
