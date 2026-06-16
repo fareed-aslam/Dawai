@@ -291,3 +291,9 @@
     "ondansetron",
     "allopurinol",
     "prednisolone",
+    "chlorpheniramine",
+    "clopidogrel"
+  ],
+  "LACT_LIST": [
+    "doxycycline",
+    "ciprofloxacin",
