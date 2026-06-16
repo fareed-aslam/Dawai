@@ -270,3 +270,9 @@
     "valproate",
     "albendazole",
     "empagliflozin"
+  ],
+  "PREG_MOD": [
+    "ibuprofen",
+    "diclofenac",
+    "naproxen",
+    "mefenamic",
