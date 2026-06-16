@@ -239,3 +239,8 @@
     },
     "glaucoma": {
       "high": [],
+      "moderate": [
+        "chlorpheniramine",
+        "amitriptyline",
+        "prednisolone"
+      ]
