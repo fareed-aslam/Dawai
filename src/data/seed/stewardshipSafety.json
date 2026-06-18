@@ -8,3 +8,8 @@
       "en": "Higher resistance potential; reserved for specific indications and never for self-treatment of coughs or fevers. Most fluoroquinolones, macrolides and later cephalosporins sit here.",
       "ur": "مزاحمت کا زیادہ خطرہ؛ مخصوص حالات کے لیے، کھانسی یا بخار کے خود علاج کے لیے کبھی نہیں۔ زیادہ تر فلوروکوئنولون، میکرولائیڈ اور بعد کی سیفالوسپورن یہاں ہیں۔"
     },
+    "reserve": {
+      "en": "Last-resort antibiotics for multi-drug-resistant infections, used only in hospitals. None are in this consumer dataset.",
+      "ur": "آخری سہارے کی اینٹی بایوٹکس، صرف ہسپتال میں۔ اس ڈیٹا سیٹ میں کوئی نہیں۔"
+    }
+  },
