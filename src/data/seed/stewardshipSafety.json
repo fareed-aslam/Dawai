@@ -40,3 +40,8 @@
       "q": {
         "en": "You feel better after 2 days of a 5-day antibiotic course. What should you do?",
         "ur": "5 دن کے کورس کے 2 دن بعد آپ بہتر ہیں۔ کیا کرنا چاہیے؟"
+      },
+      "opts": [
+        {
+          "en": "Stop — the infection is gone",
+          "ur": "روک دیں — انفیکشن ختم"
