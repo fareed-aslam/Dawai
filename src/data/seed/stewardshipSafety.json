@@ -61,3 +61,9 @@
       "q": {
         "en": "Which illness is an antibiotic most likely to help?",
         "ur": "کس بیماری میں اینٹی بایوٹک سب سے زیادہ مدد کرے گی؟"
+      },
+      "opts": [
+        {
+          "en": "Common cold",
+          "ur": "عام نزلہ"
+        },
