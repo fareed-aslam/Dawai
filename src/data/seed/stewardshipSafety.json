@@ -104,3 +104,8 @@
         "en": "Your neighbour has a sore throat and asks for your leftover amoxicillin. You should:",
         "ur": "پڑوسی کے گلے میں خراش ہے اور وہ آپ کی بچی اموکسی سلین مانگتا ہے۔ آپ:"
       },
+      "opts": [
+        {
+          "en": "Give it — same symptoms",
+          "ur": "دے دیں — وہی علامات"
+        },
