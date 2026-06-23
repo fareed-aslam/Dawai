@@ -146,3 +146,9 @@
         "en": "What should happen to antibiotics left over after a course?",
         "ur": "کورس کے بعد بچی اینٹی بایوٹک کا کیا کرنا چاہیے؟"
       },
+      "opts": [
+        {
+          "en": "Keep them in the cabinet for emergencies",
+          "ur": "ایمرجنسی کے لیے الماری میں رکھیں"
+        },
+        {
