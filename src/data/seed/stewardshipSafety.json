@@ -226,3 +226,9 @@
       "en": "Never use after the expiry date; return expired medicines to a pharmacy rather than the bin or drain.",
       "ur": "میعاد ختم ہونے کے بعد کبھی استعمال نہ کریں؛ پرانی دوائیں کوڑے یا نالی میں نہیں، فارمیسی کو واپس دیں۔"
     }
+  ],
+  "ABX_MSG": {
+    "en": "Finish the full course even if you feel better after two days. Stopping early leaves the strongest bacteria alive and breeds resistance that affects your whole family. Never buy antibiotics without a prescription, never take them for a cold or viral fever, and never share leftovers.",
+    "ur": "دو دن میں بہتر محسوس ہونے پر بھی پورا کورس مکمل کریں۔ ادھورا کورس سب سے مضبوط جراثیم کو زندہ چھوڑ دیتا ہے اور ایسی مزاحمت پیدا کرتا ہے جو پورے خاندان پر اثر کرتی ہے۔ نسخے کے بغیر اینٹی بایوٹک نہ خریدیں، نزلے یا وائرل بخار میں نہ لیں، اور بچی ہوئی دوا کسی کو نہ دیں۔"
+  }
+}
