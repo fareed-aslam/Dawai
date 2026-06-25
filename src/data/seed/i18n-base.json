@@ -30,3 +30,8 @@
     "stat_mol": "molecules in the seed set",
     "stat_brands": "brands with pack MRP",
     "stat_gap": "biggest price gap for the same strength",
+    "how1": "Find the molecule behind the brand",
+    "how1t": "Every brand is a wrapper around one molecule (salt). Dawai maps brands, molecules and everyday problems to the same page.",
+    "how2": "Compare price per unit",
+    "how2t": "Pack prices hide the real cost. We divide MRP by pack size and show savings only between the same strength and form.",
+    "how3": "Switch safely",
