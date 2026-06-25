@@ -79,3 +79,8 @@
     "m_cmp": "Compare",
     "m_cmp_hint": "Tick 2–3 brands to compare side by side.",
     "m_note_same": "Savings are shown only between brands of the same strength and form; \"—\" means not directly comparable.",
+    "m_nti": "Narrow therapeutic index: do not switch brands without your doctor and a follow-up blood test.",
+    "m_abx": "Antibiotic: complete the full course; never share leftovers or buy without a prescription.",
+    "m_facts": "Quick facts",
+    "m_class": "Class",
+    "m_brands": "brands",
