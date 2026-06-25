@@ -41,3 +41,8 @@
     "browse_cls": "Browse by therapeutic class",
     "welcome_h": "New here?",
     "welcome_p": "Take a one-minute tour of search, the cabinet, prescriptions and antibiotic courses.",
+    "tour_start": "Start tour",
+    "tour_skip": "Dismiss",
+    "data_badge": "Imported data as of",
+    "imported_rows": "rows",
+    "tc_pain": "Pain & fever",
