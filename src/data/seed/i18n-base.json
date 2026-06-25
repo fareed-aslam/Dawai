@@ -63,3 +63,8 @@
     "m_strength": "Strength",
     "m_form": "Form",
     "all": "All",
+    "m_ref": "Savings compared with",
+    "col_brand": "Brand",
+    "col_sf": "Strength · form",
+    "col_pack": "Pack · MRP",
+    "col_unit": "Per unit",
