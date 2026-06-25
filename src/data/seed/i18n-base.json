@@ -95,3 +95,8 @@
     "di_preg": "Pregnancy",
     "di_lact": "Breastfeeding",
     "di_store": "Storage",
+    "di_missed": "Missed a dose?",
+    "di_note": "Simplified teaching content shared by medicines of the same class — read the pack leaflet and ask a pharmacist.",
+    "m_log": "Price seen at a pharmacy",
+    "m_log_lead": "Record what you actually paid so others can see street price vs MRP.",
+    "log_price": "Pack price paid (Rs)",
