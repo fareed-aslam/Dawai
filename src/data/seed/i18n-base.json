@@ -90,3 +90,8 @@
     "m_aware": "WHO AWaRe",
     "m_imported": "imported",
     "di_title": "Drug information",
+    "di_se": "Common side effects",
+    "di_ci": "Do not use / use with caution",
+    "di_preg": "Pregnancy",
+    "di_lact": "Breastfeeding",
+    "di_store": "Storage",
