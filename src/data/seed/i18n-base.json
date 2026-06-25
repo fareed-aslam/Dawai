@@ -25,3 +25,8 @@
     "search_ph": "Search brand, molecule or problem…",
     "scan": "Scan",
     "recent": "Recent",
+    "clear": "Clear",
+    "popular": "Popular molecules",
+    "stat_mol": "molecules in the seed set",
+    "stat_brands": "brands with pack MRP",
+    "stat_gap": "biggest price gap for the same strength",
