@@ -334,3 +334,8 @@
     "r_none_cab": "Add medicines to your cabinet first.",
     "r_streak": "day streak",
     "r_week": "Adherence, last 7 days",
+    "r_notif": "Enable browser notifications",
+    "r_notif_on": "Notifications on while this tab is open",
+    "r_notif_no": "This browser does not support notifications — the checklist still works.",
+    "r_denied": "Notifications are blocked in browser settings.",
+    "r_times": "Dose times per medicine",
