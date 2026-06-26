@@ -171,3 +171,8 @@
     "f_notes": "Notes",
     "f_who": "Cabinet person",
     "f_name": "Display name",
+    "f_none": "No profiles yet. Add the people who share your cabinet so Dawai can warn about allergies and conditions when you add a medicine.",
+    "f_saved": "Profile saved",
+    "f_removed": "Profile removed",
+    "f_alerts": "Alerts for current medicines",
+    "f_no_alerts": "No profile alerts for this person.",
