@@ -144,3 +144,8 @@
     "c_clear": "Clear cabinet",
     "c_profile": "Profile alerts",
     "c_profile_none": "No profile alerts. Add allergies and conditions under Family to get them.",
+    "c_until": "course until",
+    "c_set_profile": "Set up profile",
+    "tab_cab": "Cabinet",
+    "tab_family": "Family",
+    "tab_stock": "Stock & expiry",
