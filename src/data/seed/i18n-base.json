@@ -209,3 +209,8 @@
     "cd_glaucoma": "Glaucoma",
     "cd_gout": "Gout",
     "pa_allergy_high": "{mol} belongs to the {allergy} family this person is allergic to.",
+    "pa_allergy_mod": "{mol} may cross-react with a recorded {allergy} allergy.",
+    "pa_cond_high": "{mol} is usually avoided in {cond}.",
+    "pa_cond_mod": "{mol} needs caution and a doctor's advice in {cond}.",
+    "pa_preg_high": "{mol} is not safe in pregnancy.",
+    "pa_preg_mod": "{mol} needs a doctor's decision in pregnancy.",
