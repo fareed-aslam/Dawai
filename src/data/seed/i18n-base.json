@@ -339,3 +339,8 @@
     "r_notif_no": "This browser does not support notifications — the checklist still works.",
     "r_denied": "Notifications are blocked in browser settings.",
     "r_times": "Dose times per medicine",
+    "r_taken": "taken",
+    "r_add_time": "Add",
+    "r_test": "Test",
+    "r_notif_body": "Time for your dose",
+    "r_course": "course",
