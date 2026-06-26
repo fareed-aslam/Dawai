@@ -166,3 +166,8 @@
     "f_sex_m": "Male",
     "f_preg": "Pregnant",
     "f_lact": "Breastfeeding",
+    "f_allergies": "Allergies",
+    "f_conditions": "Conditions",
+    "f_notes": "Notes",
+    "f_who": "Cabinet person",
+    "f_name": "Display name",
