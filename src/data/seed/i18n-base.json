@@ -117,3 +117,8 @@
     "sp_mrp": "MRP",
     "sp_below": "at or below MRP",
     "sp_above": "above MRP",
+    "sp_city": "By city",
+    "sp_obs": "observations",
+    "c_title": "My medicines",
+    "c_lead": "Your household cabinet: monthly cost per item, what switching to the cheapest equivalent would save, interaction warnings and profile alerts per person.",
+    "c_empty": "Your cabinet is empty. Search a medicine and press \"Add\", or load the demo household.",
