@@ -323,3 +323,8 @@
     "ax_who": "For",
     "ax_brand": "Antibiotic brand",
     "ax_days_lbl": "Course length (days)",
+    "ax_perday_lbl": "Doses per day",
+    "ax_started_ok": "Course started and added to reminders",
+    "ax_tick_hint": "Tick doses on the Reminders page; progress updates here.",
+    "ax_pct": "complete",
+    "r_title": "Reminders",
