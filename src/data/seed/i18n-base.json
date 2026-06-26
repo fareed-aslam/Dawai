@@ -274,3 +274,8 @@
     "rx_no_match": "No brand matches.",
     "rx_items_n": "items",
     "rx_delete_q": "Delete this prescription?",
+    "freq_1": "Once daily",
+    "freq_2": "Twice daily",
+    "freq_3": "Three times daily",
+    "freq_4": "Four times daily",
+    "rx_sheet": "Prescription sheet",
