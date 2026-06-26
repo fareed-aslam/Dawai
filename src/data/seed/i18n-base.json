@@ -193,3 +193,8 @@
     "al_sulfa": "Sulfa drugs",
     "al_nsaid": "NSAIDs",
     "al_aspirin": "Aspirin",
+    "al_macrolide": "Macrolides",
+    "al_fluoroquinolone": "Fluoroquinolones",
+    "al_metronidazole": "Metronidazole",
+    "al_paracetamol": "Paracetamol",
+    "cd_asthma": "Asthma",
