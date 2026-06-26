@@ -301,3 +301,8 @@
     "ax_stop_q": "Stopping early leaves the strongest bacteria alive. Only stop on a doctor's advice. Record the stop anyway?",
     "ax_stopped": "Stopped early",
     "ax_complete": "Completed",
+    "ax_incomplete": "Incomplete",
+    "ax_ongoing": "Ongoing",
+    "ax_ends": "ends",
+    "ax_started": "started",
+    "ax_aware": "WHO AWaRe category",
