@@ -133,3 +133,8 @@
     "c_cheapest": "Cheapest equivalent",
     "c_switch": "Switch",
     "c_remove": "Remove",
+    "c_extras": "Also taking / planned",
+    "c_inter": "Interaction check",
+    "c_inter_none": "No interactions found among these items. This check covers {n} common rules only — it is not a complete screen.",
+    "c_ocr": "Import prescription photo",
+    "c_same": "already the cheapest",
