@@ -263,3 +263,8 @@
     "rx_print": "Print sheet",
     "rx_cal": "Course calendar",
     "rx_ends": "ends",
+    "rx_days_left": "days left",
+    "rx_done": "finished",
+    "rx_invalid": "Add at least one medicine.",
+    "rx_saved": "Prescription saved",
+    "rx_removed": "Prescription deleted",
