@@ -350,3 +350,8 @@
     "s_score": "checks passed",
     "s_v_good": "Looks genuine. Keep the receipt and the carton.",
     "s_v_mid": "Be cautious — ask the pharmacist to show the DRAP registration and the batch on the carton.",
+    "s_v_bad": "Do not buy. Report it below.",
+    "s_report": "Report a suspicious medicine",
+    "s_med": "Medicine (brand, strength)",
+    "s_batch": "Batch / lot no.",
+    "s_pharm": "Pharmacy name",
