@@ -236,3 +236,8 @@
     "st_liquid": "Opened syrups and suspensions: discard after 4 weeks unless the label says otherwise.",
     "st_liquid_old": "opened over 4 weeks ago",
     "st_none": "Add medicines to your cabinet first.",
+    "st_saved": "Saved",
+    "st_left": "left",
+    "rx_title": "Prescriptions",
+    "rx_lead": "Digitise a paper prescription: medicines, dose, frequency and duration become a course calendar, reminders and a cost estimate.",
+    "rx_new": "New prescription",
