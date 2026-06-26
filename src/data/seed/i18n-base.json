@@ -231,3 +231,8 @@
     "st_kpi_exp": "Expired packs",
     "st_kpi_soon": "Expiring within 90 days",
     "st_kpi_refill": "Refill within 7 days",
+    "st_kpi_ok": "Packs tracked",
+    "st_dispose": "Expired medicine: return it to a pharmacy. Do not use it, bin it or flush it.",
+    "st_liquid": "Opened syrups and suspensions: discard after 4 weeks unless the label says otherwise.",
+    "st_liquid_old": "opened over 4 weeks ago",
+    "st_none": "Add medicines to your cabinet first.",
