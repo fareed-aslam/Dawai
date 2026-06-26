@@ -247,3 +247,8 @@
     "rx_dx": "Diagnosis / reason",
     "rx_for": "For",
     "rx_items": "Medicines",
+    "rx_add_item": "Add medicine",
+    "rx_find": "Find a brand…",
+    "rx_dose": "Units per dose",
+    "rx_freq": "Frequency",
+    "rx_days": "Days",
