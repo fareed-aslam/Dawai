@@ -128,3 +128,8 @@
     "c_save_s": "if every item switched to its cheapest equivalent",
     "c_items": "Items",
     "c_people": "people",
+    "c_dose": "/ day",
+    "c_month": "/ month",
+    "c_cheapest": "Cheapest equivalent",
+    "c_switch": "Switch",
+    "c_remove": "Remove",
