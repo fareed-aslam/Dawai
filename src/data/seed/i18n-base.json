@@ -296,3 +296,8 @@
     "ax_none": "No antibiotic courses yet. Send a prescription with an antibiotic to reminders, or start a course here.",
     "ax_new": "Start a course",
     "ax_progress": "doses taken",
+    "ax_due": "due today",
+    "ax_stop": "Stop early",
+    "ax_stop_q": "Stopping early leaves the strongest bacteria alive. Only stop on a doctor's advice. Record the stop anyway?",
+    "ax_stopped": "Stopped early",
+    "ax_complete": "Completed",
