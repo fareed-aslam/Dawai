@@ -198,3 +198,8 @@
     "al_metronidazole": "Metronidazole",
     "al_paracetamol": "Paracetamol",
     "cd_asthma": "Asthma",
+    "cd_kidney": "Kidney disease",
+    "cd_liver": "Liver disease",
+    "cd_ulcer": "Stomach ulcer / GI bleed",
+    "cd_heart": "Heart failure / heart disease",
+    "cd_diabetes": "Diabetes",
