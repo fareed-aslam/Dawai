@@ -106,3 +106,8 @@
     "log_recent": "Recent observations",
     "log_none": "No observations yet for this molecule.",
     "log_saved": "Observation saved on this device",
+    "log_invalid": "Enter the brand and a valid price.",
+    "nearby": "Nearby pharmacies",
+    "seen_avg": "avg",
+    "seen_vs": "vs MRP",
+    "no_rows": "No brands match these filters.",
