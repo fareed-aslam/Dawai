@@ -258,3 +258,8 @@
     "rx_cost": "Estimated cost",
     "rx_cost_cheap": "With cheapest equivalents",
     "rx_saving": "possible saving",
+    "rx_send": "Send to reminders",
+    "rx_sent": "In reminders",
+    "rx_print": "Print sheet",
+    "rx_cal": "Course calendar",
+    "rx_ends": "ends",
