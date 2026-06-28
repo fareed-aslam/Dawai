@@ -399,3 +399,8 @@
     "set_csv_preview": "Preview",
     "set_csv_apply": "Apply import",
     "set_csv_sample": "Download sample CSV",
+    "set_csv_remove": "Remove imported rows",
+    "set_csv_ok": "rows valid",
+    "set_csv_bad": "rows rejected",
+    "set_csv_applied": "Imported rows added to the dataset",
+    "set_csv_none": "Paste or choose a CSV first.",
