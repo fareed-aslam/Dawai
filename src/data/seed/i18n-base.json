@@ -388,3 +388,8 @@
     "set_reset_q": "Delete all Dawai data on this device?",
     "set_storage": "Storage used",
     "set_keys": "Keyboard shortcuts",
+    "set_tour": "Guided tour",
+    "set_tour_s": "Replay the five-step introduction.",
+    "set_replay": "Replay",
+    "set_data": "Dataset",
+    "set_drap": "Import a DRAP-style price list (CSV)",
