@@ -442,3 +442,8 @@
     "in_inter": "High-severity interaction for {who}",
     "in_inter_b": "Open My medicines to read the advice.",
     "in_welcome": "Welcome to Dawai",
+    "in_welcome_b": "Search a brand to see cheaper equivalents, then build your household cabinet.",
+    "in_rx": "Prescription saved for {who}",
+    "in_rx_b": "Open Prescriptions to send it to reminders.",
+    "tour_title": "Welcome to Dawai",
+    "tour_next": "Next",
