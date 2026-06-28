@@ -366,3 +366,8 @@
     "s_abx": "Finish your antibiotics",
     "set_title": "Settings & data",
     "set_lang": "Language",
+    "set_lang_s": "Interface language; patient-facing text always shows both.",
+    "set_text": "Text size",
+    "set_text_n": "Normal",
+    "set_text_l": "Large",
+    "set_motion": "Motion",
