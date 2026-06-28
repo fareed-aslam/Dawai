@@ -404,3 +404,8 @@
     "set_csv_bad": "rows rejected",
     "set_csv_applied": "Imported rows added to the dataset",
     "set_csv_none": "Paste or choose a CSV first.",
+    "set_csv_row": "Row",
+    "set_csv_err_mol": "unknown molecule",
+    "set_csv_err_form": "unknown form",
+    "set_csv_err_num": "units and MRP must be positive numbers",
+    "set_csv_err_cols": "missing required columns",
