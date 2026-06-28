@@ -426,3 +426,8 @@
     "sh_lang": "Toggle language",
     "sh_go_keys": "s search · m medicines · p prescriptions · r reminders · f safety · t settings",
     "in_title": "Notifications",
+    "in_none": "Nothing to show. Alerts about expiry, refills, antibiotic courses and interactions will appear here.",
+    "in_read_all": "Mark all read",
+    "in_clear": "Clear",
+    "in_expired": "{name} has expired",
+    "in_expired_b": "Return it to a pharmacy and remove it from the cabinet.",
