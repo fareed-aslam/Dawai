@@ -453,3 +453,8 @@
     "tour1_h": "Search by brand, molecule or problem",
     "tour1_p": "Type Panadol, metformin or \"bukhar\". Every interchangeable brand appears sorted by price per tablet with savings against the originator.",
     "tour2_h": "Build a household cabinet",
+    "tour2_p": "Add medicines per person. See monthly cost, the cheapest equivalent, interaction warnings and alerts from each family profile.",
+    "tour3_h": "Digitise prescriptions",
+    "tour3_p": "Enter dose, frequency and days. Dawai draws the course calendar, estimates the cost and sends reminders to your checklist.",
+    "tour4_h": "Finish antibiotics",
+    "tour4_p": "Every antibiotic course is tracked to the last dose, with WHO AWaRe categories and a resistance quiz.",
