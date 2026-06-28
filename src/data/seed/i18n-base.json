@@ -431,3 +431,8 @@
     "in_clear": "Clear",
     "in_expired": "{name} has expired",
     "in_expired_b": "Return it to a pharmacy and remove it from the cabinet.",
+    "in_soon": "{name} expires within 30 days",
+    "in_soon_b": "Use it up or plan a replacement pack.",
+    "in_refill": "{name} runs out in {n} days",
+    "in_refill_b": "Buy the next pack — the cheapest equivalent is {alt}.",
+    "in_abx_end": "Antibiotic course of {name} ends today",
