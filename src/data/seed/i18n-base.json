@@ -464,3 +464,8 @@
     "sc_lead": "Point the camera at the EAN-13 barcode on the carton. Codes are matched against an illustrative GTIN table plus codes you have linked yourself.",
     "sc_unsupported": "This browser has no BarcodeDetector — type the digits printed under the barcode instead.",
     "sc_cam_fail": "Camera unavailable. Type the digits instead.",
+    "sc_manual": "Barcode digits",
+    "sc_lookup": "Look up",
+    "sc_found": "Found",
+    "sc_unknown": "Unknown code. Link it to a brand so the next scan is instant.",
+    "sc_link": "Save link",
