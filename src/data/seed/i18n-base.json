@@ -377,3 +377,8 @@
     "set_demo": "Demo data",
     "set_demo_s": "Loads a three-person household, a prescription and an antibiotic course so every screen has content.",
     "set_demo_load": "Load demo",
+    "set_demo_clear": "Clear demo",
+    "set_export": "Export everything",
+    "set_export_s": "Download a JSON backup of your cabinet, family, prescriptions, courses, price logs and settings.",
+    "set_export_b": "Download JSON",
+    "set_import": "Import backup",
