@@ -415,3 +415,8 @@
     "set_asof": "Data as of",
     "set_import_ok": "Backup restored",
     "set_import_bad": "That file is not a Dawai backup.",
+    "set_exported": "Backup downloaded",
+    "set_reset_done": "All data removed",
+    "set_notif": "Notifications",
+    "set_notif_s": "Browser notifications are managed on the Reminders page; in-app alerts appear under the bell icon.",
+    "sh_search": "Focus search",
