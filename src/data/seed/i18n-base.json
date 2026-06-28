@@ -469,3 +469,8 @@
     "sc_found": "Found",
     "sc_unknown": "Unknown code. Link it to a brand so the next scan is instant.",
     "sc_link": "Save link",
+    "sc_linked": "Barcode linked to",
+    "sc_invalid": "Enter 8 to 14 digits.",
+    "sc_scanning": "Scanning…",
+    "sc_stop": "Stop camera",
+    "ab_title": "About Dawai",
