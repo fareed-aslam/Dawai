@@ -491,3 +491,8 @@
     "a_qty": "Units in hand (optional)",
     "a_alerts": "Profile alerts for this person",
     "save": "Save",
+    "cancel": "Cancel",
+    "added": "Added to my medicines",
+    "removed": "Removed",
+    "not_impl": "Not implemented yet — student extension",
+    "close": "Close",
