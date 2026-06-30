@@ -502,3 +502,8 @@
     "u_suspension": "5 ml",
     "u_sachet": "sachet",
     "u_inhaler": "puff",
+    "u_drops": "ml",
+    "f_tablet": "Tablet",
+    "f_capsule": "Capsule",
+    "f_syrup": "Syrup",
+    "f_suspension": "Suspension",
