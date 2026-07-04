@@ -827,3 +827,8 @@
     "ax_ongoing": "جاری",
     "ax_ends": "ختم",
     "ax_started": "شروع",
+    "ax_aware": "ڈبلیو ایچ او AWaRe درجہ",
+    "ax_aware_lead": "ڈبلیو ایچ او اینٹی بایوٹکس کو احتیاط کے درجے سے تقسیم کرتا ہے۔ Access پہلی ترجیح ہیں؛ Watch میں مزاحمت کا خطرہ زیادہ ہے اور یہ مخصوص حالات کے لیے رکھی جاتی ہیں۔",
+    "aware_access": "Access",
+    "aware_watch": "Watch",
+    "aware_reserve": "Reserve",
