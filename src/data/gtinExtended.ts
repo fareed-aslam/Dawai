@@ -18,3 +18,8 @@ export const GTIN_EXTENDED: Record<string, string> = {
   '8964000410031': 'jardiance-10-mg-tablet',
   '8964000510028': 'lipiget-20-mg-tablet',
   '8964000610022': 'eziday-50-mg-tablet',
+  '8964000610039': 'concor-5-mg-tablet',
+  '8964000710026': 'nexum-40-mg-capsule',
+  '8964000710033': 'motilium-10-mg-tablet',
+  '8964000810020': 'azitma-500-mg-tablet',
+  '8964000810037': 'klaricid-500-mg-tablet',
