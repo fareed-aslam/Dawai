@@ -13,3 +13,8 @@ export const GTIN_EXTENDED: Record<string, string> = {
   '8964000210040': 'ponstan-250-mg-tablet',
   '8964000310037': 'calamox-625-mg-tablet',
   '8964000310044': 'ciproxin-500-mg-tablet',
+  '8964000310051': 'flagyl-400-mg-tablet',
+  '8964000410024': 'getformin-500-mg-tablet',
+  '8964000410031': 'jardiance-10-mg-tablet',
+  '8964000510028': 'lipiget-20-mg-tablet',
+  '8964000610022': 'eziday-50-mg-tablet',
