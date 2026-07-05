@@ -23,3 +23,7 @@ export const GTIN_EXTENDED: Record<string, string> = {
   '8964000710033': 'motilium-10-mg-tablet',
   '8964000810020': 'azitma-500-mg-tablet',
   '8964000810037': 'klaricid-500-mg-tablet',
+  '8964000910024': 'zyrtec-10-mg-tablet',
+  '8964000910031': 'montika-10-mg-tablet',
+  '8964001010027': 'sunny-d-200000-iu-capsule',
+};
