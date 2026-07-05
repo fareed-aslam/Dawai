@@ -919,3 +919,8 @@
     "set_csv_ph": "molecule,brand,manufacturer,strength,form,units,pack,mrp\nparacetamol,Disprol,Reckitt,500 mg,tablet,100,100 tabs,390",
     "set_csv_file": "CSV فائل منتخب کریں",
     "set_csv_preview": "پیش منظر",
+    "set_csv_apply": "درآمد لاگو کریں",
+    "set_csv_sample": "نمونہ CSV ڈاؤن لوڈ",
+    "set_csv_remove": "درآمد شدہ قطاریں ہٹائیں",
+    "set_csv_ok": "قطاریں درست",
+    "set_csv_bad": "قطاریں مسترد",
