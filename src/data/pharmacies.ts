@@ -8,3 +8,9 @@ export const PHARMACIES: PharmacyLocation[] = [
   // Lahore
   {
     id: 'servaid-lhr-gulberg',
+    name: 'Servaid Pharmacy',
+    city: 'Lahore',
+    address: 'Main Boulevard, Gulberg III, Lahore',
+    lat: 31.5105,
+    lng: 74.3492,
+    hours: '24 Hours',
