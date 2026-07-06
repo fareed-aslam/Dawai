@@ -14,3 +14,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     lat: 31.5105,
     lng: 74.3492,
     hours: '24 Hours',
+    phone: '042-111-737-824',
+    verified24h: true,
+  },
+  {
+    id: 'fazaldin-lhr-mall',
