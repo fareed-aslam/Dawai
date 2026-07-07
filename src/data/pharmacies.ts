@@ -40,3 +40,9 @@ export const PHARMACIES: PharmacyLocation[] = [
   },
   // Islamabad
   {
+    id: 'dwatson-isb-f6',
+    name: 'D. Watson',
+    city: 'Islamabad',
+    address: 'Super Market, F-6 Markaz, Islamabad',
+    lat: 33.7297,
+    lng: 73.0752,
