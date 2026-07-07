@@ -35,3 +35,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     lat: 31.4728,
     lng: 74.3765,
     hours: '24 Hours',
+    phone: '042-3574-2211',
+    verified24h: true,
+  },
+  // Islamabad
+  {
