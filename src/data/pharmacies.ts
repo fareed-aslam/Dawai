@@ -30,3 +30,8 @@ export const PHARMACIES: PharmacyLocation[] = [
   {
     id: 'clinix-lhr-dha',
     name: 'Clinix Pharmacy',
+    city: 'Lahore',
+    address: 'Y-Block Commercial, DHA Phase 3, Lahore',
+    lat: 31.4728,
+    lng: 74.3765,
+    hours: '24 Hours',
