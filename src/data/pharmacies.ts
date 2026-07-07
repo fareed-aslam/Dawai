@@ -19,3 +19,8 @@ export const PHARMACIES: PharmacyLocation[] = [
   },
   {
     id: 'fazaldin-lhr-mall',
+    name: 'Fazal Din',
+    city: 'Lahore',
+    address: 'Mall Road, near Charing Cross, Lahore',
+    lat: 31.5582,
+    lng: 74.3264,
