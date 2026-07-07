@@ -24,3 +24,9 @@ export const PHARMACIES: PharmacyLocation[] = [
     address: 'Mall Road, near Charing Cross, Lahore',
     lat: 31.5582,
     lng: 74.3264,
+    hours: '08:00 – 23:30',
+    phone: '042-3636-1020',
+  },
+  {
+    id: 'clinix-lhr-dha',
+    name: 'Clinix Pharmacy',
