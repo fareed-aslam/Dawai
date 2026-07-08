@@ -67,3 +67,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     city: 'Rawalpindi',
     address: 'Bank Road, Saddar, Rawalpindi',
     lat: 33.5973,
+    lng: 73.0518,
+    hours: '08:30 – 23:30',
+    phone: '051-556-4812',
+  },
+  // Karachi
