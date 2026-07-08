@@ -72,3 +72,9 @@ export const PHARMACIES: PharmacyLocation[] = [
     phone: '051-556-4812',
   },
   // Karachi
+  {
+    id: 'time-medicos-khi',
+    name: 'Time Medicos',
+    city: 'Karachi',
+    address: 'Stadium Road, near Aga Khan Hospital, Karachi',
+    lat: 24.8921,
