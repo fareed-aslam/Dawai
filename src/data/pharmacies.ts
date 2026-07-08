@@ -56,3 +56,9 @@ export const PHARMACIES: PharmacyLocation[] = [
     address: 'Jinnah Avenue, Blue Area, Islamabad',
     lat: 33.7114,
     lng: 73.0631,
+    hours: '24 Hours',
+    phone: '051-227-6001',
+    verified24h: true,
+  },
+  // Rawalpindi
+  {
