@@ -62,3 +62,8 @@ export const PHARMACIES: PharmacyLocation[] = [
   },
   // Rawalpindi
   {
+    id: 'shaheen-rwp-saddar',
+    name: 'Shaheen Chemist',
+    city: 'Rawalpindi',
+    address: 'Bank Road, Saddar, Rawalpindi',
+    lat: 33.5973,
