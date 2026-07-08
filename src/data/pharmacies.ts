@@ -46,3 +46,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     address: 'Super Market, F-6 Markaz, Islamabad',
     lat: 33.7297,
     lng: 73.0752,
+    hours: '09:00 – 23:00',
+    phone: '051-282-7001',
+  },
+  {
+    id: 'dwatson-isb-blue',
