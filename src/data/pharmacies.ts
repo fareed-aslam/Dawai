@@ -88,3 +88,9 @@ export const PHARMACIES: PharmacyLocation[] = [
     name: 'Clinix',
     city: 'Karachi',
     address: 'Block 4, Clifton, Karachi',
+    lat: 24.8138,
+    lng: 67.0305,
+    hours: '09:00 – 23:00',
+    phone: '021-3583-4012',
+  },
+  {
