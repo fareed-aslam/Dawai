@@ -78,3 +78,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     city: 'Karachi',
     address: 'Stadium Road, near Aga Khan Hospital, Karachi',
     lat: 24.8921,
+    lng: 67.0747,
+    hours: '24 Hours',
+    phone: '021-3493-2278',
+    verified24h: true,
+  },
