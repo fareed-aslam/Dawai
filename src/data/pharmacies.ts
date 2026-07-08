@@ -83,3 +83,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     phone: '021-3493-2278',
     verified24h: true,
   },
+  {
+    id: 'clinix-khi-clifton',
+    name: 'Clinix',
+    city: 'Karachi',
+    address: 'Block 4, Clifton, Karachi',
