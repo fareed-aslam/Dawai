@@ -94,3 +94,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     phone: '021-3583-4012',
   },
   {
+    id: 'dvago-khi-pechs',
+    name: 'DVAGO Pharmacy',
+    city: 'Karachi',
+    address: 'Tariq Road, PECHS Block 2, Karachi',
+    lat: 24.8719,
