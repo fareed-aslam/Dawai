@@ -51,3 +51,8 @@ export const PHARMACIES: PharmacyLocation[] = [
   },
   {
     id: 'dwatson-isb-blue',
+    name: 'D. Watson Blue Area',
+    city: 'Islamabad',
+    address: 'Jinnah Avenue, Blue Area, Islamabad',
+    lat: 33.7114,
+    lng: 73.0631,
