@@ -99,3 +99,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     city: 'Karachi',
     address: 'Tariq Road, PECHS Block 2, Karachi',
     lat: 24.8719,
+    lng: 67.0593,
+    hours: '24 Hours',
+    phone: '021-111-138-246',
+    verified24h: true,
+  },
