@@ -110,3 +110,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     name: 'Medicare Pharmacy',
     city: 'Peshawar',
     address: 'University Road, near KTH, Peshawar',
+    lat: 34.0007,
+    lng: 71.4918,
+    hours: '24 Hours',
+    phone: '091-584-2190',
+    verified24h: true,
