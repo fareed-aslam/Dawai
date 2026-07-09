@@ -104,3 +104,9 @@ export const PHARMACIES: PharmacyLocation[] = [
     phone: '021-111-138-246',
     verified24h: true,
   },
+  // Peshawar
+  {
+    id: 'medicare-psh-univ',
+    name: 'Medicare Pharmacy',
+    city: 'Peshawar',
+    address: 'University Road, near KTH, Peshawar',
