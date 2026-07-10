@@ -163,3 +163,8 @@ export const PHARMACIES: PharmacyLocation[] = [
   },
 ];
 
+export const CITY_CENTERS: Record<string, { lat: number; lng: number; zoom: number }> = {
+  Pakistan: { lat: 30.3753, lng: 69.3451, zoom: 5 },
+  Lahore: { lat: 31.5204, lng: 74.3587, zoom: 12 },
+  Karachi: { lat: 24.8607, lng: 67.0011, zoom: 12 },
+  Islamabad: { lat: 33.7077, lng: 73.0498, zoom: 12 },
