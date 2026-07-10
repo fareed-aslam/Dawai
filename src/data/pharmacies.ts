@@ -142,3 +142,8 @@ export const PHARMACIES: PharmacyLocation[] = [
   // Hyderabad
   {
     id: 'tabba-hyd',
+    name: 'Sindh Medical Store',
+    city: 'Hyderabad',
+    address: 'Autobhan Road, Latifabad, Hyderabad',
+    lat: 25.3792,
+    lng: 68.3474,
