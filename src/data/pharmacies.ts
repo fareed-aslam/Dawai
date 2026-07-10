@@ -174,3 +174,8 @@ export const CITY_CENTERS: Record<string, { lat: number; lng: number; zoom: numb
   Multan: { lat: 30.1978, lng: 71.4697, zoom: 12 },
   Hyderabad: { lat: 25.396, lng: 68.3578, zoom: 12 },
   Quetta: { lat: 30.1798, lng: 66.975, zoom: 12 },
+};
+
+/** Haversine distance in km */
+export function distanceKm(lat1: number, lng1: number, lat2: number, lng2: number): number {
+  const R = 6371;
