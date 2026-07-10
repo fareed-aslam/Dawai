@@ -131,3 +131,8 @@ export const PHARMACIES: PharmacyLocation[] = [
   {
     id: 'shifa-mux',
     name: 'Shifa Pharmacy',
+    city: 'Multan',
+    address: 'Nishtar Road, near Nishtar Hospital, Multan',
+    lat: 30.2007,
+    lng: 71.4457,
+    hours: '24 Hours',
