@@ -190,3 +190,8 @@ export function distanceKm(lat1: number, lng1: number, lat2: number, lng2: numbe
 }
 
 export function matchPharmacyLocation(pharmacyName: string, city: string): PharmacyLocation | undefined {
+  const n = pharmacyName.trim().toLowerCase();
+  const c = city.trim().toLowerCase();
+  const exact = PHARMACIES.find(
+    p => p.name.toLowerCase() === n && (!c || p.city.toLowerCase() === c)
+  );
