@@ -115,3 +115,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     hours: '24 Hours',
     phone: '091-584-2190',
     verified24h: true,
+  },
+  // Faisalabad
+  {
+    id: 'alkhidmat-fsd',
+    name: 'Al-Khidmat Pharmacy',
