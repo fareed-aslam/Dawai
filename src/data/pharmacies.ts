@@ -152,3 +152,9 @@ export const PHARMACIES: PharmacyLocation[] = [
   },
   // Quetta
   {
+    id: 'bolan-qta',
+    name: 'Bolan Chemist',
+    city: 'Quetta',
+    address: 'Jinnah Road, Quetta',
+    lat: 30.1945,
+    lng: 67.0117,
