@@ -136,3 +136,9 @@ export const PHARMACIES: PharmacyLocation[] = [
     lat: 30.2007,
     lng: 71.4457,
     hours: '24 Hours',
+    phone: '061-454-1122',
+    verified24h: true,
+  },
+  // Hyderabad
+  {
+    id: 'tabba-hyd',
