@@ -195,3 +195,8 @@ export function matchPharmacyLocation(pharmacyName: string, city: string): Pharm
   const exact = PHARMACIES.find(
     p => p.name.toLowerCase() === n && (!c || p.city.toLowerCase() === c)
   );
+  if (exact) return exact;
+  const partial = PHARMACIES.find(
+    p => (p.name.toLowerCase().includes(n) || n.includes(p.name.toLowerCase())) && (!c || p.city.toLowerCase() === c)
+  );
+  if (partial) return partial;
