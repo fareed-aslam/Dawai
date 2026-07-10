@@ -120,3 +120,9 @@ export const PHARMACIES: PharmacyLocation[] = [
   {
     id: 'alkhidmat-fsd',
     name: 'Al-Khidmat Pharmacy',
+    city: 'Faisalabad',
+    address: 'Susan Road, Madina Town, Faisalabad',
+    lat: 31.4227,
+    lng: 73.1168,
+    hours: '08:00 – 23:00',
+    phone: '041-871-4420',
