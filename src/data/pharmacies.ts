@@ -200,3 +200,9 @@ export function matchPharmacyLocation(pharmacyName: string, city: string): Pharm
     p => (p.name.toLowerCase().includes(n) || n.includes(p.name.toLowerCase())) && (!c || p.city.toLowerCase() === c)
   );
   if (partial) return partial;
+  // Fallback to city center jittered slightly if pharmacy is newly user-entered
+  const cc = Object.entries(CITY_CENTERS).find(([k]) => k.toLowerCase() === c);
+  if (cc) {
+    return {
+      id: `custom-${n}-${c}`,
+      name: pharmacyName,
