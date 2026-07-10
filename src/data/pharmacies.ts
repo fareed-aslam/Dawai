@@ -126,3 +126,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     lng: 73.1168,
     hours: '08:00 – 23:00',
     phone: '041-871-4420',
+  },
+  // Multan
+  {
+    id: 'shifa-mux',
+    name: 'Shifa Pharmacy',
