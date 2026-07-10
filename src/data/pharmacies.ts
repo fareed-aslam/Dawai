@@ -158,3 +158,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     address: 'Jinnah Road, Quetta',
     lat: 30.1945,
     lng: 67.0117,
+    hours: '09:00 – 22:30',
+    phone: '081-282-3310',
+  },
+];
+
