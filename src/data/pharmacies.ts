@@ -147,3 +147,8 @@ export const PHARMACIES: PharmacyLocation[] = [
     address: 'Autobhan Road, Latifabad, Hyderabad',
     lat: 25.3792,
     lng: 68.3474,
+    hours: '09:00 – 23:00',
+    phone: '022-386-1904',
+  },
+  // Quetta
+  {
