@@ -91,3 +91,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
       true,
       `Originator / innovator brand (${b.mfr}). Reference benchmark for therapeutic equivalence.`
     );
+  }
+
+  const mfrNorm = b.mfr.trim();
+  if (WHO_PQ_MFRS.has(mfrNorm) || [...WHO_PQ_MFRS].some(m => mfrNorm.toLowerCase().includes(m.toLowerCase()))) {
+    return buildQualityInfo(
