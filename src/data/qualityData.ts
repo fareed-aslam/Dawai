@@ -75,3 +75,9 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
     whoPq: true,
     note: 'Originator NTI formulation. Keep brand consistent once TSH is stabilised.',
   },
+};
+
+export function getBrandQuality(b: Brand): QualityInfo {
+  const ov = BRAND_OVERRIDES[b.id];
+  if (ov && ov.tier) {
+    return buildQualityInfo(ov.tier, ov.score ?? 92, ov.beProven ?? true, ov.whoPq ?? false, ov.note);
