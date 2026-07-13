@@ -34,3 +34,8 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
     beProven: true,
     whoPq: true,
     note: 'WHO-prequalified / PIC/S cGMP facility with documented in-vivo bioequivalence vs reference.',
+  },
+  'lipiget-20-mg-tablet': {
+    tier: 'who_pq',
+    score: 95,
+    stars: 5,
