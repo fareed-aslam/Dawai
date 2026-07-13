@@ -206,3 +206,8 @@ export function matchPharmacyLocation(pharmacyName: string, city: string): Pharm
     return {
       id: `custom-${n}-${c}`,
       name: pharmacyName,
+      city: cc[0],
+      address: `${pharmacyName}, ${cc[0]}`,
+      lat: cc[1].lat,
+      lng: cc[1].lng,
+      hours: 'Community reported',
