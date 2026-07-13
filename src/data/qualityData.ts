@@ -29,3 +29,8 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
   },
   'getformin-500-mg-tablet': {
     tier: 'who_pq',
+    score: 94,
+    stars: 5,
+    beProven: true,
+    whoPq: true,
+    note: 'WHO-prequalified / PIC/S cGMP facility with documented in-vivo bioequivalence vs reference.',
