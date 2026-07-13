@@ -39,3 +39,8 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
     tier: 'who_pq',
     score: 95,
     stars: 5,
+    beProven: true,
+    whoPq: true,
+    note: 'WHO-PQ & PIC/S GMP inspected manufacturing site; comparative dissolution & BE profile verified.',
+  },
+  'risek-20-mg-capsule': {
