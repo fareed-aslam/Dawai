@@ -70,3 +70,8 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
   'eltroxin-50-mcg-tablet': {
     tier: 'originator',
     score: 97,
+    stars: 5,
+    beProven: true,
+    whoPq: true,
+    note: 'Originator NTI formulation. Keep brand consistent once TSH is stabilised.',
+  },
