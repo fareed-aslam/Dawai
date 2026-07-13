@@ -49,3 +49,9 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
     stars: 5,
     beProven: true,
     whoPq: true,
+    note: 'Enteric-coated pellets with documented bioequivalence from PIC/S-aligned manufacturer.',
+  },
+  'augmentin-625-mg-tablet': {
+    tier: 'originator',
+    score: 98,
+    stars: 5,
