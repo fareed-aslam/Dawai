@@ -18,3 +18,8 @@ const DRAP_BE_MFRS = new Set([
 ]);
 
 // Brand-level WHO-PQ / BE overrides (illustrative)
+const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
+  'glucophage-500-mg-tablet': {
+    tier: 'originator',
+    score: 98,
+    stars: 5,
