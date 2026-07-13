@@ -86,3 +86,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
   if (b.orig) {
     return buildQualityInfo(
       'originator',
+      97,
+      true,
+      true,
+      `Originator / innovator brand (${b.mfr}). Reference benchmark for therapeutic equivalence.`
+    );
