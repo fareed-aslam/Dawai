@@ -3,3 +3,8 @@ import type { Brand, Molecule, QualityInfo, QualityTier } from '@/types/dawai';
 /**
  * Illustrative bioequivalence & quality rating profiles by manufacturer & brand status.
  * Grounded in WHO Prequalification (WHO-PQ), PIC/S / cGMP certification, and DRAP bioequivalence standards.
+ */
+const WHO_PQ_MFRS = new Set([
+  'Getz Pharma', 'Getz', 'GSK', 'GSK (Aspen)', 'Sanofi', 'Pfizer', 'Abbott',
+  'Novartis', 'AstraZeneca', 'Boehringer', 'Bayer', 'Merck', 'MSD', 'Roche',
+  'Astellas', 'Servier', 'Sandoz', 'Martin Dow', 'Martin Dow (Merck)',
