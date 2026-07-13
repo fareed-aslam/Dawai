@@ -211,3 +211,8 @@ export function matchPharmacyLocation(pharmacyName: string, city: string): Pharm
       lat: cc[1].lat,
       lng: cc[1].lng,
       hours: 'Community reported',
+      phone: '—',
+    };
+  }
+  return undefined;
+}
