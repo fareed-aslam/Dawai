@@ -96,3 +96,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
   const mfrNorm = b.mfr.trim();
   if (WHO_PQ_MFRS.has(mfrNorm) || [...WHO_PQ_MFRS].some(m => mfrNorm.toLowerCase().includes(m.toLowerCase()))) {
     return buildQualityInfo(
+      'who_pq',
+      93,
+      true,
+      true,
+      `${b.mfr}: PIC/S / WHO-aligned cGMP facility with bioequivalence documentation (illustrative).`
