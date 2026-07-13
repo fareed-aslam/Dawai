@@ -65,3 +65,8 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
     stars: 4,
     beProven: true,
     whoPq: false,
+    note: 'DRAP bioequivalence-tested generic manufactured in cGMP-certified penicillin block.',
+  },
+  'eltroxin-50-mcg-tablet': {
+    tier: 'originator',
+    score: 97,
