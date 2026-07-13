@@ -55,3 +55,8 @@ const BRAND_OVERRIDES: Record<string, Partial<QualityInfo>> = {
     tier: 'originator',
     score: 98,
     stars: 5,
+    beProven: true,
+    whoPq: true,
+    note: 'Originator co-amoxiclav reference product with global stability & dissolution standards.',
+  },
+  'calamox-625-mg-tablet': {
