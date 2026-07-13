@@ -8,3 +8,8 @@ const WHO_PQ_MFRS = new Set([
   'Getz Pharma', 'Getz', 'GSK', 'GSK (Aspen)', 'Sanofi', 'Pfizer', 'Abbott',
   'Novartis', 'AstraZeneca', 'Boehringer', 'Bayer', 'Merck', 'MSD', 'Roche',
   'Astellas', 'Servier', 'Sandoz', 'Martin Dow', 'Martin Dow (Merck)',
+]);
+
+const DRAP_BE_MFRS = new Set([
+  'Sami', 'Sami Pharma', 'Hilton', 'Hilton Pharma', 'Searle', 'The Searle Co.',
+  'Ferozsons', 'Highnoon', 'High-Q', 'CCL', 'Pharmevo', 'PharmEvo', 'ATCO',
