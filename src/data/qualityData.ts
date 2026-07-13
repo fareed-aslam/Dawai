@@ -13,3 +13,8 @@ const WHO_PQ_MFRS = new Set([
 const DRAP_BE_MFRS = new Set([
   'Sami', 'Sami Pharma', 'Hilton', 'Hilton Pharma', 'Searle', 'The Searle Co.',
   'Ferozsons', 'Highnoon', 'High-Q', 'CCL', 'Pharmevo', 'PharmEvo', 'ATCO',
+  'Barrett Hodgson', 'Bosch', 'Macter', 'OBS', 'AGP', 'Nabiqasim', 'Tabros',
+  'Scotmann', 'Zafa', 'Efroze', 'Reckitt', 'Sante', 'Mediceena', 'Brookes',
+]);
+
+// Brand-level WHO-PQ / BE overrides (illustrative)
