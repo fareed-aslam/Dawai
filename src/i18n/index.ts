@@ -108,3 +108,9 @@ const EXTRA_UR: Record<string, string> = {
   pwa_sw_active: 'سروس ورکر فعال · آف لائن تیار',
   pwa_sw_inactive: 'سروس ورکر رجسٹر ہو رہا ہے…',
   sc_zxing: 'کیمرہ اسکینر ZXing-js کے ساتھ فعال ہے (فائر فاکس، سفاری اور کروم سب پر)۔',
+  csv_new_mol_note: 'نئے مالیکیولز بھی شامل کیے جا سکتے ہیں! اختیاری کالم: molecule_ur, tc, class, uses, uses_ur, counsel, gtin۔',
+  csv_new_mols: 'نئے مالیکیولز',
+  ab_done_ext: 'مکمل شدہ FYP فیچرز (8/8)',
+};
+
+// Sindhi (سنڌي) dictionary covering shell, landing, molecule, cabinet, rx, reminders, safety, settings, about
