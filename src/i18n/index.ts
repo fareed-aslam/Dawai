@@ -8,3 +8,8 @@ export interface LangMeta {
   rtl: boolean;
   short: string;
 }
+
+export const LANGS: LangMeta[] = [
+  { code: 'en', label: 'English', native: 'English', rtl: false, short: 'EN' },
+  { code: 'ur', label: 'Urdu', native: 'اردو', rtl: true, short: 'اردو' },
+  { code: 'sd', label: 'Sindhi', native: 'سنڌي', rtl: true, short: 'سنڌي' },
