@@ -101,3 +101,9 @@ export function getBrandQuality(b: Brand): QualityInfo {
       true,
       true,
       `${b.mfr}: PIC/S / WHO-aligned cGMP facility with bioequivalence documentation (illustrative).`
+    );
+  }
+
+  if (DRAP_BE_MFRS.has(mfrNorm) || [...DRAP_BE_MFRS].some(m => mfrNorm.toLowerCase().includes(m.toLowerCase()))) {
+    return buildQualityInfo(
+      'drap_be',
