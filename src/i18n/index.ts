@@ -61,3 +61,8 @@ const EXTRA_EN: Record<string, string> = {
   pwa_sw_active: 'Service Worker active · offline ready',
   pwa_sw_inactive: 'Registering Service Worker…',
   sc_zxing: 'Camera scanning powered by ZXing-js fallback (works on Firefox, Safari & Chrome).',
+  csv_new_mol_note: 'Supports brand-new molecules! Optional columns: molecule_ur, tc, class, uses, uses_ur, counsel, gtin.',
+  csv_new_mols: 'new molecules',
+  ab_done_ext: 'Implemented FYP Extensions (8/8)',
+};
+
