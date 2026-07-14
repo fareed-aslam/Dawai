@@ -87,3 +87,8 @@ const EXTRA_UR: Record<string, string> = {
   crowd_send_otp: 'OTP بھیجیں',
   crowd_verify: 'OTP تصدیق کریں',
   crowd_sync_btn: 'کمیونٹی قیمتیں سنک کریں',
+  crowd_mod_queue: 'ماڈریشن قطار',
+  crowd_approve: 'منظور',
+  crowd_reject: 'مسترد',
+  crowd_outlier: 'MAD غیر معمولی قیمت',
+  crowd_verified: 'کمیونٹی تصدیق شدہ',
