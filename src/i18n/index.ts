@@ -3,3 +3,8 @@ import type { BilingualText, Lang } from '@/types/dawai';
 
 export interface LangMeta {
   code: Lang;
+  label: string;
+  native: string;
+  rtl: boolean;
+  short: string;
+}
