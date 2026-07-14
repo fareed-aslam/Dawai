@@ -82,3 +82,8 @@ const EXTRA_UR: Record<string, string> = {
   crowd_lead: 'تصدیق شدہ کمیونٹی قیمتیں بھیجنے کے لیے OTP سے سائن ان کریں۔ غیر معمولی قیمتیں MAD الگورتھم سے خودکار الگ ہو جاتی ہیں۔',
   crowd_signin: 'OTP سائن ان',
   crowd_signed_in: 'سائن ان بطور',
+  crowd_signout: 'سائن آؤٹ',
+  crowd_id_ph: 'فون (03xx-xxxxxxx) یا ای میل',
+  crowd_send_otp: 'OTP بھیجیں',
+  crowd_verify: 'OTP تصدیق کریں',
+  crowd_sync_btn: 'کمیونٹی قیمتیں سنک کریں',
