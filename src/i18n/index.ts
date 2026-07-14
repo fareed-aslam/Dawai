@@ -24,3 +24,8 @@ const EXTRA_EN: Record<string, string> = {
   m_quality_col: 'Quality / BE',
   m_be_only: 'BE / WHO-PQ only',
   map_title: 'Nearby pharmacies & observed prices',
+  map_lead: 'OpenStreetMap pharmacy locator filtered to shops with price observations for this molecule.',
+  map_locate: 'Use my location',
+  map_city: 'Jump to city',
+  map_all_pk: 'All Pakistan',
+  map_obs_only: 'With price logs only',
