@@ -45,3 +45,8 @@ const EXTRA_EN: Record<string, string> = {
   crowd_reject: 'Reject',
   crowd_outlier: 'MAD Outlier flagged',
   crowd_verified: 'Community verified',
+  crowd_pending: 'Pending review',
+  ocr_title: 'Scan prescription (OCR)',
+  ocr_lead: 'Upload or photograph a prescription. Tesseract.js reads English & Urdu text and fuzzy-matches brands/molecules into the prescription form.',
+  ocr_upload: 'Choose prescription photo',
+  ocr_sample: 'Try sample prescription',
