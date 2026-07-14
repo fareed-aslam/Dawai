@@ -98,3 +98,8 @@ const EXTRA_UR: Record<string, string> = {
   ocr_upload: 'نسخے کی تصویر چنیں',
   ocr_sample: 'نمونہ نسخہ آزمائیں',
   ocr_running: 'OCR متن پڑھا جا رہا ہے…',
+  ocr_detected: 'شناخت شدہ دوائیں',
+  ocr_apply: 'نسخہ فارم میں بھریں',
+  ocr_raw: 'پڑھا گیا متن',
+  ocr_lang_mode: 'OCR زبان',
+  pwa_title: 'انسٹال ایبل PWA اور بیک گراؤنڈ یاد دہانیاں',
