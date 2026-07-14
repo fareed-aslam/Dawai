@@ -66,3 +66,8 @@ const EXTRA_EN: Record<string, string> = {
   ab_done_ext: 'Implemented FYP Extensions (8/8)',
 };
 
+const EXTRA_UR: Record<string, string> = {
+  m_quality: 'معیار اور بائیو ایکوئیولنس',
+  m_quality_col: 'معیار / BE',
+  m_be_only: 'صرف BE / WHO-PQ',
+  map_title: 'قریبی فارمیسیاں اور دیکھی گئی قیمتیں',
