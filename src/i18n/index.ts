@@ -40,3 +40,8 @@ const EXTRA_EN: Record<string, string> = {
   crowd_send_otp: 'Send OTP',
   crowd_verify: 'Verify OTP',
   crowd_sync_btn: 'Sync community prices',
+  crowd_mod_queue: 'Moderation queue',
+  crowd_approve: 'Approve',
+  crowd_reject: 'Reject',
+  crowd_outlier: 'MAD Outlier flagged',
+  crowd_verified: 'Community verified',
