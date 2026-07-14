@@ -159,3 +159,8 @@ function buildQualityInfo(
     drapGmp: true,
     note: note || `${m.label} (illustrative seed status — verify on DRAP portal).`,
   };
+}
+
+/** Molecule-level summary for the Quick facts card (implements qualityRating(molecule)). */
+export function qualityRating(molecule: Molecule, brands: Brand[]): {
+  summary: string;
