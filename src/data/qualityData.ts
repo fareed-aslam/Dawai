@@ -107,3 +107,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
   if (DRAP_BE_MFRS.has(mfrNorm) || [...DRAP_BE_MFRS].some(m => mfrNorm.toLowerCase().includes(m.toLowerCase()))) {
     return buildQualityInfo(
       'drap_be',
+      87,
+      true,
+      false,
+      `${b.mfr}: DRAP cGMP-compliant local manufacturer with comparative dissolution / BE testing (illustrative).`
+    );
