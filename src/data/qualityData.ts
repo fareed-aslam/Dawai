@@ -112,3 +112,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
       false,
       `${b.mfr}: DRAP cGMP-compliant local manufacturer with comparative dissolution / BE testing (illustrative).`
     );
+  }
+
+  if (b.imported) {
+    return buildQualityInfo(
+      'drap_reg',
