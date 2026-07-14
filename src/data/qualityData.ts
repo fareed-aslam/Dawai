@@ -143,3 +143,8 @@ function buildQualityInfo(
   const meta: Record<QualityTier, { label: string; badge: string; stars: number }> = {
     originator: { label: 'Originator Ref', badge: 'Originator', stars: 5 },
     who_pq: { label: 'WHO-PQ / PIC/S', badge: 'WHO-PQ', stars: 5 },
+    drap_be: { label: 'DRAP BE Verified', badge: 'BE Verified', stars: 4 },
+    cgmp: { label: 'cGMP Certified', badge: 'cGMP', stars: 4 },
+    drap_reg: { label: 'DRAP Registered', badge: 'DRAP Reg', stars: 3 },
+  };
+  const m = meta[tier];
