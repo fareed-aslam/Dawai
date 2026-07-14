@@ -122,3 +122,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
       false,
       `Imported via CSV (${b.mfr}). Verify DRAP registration number & batch quality on the physical carton.`
     );
+  }
+
+  return buildQualityInfo(
+    'cgmp',
+    82,
