@@ -56,3 +56,8 @@ const EXTRA_EN: Record<string, string> = {
   ocr_raw: 'Recognised text',
   ocr_lang_mode: 'OCR engine language',
   pwa_title: 'Installable PWA & background reminders',
+  pwa_lead: 'Service Worker caches the app for offline use and handles background notification triggers.',
+  pwa_install: 'Install Dawai app',
+  pwa_sw_active: 'Service Worker active · offline ready',
+  pwa_sw_inactive: 'Registering Service Worker…',
+  sc_zxing: 'Camera scanning powered by ZXing-js fallback (works on Firefox, Safari & Chrome).',
