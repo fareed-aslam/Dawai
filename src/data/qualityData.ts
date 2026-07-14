@@ -169,3 +169,8 @@ export function qualityRating(molecule: Molecule, brands: Brand[]): {
   total: number;
   bestValueBe?: Brand;
 } {
+  if (!brands.length) {
+    return { summary: 'No brands rated', beCount: 0, whoCount: 0, total: 0 };
+  }
+  const scored = brands.map(b => ({ b, q: getBrandQuality(b) }));
+  const beList = scored.filter(x => x.q.beProven);
