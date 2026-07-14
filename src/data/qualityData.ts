@@ -133,3 +133,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
   );
 }
 
+function buildQualityInfo(
+  tier: QualityTier,
+  score: number,
+  beProven: boolean,
+  whoPq: boolean,
