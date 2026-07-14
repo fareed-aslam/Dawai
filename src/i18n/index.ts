@@ -13,3 +13,9 @@ export const LANGS: LangMeta[] = [
   { code: 'en', label: 'English', native: 'English', rtl: false, short: 'EN' },
   { code: 'ur', label: 'Urdu', native: 'اردو', rtl: true, short: 'اردو' },
   { code: 'sd', label: 'Sindhi', native: 'سنڌي', rtl: true, short: 'سنڌي' },
+  { code: 'ps', label: 'Pashto', native: 'پښتو', rtl: true, short: 'پښتو' },
+];
+
+export const isRtl = (lang: Lang) => lang !== 'en';
+
+// Extra keys for the 8 implemented student extensions
