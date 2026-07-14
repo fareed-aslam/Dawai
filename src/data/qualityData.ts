@@ -153,3 +153,9 @@ function buildQualityInfo(
     score,
     stars: m.stars,
     label: m.label,
+    badge: m.badge,
+    beProven,
+    whoPq,
+    drapGmp: true,
+    note: note || `${m.label} (illustrative seed status — verify on DRAP portal).`,
+  };
