@@ -164,3 +164,8 @@ function buildQualityInfo(
 /** Molecule-level summary for the Quick facts card (implements qualityRating(molecule)). */
 export function qualityRating(molecule: Molecule, brands: Brand[]): {
   summary: string;
+  beCount: number;
+  whoCount: number;
+  total: number;
+  bestValueBe?: Brand;
+} {
