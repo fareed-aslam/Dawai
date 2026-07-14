@@ -148,3 +148,8 @@ function buildQualityInfo(
     drap_reg: { label: 'DRAP Registered', badge: 'DRAP Reg', stars: 3 },
   };
   const m = meta[tier];
+  return {
+    tier,
+    score,
+    stars: m.stars,
+    label: m.label,
