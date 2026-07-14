@@ -19,3 +19,8 @@ export const LANGS: LangMeta[] = [
 export const isRtl = (lang: Lang) => lang !== 'en';
 
 // Extra keys for the 8 implemented student extensions
+const EXTRA_EN: Record<string, string> = {
+  m_quality: 'Bioequivalence & quality',
+  m_quality_col: 'Quality / BE',
+  m_be_only: 'BE / WHO-PQ only',
+  map_title: 'Nearby pharmacies & observed prices',
