@@ -174,3 +174,8 @@ export function qualityRating(molecule: Molecule, brands: Brand[]): {
   }
   const scored = brands.map(b => ({ b, q: getBrandQuality(b) }));
   const beList = scored.filter(x => x.q.beProven);
+  const whoCount = scored.filter(x => x.q.whoPq).length;
+  const bestValueBe = [...beList].sort((a, b) => a.b.unit - b.b.unit)[0]?.b;
+  return {
+    summary: `${beList.length}/${brands.length} BE/WHO-PQ verified${whoCount ? ` (${whoCount} WHO-PQ/Orig)` : ''}`,
+    beCount: beList.length,
