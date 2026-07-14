@@ -127,3 +127,9 @@ export function getBrandQuality(b: Brand): QualityInfo {
   return buildQualityInfo(
     'cgmp',
     82,
+    false,
+    false,
+    `${b.mfr}: DRAP-registered cGMP brand. Ask pharmacist for batch registration & pack verification.`
+  );
+}
+
