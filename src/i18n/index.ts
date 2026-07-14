@@ -29,3 +29,8 @@ const EXTRA_EN: Record<string, string> = {
   map_city: 'Jump to city',
   map_all_pk: 'All Pakistan',
   map_obs_only: 'With price logs only',
+  map_dist: 'away',
+  map_no_geo: 'Location permission denied — showing city pharmacies.',
+  crowd_title: 'Community price sync & moderation',
+  crowd_lead: 'Sign in with OTP to submit verified community prices. Outliers are flagged automatically using MAD (Median Absolute Deviation).',
+  crowd_signin: 'OTP Sign-in',
