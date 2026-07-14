@@ -117,3 +117,8 @@ export function getBrandQuality(b: Brand): QualityInfo {
   if (b.imported) {
     return buildQualityInfo(
       'drap_reg',
+      78,
+      false,
+      false,
+      `Imported via CSV (${b.mfr}). Verify DRAP registration number & batch quality on the physical carton.`
+    );
