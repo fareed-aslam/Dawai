@@ -138,3 +138,8 @@ function buildQualityInfo(
   score: number,
   beProven: boolean,
   whoPq: boolean,
+  note?: string
+): QualityInfo {
+  const meta: Record<QualityTier, { label: string; badge: string; stars: number }> = {
+    originator: { label: 'Originator Ref', badge: 'Originator', stars: 5 },
+    who_pq: { label: 'WHO-PQ / PIC/S', badge: 'WHO-PQ', stars: 5 },
