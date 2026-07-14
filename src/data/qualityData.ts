@@ -179,3 +179,8 @@ export function qualityRating(molecule: Molecule, brands: Brand[]): {
   return {
     summary: `${beList.length}/${brands.length} BE/WHO-PQ verified${whoCount ? ` (${whoCount} WHO-PQ/Orig)` : ''}`,
     beCount: beList.length,
+    whoCount,
+    total: brands.length,
+    bestValueBe,
+  };
+}
