@@ -114,3 +114,8 @@ const EXTRA_UR: Record<string, string> = {
 };
 
 // Sindhi (سنڌي) dictionary covering shell, landing, molecule, cabinet, rx, reminders, safety, settings, about
+const SD_DICT: Record<string, string> = {
+  tagline: 'جينرڪ دوائن جي ڳولا · قيمت جو مقابلو',
+  nav_search: 'ڳولا', nav_cabinet: 'منهنجون دوائون', nav_rx: 'نسخا', nav_reminders: 'ياددهانيون', nav_safety: 'حفاظت', nav_about: 'بابت',
+  nav_cabinet_s: 'دوائون', nav_rx_s: 'نسخا', nav_reminders_s: 'ياددهاني',
+  nav_settings: 'سيٽنگون', inbox: 'اطلاع', back: 'واپس', delete: 'ختم ڪريو', edit: 'تبديل', none: 'ڪجهه به نه', today: 'اڄ', days: 'ڏينهن',
