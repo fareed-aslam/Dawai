@@ -19,3 +19,8 @@ export const TC_LIST: TherapeuticClass[] = [
   'diabetes',
   'heart',
   'gut',
+  'allergy',
+  'supp',
+  'neuro',
+  'other',
+];
