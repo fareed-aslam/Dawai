@@ -172,3 +172,8 @@ const PS_DICT: Record<string, string> = {
   tour_start: 'لارښود پیل کړئ', tour_skip: 'بندول', data_badge: 'وارد شوي معلومات', imported_rows: 'قطارونه',
   tc_pain: 'درد او تبه', tc_abx: 'انتانات', tc_diabetes: 'شکره', tc_heart: 'زړه او فشار', tc_gut: 'معده او هاضمه',
   tc_allergy: 'الرجي او سینه', tc_supp: 'ویټامینونه او منرالونه', tc_neuro: 'اعصاب او مزاج', tc_other: 'نور',
+  cls_title: 'د درملنې ډله', cls_lead: 'په دې ډله کې ټول مالیکیولونه او ترټولو ارزانه بیه.', cls_from: 'له', cls_molecules: 'مالیکیولونه',
+  m_used: 'د استعمال ځای', m_counsel: 'مهمه مشوره', m_strength: 'طاقت', m_form: 'بڼه', all: 'ټول', m_ref: 'سپما پرتله له',
+  col_brand: 'برانډ', col_sf: 'طاقت · بڼه', col_pack: 'پیک · بیه', col_unit: 'فی یونټ', col_save: 'سپما', col_seen: 'په فارمسیو کې بیه',
+  orig: 'اصلي برانډ', cheapest: 'ترټولو ارزانه', compare: 'پرتله', add: 'اضافه کړئ', m_card: 'د درملو کارت', print: 'چاپ', m_cmp: 'پرتله',
+  m_facts: 'لنډ معلومات', m_class: 'ډله', m_brands: 'برانډونه', m_quality: 'کیفیت او بایو ایکوئیولنس', m_quality_col: 'کیفیت / BE', m_be_only: 'یوازې BE / WHO-PQ',
