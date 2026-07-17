@@ -150,3 +150,9 @@ const SD_DICT: Record<string, string> = {
   ab_title: 'دوائي بابت', ab_done_ext: 'مڪمل ٿيل FYP فيچرز (8/8)',
   map_title: 'ويجها فارميسيون ۽ قيمتون', map_locate: 'منهنجو هنڌ ڏسو',
   crowd_title: 'ڪميونٽي قيمتون ۽ ماڊريشن', crowd_signin: 'OTP سائن ان',
+  ocr_title: 'نسخو اسڪين ڪريو (OCR)', pwa_title: 'PWA ۽ بيڪ گرائونڊ ياددهانيون', pwa_install: 'ايپ انسٽال ڪريو',
+  save: 'محفوظ', cancel: 'منسوخ', close: 'بند',
+};
+
+// Pashto (پښتو) dictionary covering shell, landing, molecule, cabinet, rx, reminders, safety, settings, about
+const PS_DICT: Record<string, string> = {
