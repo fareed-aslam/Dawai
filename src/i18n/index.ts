@@ -224,3 +224,8 @@ export function bilingualPair(lang: Lang, obj: BilingualText): { primary: string
   }
   return {
     primary: obj.en,
+    secondary: obj.ur,
+    primaryRtl: false,
+    secondaryRtl: true,
+  };
+}
