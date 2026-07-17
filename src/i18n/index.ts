@@ -156,3 +156,8 @@ const SD_DICT: Record<string, string> = {
 
 // Pashto (پښتو) dictionary covering shell, landing, molecule, cabinet, rx, reminders, safety, settings, about
 const PS_DICT: Record<string, string> = {
+  tagline: 'د جینرک درملو لټون · د بیو پرتله',
+  nav_search: 'لټون', nav_cabinet: 'زما درمل', nav_rx: 'نسخې', nav_reminders: 'یادونې', nav_safety: 'خوندیتوب', nav_about: 'په اړه',
+  nav_cabinet_s: 'درمل', nav_rx_s: 'نسخې', nav_reminders_s: 'یادونې',
+  nav_settings: 'ترتیبات', inbox: 'خبرتیاوې', back: 'شاته', delete: 'ړنګول', edit: 'سمول', none: 'هیڅ', today: 'نن', days: 'ورځې',
+  hero_eyebrow: 'د جینرک درملو لټون · پاکستان', hero_a: 'ورته فارمولا.', hero_b: 'په ډیره کمه بیه.',
