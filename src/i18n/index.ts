@@ -119,3 +119,8 @@ const SD_DICT: Record<string, string> = {
   nav_search: 'ڳولا', nav_cabinet: 'منهنجون دوائون', nav_rx: 'نسخا', nav_reminders: 'ياددهانيون', nav_safety: 'حفاظت', nav_about: 'بابت',
   nav_cabinet_s: 'دوائون', nav_rx_s: 'نسخا', nav_reminders_s: 'ياددهاني',
   nav_settings: 'سيٽنگون', inbox: 'اطلاع', back: 'واپس', delete: 'ختم ڪريو', edit: 'تبديل', none: 'ڪجهه به نه', today: 'اڄ', days: 'ڏينهن',
+  hero_eyebrow: 'جينرڪ دوائن جي ڳولا · پاڪستان', hero_a: 'ساڳيو فارمولو.', hero_b: 'تمام گهٽ قيمت ۾.',
+  hero_sub: 'ڪنهن به برانڊ (Panadol)، مالیکیول (metformin) يا مسئلي (بخار، بلڊ پريشر) جو نالو لکو. في گوري قيمت موجب سڀ متبادل ڏسو.',
+  search_ph: 'برانڊ، مالیکیول يا بيماري ڳوليو…', scan: 'اسڪين', recent: 'تازا', clear: 'صاف ڪريو', popular: 'مشهور مالیکیول',
+  stat_mol: 'مالیکیول ڊيٽاسيٽ ۾', stat_brands: 'برانڊ ۽ قيمتون', stat_gap: 'ساڳئي طاقت ۾ وڏو قيمت فرق',
+  how1: 'برانڊ پٺيان مالیکیول سڃاڻو', how1t: 'هر برانڊ هڪ ئي سالٽ (مالیکیول) جو نالو آهي. دوائي سڀ متبادل هڪ ئي صفحي تي ڏيکاري ٿي.',
