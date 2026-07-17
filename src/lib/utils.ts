@@ -124,3 +124,8 @@ export function addDays(d: Date | string, n: number): Date {
   x.setDate(x.getDate() + n);
   return x;
 }
+
+export function daysAgo(n: number): Date {
+  return addDays(todayDate(), -n);
+}
+
