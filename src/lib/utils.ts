@@ -55,3 +55,9 @@ export const store = {
       return true;
     } catch {
       return false;
+    }
+  },
+  del(k: string): void {
+    if (typeof window === 'undefined') return;
+    try {
+      window.localStorage.removeItem(NS + k);
