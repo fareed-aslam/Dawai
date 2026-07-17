@@ -50,3 +50,8 @@ export const store = {
   },
   set(k: string, v: unknown): boolean {
     if (typeof window === 'undefined') return false;
+    try {
+      window.localStorage.setItem(NS + k, JSON.stringify(v));
+      return true;
+    } catch {
+      return false;
