@@ -1,0 +1,5 @@
+import type { Brand, BrandRow, DosageForm, Lang, TherapeuticClass, WhoKey } from '@/types/dawai';
+import { translate } from '@/i18n';
+
+export const NS = 'dawai:';
+
