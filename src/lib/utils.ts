@@ -45,3 +45,8 @@ export const store = {
       const v = window.localStorage.getItem(NS + k);
       return v == null ? d : (JSON.parse(v) as T);
     } catch {
+      return d;
+    }
+  },
+  set(k: string, v: unknown): boolean {
+    if (typeof window === 'undefined') return false;
