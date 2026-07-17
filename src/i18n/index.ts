@@ -193,3 +193,8 @@ const PS_DICT: Record<string, string> = {
   crowd_title: 'د ټولنې بیې او ماډریشن', crowd_signin: 'OTP ننوتل',
   ocr_title: 'نسخه سکین کړئ (OCR)', pwa_title: 'PWA او شالید یادونې', pwa_install: 'اپلیکیشن انسټال کړئ',
   save: 'ثبتول', cancel: 'لغوه', close: 'بندول',
+};
+
+const DICT: Record<Lang, Record<string, string>> = {
+  en: { ...baseI18n.en, ...EXTRA_EN },
+  ur: { ...baseI18n.ur, ...EXTRA_UR },
