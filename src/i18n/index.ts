@@ -198,3 +198,8 @@ const PS_DICT: Record<string, string> = {
 const DICT: Record<Lang, Record<string, string>> = {
   en: { ...baseI18n.en, ...EXTRA_EN },
   ur: { ...baseI18n.ur, ...EXTRA_UR },
+  sd: { ...baseI18n.ur, ...EXTRA_UR, ...SD_DICT },
+  ps: { ...baseI18n.ur, ...EXTRA_UR, ...PS_DICT },
+};
+
+export function translate(lang: Lang, key: string): string {
