@@ -214,3 +214,8 @@ export function localizedName(lang: Lang, obj: { en: string; ur: string; sd?: st
 }
 
 export function bilingualPair(lang: Lang, obj: BilingualText): { primary: string; secondary: string; primaryRtl: boolean; secondaryRtl: boolean } {
+  if (isRtl(lang)) {
+    return {
+      primary: localizedName(lang, obj),
+      secondary: obj.en,
+      primaryRtl: true,
