@@ -3,3 +3,8 @@ import { translate } from '@/i18n';
 
 export const NS = 'dawai:';
 
+export const FORMS: DosageForm[] = [
+  'tablet',
+  'capsule',
+  'syrup',
+  'suspension',
