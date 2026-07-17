@@ -82,3 +82,8 @@ export const store = {
 };
 
 export const uid = () => Math.random().toString(36).slice(2, 9);
+export const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
+export const slug = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
