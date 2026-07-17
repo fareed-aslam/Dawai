@@ -103,3 +103,8 @@ export function todayDate(): Date {
   d.setHours(0, 0, 0, 0);
   return d;
 }
+
+export function dkey(d: Date | string | number): string {
+  const x = new Date(d);
+  const m = String(x.getMonth() + 1).padStart(2, '0');
+  const day = String(x.getDate()).padStart(2, '0');
