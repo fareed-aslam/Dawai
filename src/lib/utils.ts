@@ -40,3 +40,8 @@ export const WHO_LIST: WhoKey[] = ['me', 'ammi', 'abbu', 'child', 'other'];
 
 export const store = {
   get<T>(k: string, d: T): T {
+    if (typeof window === 'undefined') return d;
+    try {
+      const v = window.localStorage.getItem(NS + k);
+      return v == null ? d : (JSON.parse(v) as T);
+    } catch {
