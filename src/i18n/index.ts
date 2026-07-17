@@ -177,3 +177,8 @@ const PS_DICT: Record<string, string> = {
   col_brand: 'برانډ', col_sf: 'طاقت · بڼه', col_pack: 'پیک · بیه', col_unit: 'فی یونټ', col_save: 'سپما', col_seen: 'په فارمسیو کې بیه',
   orig: 'اصلي برانډ', cheapest: 'ترټولو ارزانه', compare: 'پرتله', add: 'اضافه کړئ', m_card: 'د درملو کارت', print: 'چاپ', m_cmp: 'پرتله',
   m_facts: 'لنډ معلومات', m_class: 'ډله', m_brands: 'برانډونه', m_quality: 'کیفیت او بایو ایکوئیولنس', m_quality_col: 'کیفیت / BE', m_be_only: 'یوازې BE / WHO-PQ',
+  di_title: 'د درملو معلومات', di_se: 'عام جانبي عوارض', di_ci: 'احتیاط او ممانعت', di_preg: 'امیندوارۍ', di_lact: 'شیدې ورکول', di_store: 'ساتنه', di_missed: 'خوراک هیر شو؟',
+  m_log: 'په فارمسي کې لیدل شوې بیه', log_price: 'ورکړل شوې بیه (روپۍ)', log_pharmacy: 'فارمسي', log_city: 'ښار', log_save: 'ثبت کړئ', nearby: 'نږدې فارمسۍ',
+  c_title: 'زما درمل', c_lead: 'د کورنۍ د درملو المارۍ: میاشتنی لګښت، د ارزانه بدیل سپما، متقابل اغیزې او د کورنۍ خبرتیاوې.',
+  c_demo: 'ډیمو کورنۍ بار کړئ', c_total: 'میاشتنی لګښت', c_save: 'ممکنه میاشتنۍ سپما', c_items: 'درمل', c_people: 'کسان',
+  c_ocr: 'د نسخې انځور سکین کړئ', c_clear: 'المارۍ پاکول', tab_cab: 'المارۍ', tab_family: 'کورنۍ', tab_stock: 'ذخیره او نیټه',
