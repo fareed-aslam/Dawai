@@ -24,3 +24,8 @@ export const TC_LIST: TherapeuticClass[] = [
   'neuro',
   'other',
 ];
+
+export const POPULAR = [
+  'paracetamol',
+  'amoxicillin',
+  'metformin',
