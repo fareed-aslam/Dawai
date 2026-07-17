@@ -108,3 +108,8 @@ export function dkey(d: Date | string | number): string {
   const x = new Date(d);
   const m = String(x.getMonth() + 1).padStart(2, '0');
   const day = String(x.getDate()).padStart(2, '0');
+  return `${x.getFullYear()}-${m}-${day}`;
+}
+
+export function parseDay(s: string | undefined | null): Date | null {
+  const [y, m, d] = String(s || '')
