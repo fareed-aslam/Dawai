@@ -203,3 +203,8 @@ const DICT: Record<Lang, Record<string, string>> = {
 };
 
 export function translate(lang: Lang, key: string): string {
+  return DICT[lang]?.[key] ?? DICT.en[key] ?? key;
+}
+
+export function localizedName(lang: Lang, obj: { en: string; ur: string; sd?: string; ps?: string }): string {
+  if (lang === 'sd') return obj.sd || obj.ur || obj.en;
