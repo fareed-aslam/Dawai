@@ -77,3 +77,8 @@ export const store = {
     return this.keys().reduce(
       (n, k) => n + (window.localStorage.getItem(NS + k) || '').length * 2,
       0
+    );
+  },
+};
+
+export const uid = () => Math.random().toString(36).slice(2, 9);
