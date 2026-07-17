@@ -29,3 +29,8 @@ export const POPULAR = [
   'paracetamol',
   'amoxicillin',
   'metformin',
+  'atorvastatin',
+  'omeprazole',
+  'amlodipine',
+  'azithromycin',
+  'cetirizine',
