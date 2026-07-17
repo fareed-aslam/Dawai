@@ -61,3 +61,8 @@ export const store = {
     if (typeof window === 'undefined') return;
     try {
       window.localStorage.removeItem(NS + k);
+    } catch {}
+  },
+  keys(): string[] {
+    if (typeof window === 'undefined') return [];
+    const out: string[] = [];
