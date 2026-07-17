@@ -8,3 +8,8 @@ export const FORMS: DosageForm[] = [
   'capsule',
   'syrup',
   'suspension',
+  'sachet',
+  'inhaler',
+  'drops',
+];
+
