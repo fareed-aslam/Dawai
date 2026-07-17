@@ -119,3 +119,8 @@ export function parseDay(s: string | undefined | null): Date | null {
   return new Date(y, m - 1, d);
 }
 
+export function addDays(d: Date | string, n: number): Date {
+  const x = typeof d === 'string' ? parseDay(d) || new Date(d) : new Date(d);
+  x.setDate(x.getDate() + n);
+  return x;
+}
