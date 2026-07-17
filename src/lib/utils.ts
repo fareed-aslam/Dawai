@@ -71,3 +71,9 @@ export const store = {
       if (k && k.startsWith(NS)) out.push(k.slice(NS.length));
     }
     return out;
+  },
+  bytes(): number {
+    if (typeof window === 'undefined') return 0;
+    return this.keys().reduce(
+      (n, k) => n + (window.localStorage.getItem(NS + k) || '').length * 2,
+      0
