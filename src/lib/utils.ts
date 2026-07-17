@@ -98,3 +98,8 @@ export const nf2 = new Intl.NumberFormat('en-PK', {
 export const rs = (n: number) => 'Rs ' + nf.format(Math.round(n));
 export const rs2 = (n: number) => 'Rs ' + (n >= 100 ? nf.format(Math.round(n)) : nf2.format(n));
 
+export function todayDate(): Date {
+  const d = new Date();
+  d.setHours(0, 0, 0, 0);
+  return d;
+}
