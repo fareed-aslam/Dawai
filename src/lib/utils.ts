@@ -92,3 +92,9 @@ export const slug = (s: string) =>
 export const nf = new Intl.NumberFormat('en-PK', { maximumFractionDigits: 0 });
 export const nf2 = new Intl.NumberFormat('en-PK', {
   minimumFractionDigits: 2,
+  maximumFractionDigits: 2,
+});
+
+export const rs = (n: number) => 'Rs ' + nf.format(Math.round(n));
+export const rs2 = (n: number) => 'Rs ' + (n >= 100 ? nf.format(Math.round(n)) : nf2.format(n));
+
