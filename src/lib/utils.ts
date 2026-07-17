@@ -34,3 +34,9 @@ export const POPULAR = [
   'amlodipine',
   'azithromycin',
   'cetirizine',
+];
+
+export const WHO_LIST: WhoKey[] = ['me', 'ammi', 'abbu', 'child', 'other'];
+
+export const store = {
+  get<T>(k: string, d: T): T {
