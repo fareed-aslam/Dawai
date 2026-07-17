@@ -145,3 +145,8 @@ const SD_DICT: Record<string, string> = {
   f_title: 'خانداني پروفائل', f_add: 'فرد شامل ڪريو', st_title: 'اسٽاڪ ۽ مياد',
   rx_title: 'نسخا', rx_new: 'نئون نسخو', tab_rx: 'نسخا', tab_abx: 'اينٽي بايوٽڪ ڪورس',
   ax_title: 'اينٽي بايوٽڪ حفاظت', r_title: 'ياددهانيون', r_today: 'اڄ جون خوراڪون',
+  s_title: 'حفاظت', s_fake: 'جعلي دوا سڃاڻو', s_report: 'مشڪوڪ دوا جي رپورٽ',
+  set_title: 'سيٽنگون ۽ ڊيٽا', set_lang: 'ٻولي', set_lang_s: 'ايپ جي ٻولي چونڊيو (انگريزي، اردو، سنڌي، پشتو).',
+  ab_title: 'دوائي بابت', ab_done_ext: 'مڪمل ٿيل FYP فيچرز (8/8)',
+  map_title: 'ويجها فارميسيون ۽ قيمتون', map_locate: 'منهنجو هنڌ ڏسو',
+  crowd_title: 'ڪميونٽي قيمتون ۽ ماڊريشن', crowd_signin: 'OTP سائن ان',
