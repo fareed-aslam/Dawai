@@ -135,3 +135,8 @@ const SD_DICT: Record<string, string> = {
   m_used: 'استعمال', m_counsel: 'اهم هدايت', m_strength: 'طاقت', m_form: 'شڪل', all: 'سڀ', m_ref: 'بچت جو مقابلو',
   col_brand: 'برانڊ', col_sf: 'طاقت · شڪل', col_pack: 'پيڪ · قيمت', col_unit: 'في يونٽ', col_save: 'بچت', col_seen: 'فارميسين تي قيمت',
   orig: 'اصل برانڊ', cheapest: 'سڀ کان سستو', compare: 'مقابلو', add: 'شامل ڪريو', m_card: 'دوا ڪارڊ', print: 'پرنٽ', m_cmp: 'مقابلو',
+  m_facts: 'مختصر معلومات', m_class: 'درجو', m_brands: 'برانڊ', m_quality: 'معيار ۽ بائيو ايڪوئولينس', m_quality_col: 'معيار / BE', m_be_only: 'رڳو BE / WHO-PQ',
+  di_title: 'دوا بابت معلومات', di_se: 'عام ضمني اثرات', di_ci: 'احتياط ۽ منع', di_preg: 'حمل', di_lact: 'کير پيارڻ', di_store: 'محفوظ رکڻ', di_missed: 'خوراڪ وسري وڃي ته؟',
+  m_log: 'فارميسي تي ڏٺل قيمت', log_price: 'ادا ڪيل قيمت (رپيا)', log_pharmacy: 'فارميسي', log_city: 'شهر', log_save: 'محفوظ ڪريو', nearby: 'ويجها فارميسيون',
+  c_title: 'منهنجون دوائون', c_lead: 'گهر جي دوائن جي الماري: ماهوار خرچ، سستي متبادل سان بچت، دوائن جو اثر ۽ خانداني الرٽ.',
+  c_demo: 'ڊيمو گهر لوڊ ڪريو', c_total: 'ماهوار خرچ', c_save: 'ممڪن ماهوار بچت', c_items: 'دوائون', c_people: 'ماڻهو',
