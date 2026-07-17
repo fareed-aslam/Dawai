@@ -66,3 +66,8 @@ export const store = {
   keys(): string[] {
     if (typeof window === 'undefined') return [];
     const out: string[] = [];
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const k = window.localStorage.key(i);
+      if (k && k.startsWith(NS)) out.push(k.slice(NS.length));
+    }
+    return out;
