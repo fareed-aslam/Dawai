@@ -13,3 +13,9 @@ export const FORMS: DosageForm[] = [
   'drops',
 ];
 
+export const TC_LIST: TherapeuticClass[] = [
+  'pain',
+  'abx',
+  'diabetes',
+  'heart',
+  'gut',
