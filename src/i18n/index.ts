@@ -208,3 +208,9 @@ export function translate(lang: Lang, key: string): string {
 
 export function localizedName(lang: Lang, obj: { en: string; ur: string; sd?: string; ps?: string }): string {
   if (lang === 'sd') return obj.sd || obj.ur || obj.en;
+  if (lang === 'ps') return obj.ps || obj.ur || obj.en;
+  if (lang === 'ur') return obj.ur || obj.en;
+  return obj.en;
+}
+
+export function bilingualPair(lang: Lang, obj: BilingualText): { primary: string; secondary: string; primaryRtl: boolean; secondaryRtl: boolean } {
