@@ -166,3 +166,8 @@ export function brandFromRow(row: BrandRow, imported = false): Brand {
     mrp: +mrp,
     orig: !!orig,
     unit: +mrp / +units,
+    imported,
+  };
+}
+
+export const sameSF = (a: Brand, b: Brand) =>
