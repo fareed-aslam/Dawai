@@ -171,3 +171,9 @@ export function brandFromRow(row: BrandRow, imported = false): Brand {
 }
 
 export const sameSF = (a: Brand, b: Brand) =>
+  a.mol === b.mol && a.strength === b.strength && a.form === b.form;
+
+export const mgPerUnit = (b: Brand) => parseFloat(b.strength) || 0;
+
+export const savePct = (ref: Brand, b: Brand) => ((ref.unit - b.unit) / ref.unit) * 100;
+
