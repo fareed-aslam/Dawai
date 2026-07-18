@@ -187,3 +187,8 @@ export const doseText = (n: number, b: Brand, lang: Lang) => {
 export function downloadFile(name: string, text: string, type = 'application/json') {
   const blob = new Blob([text], { type });
   const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  document.body.append(a);
+  a.click();
