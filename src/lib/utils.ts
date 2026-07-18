@@ -145,3 +145,8 @@ export function fmtDate(
 }
 
 export function monthKey(d: Date | string): string {
+  return (typeof d === 'string' ? d : dkey(d)).slice(0, 7);
+}
+
+export function fill(s: string, vars: Record<string, string | number>): string {
+  return String(s).replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));
