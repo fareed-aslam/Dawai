@@ -192,3 +192,9 @@ export function downloadFile(name: string, text: string, type = 'application/jso
   a.download = name;
   document.body.append(a);
   a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+export async function copyText(text: string): Promise<boolean> {
+  try {
