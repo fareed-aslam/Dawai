@@ -140,3 +140,8 @@ export function fmtDate(
   d: Date | string,
   opt: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'short', year: 'numeric' }
 ): string {
+  const dateObj = typeof d === 'string' ? parseDay(d) || new Date(d) : d;
+  return dateObj.toLocaleDateString('en-PK', opt);
+}
+
+export function monthKey(d: Date | string): string {
