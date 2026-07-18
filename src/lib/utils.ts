@@ -161,3 +161,8 @@ export function brandFromRow(row: BrandRow, imported = false): Brand {
     mfr,
     strength,
     form,
+    units: +units,
+    packLabel,
+    mrp: +mrp,
+    orig: !!orig,
+    unit: +mrp / +units,
