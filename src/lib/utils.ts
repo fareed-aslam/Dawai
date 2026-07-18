@@ -182,3 +182,8 @@ export const unitLabel = (b: Brand, lang: Lang) => translate(lang, 'u_' + b.form
 export const doseText = (n: number, b: Brand, lang: Lang) => {
   const ul = unitLabel(b, lang);
   return /^\d/.test(ul) ? `${n} × ${ul}` : `${n} ${ul}`;
+};
+
+export function downloadFile(name: string, text: string, type = 'application/json') {
+  const blob = new Blob([text], { type });
+  const url = URL.createObjectURL(blob);
