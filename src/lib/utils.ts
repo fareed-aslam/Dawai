@@ -177,3 +177,8 @@ export const mgPerUnit = (b: Brand) => parseFloat(b.strength) || 0;
 
 export const savePct = (ref: Brand, b: Brand) => ((ref.unit - b.unit) / ref.unit) * 100;
 
+export const unitLabel = (b: Brand, lang: Lang) => translate(lang, 'u_' + b.form);
+
+export const doseText = (n: number, b: Brand, lang: Lang) => {
+  const ul = unitLabel(b, lang);
+  return /^\d/.test(ul) ? `${n} × ${ul}` : `${n} ${ul}`;
