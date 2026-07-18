@@ -156,3 +156,8 @@ export function brandFromRow(row: BrandRow, imported = false): Brand {
   const [mol, name, mfr, strength, form, units, packLabel, mrp, orig] = row;
   return {
     id: slug(`${name}-${strength}-${form}`),
+    mol,
+    name,
+    mfr,
+    strength,
+    form,
