@@ -134,3 +134,9 @@ export function diffDays(a: Date | string, b: Date | string): number {
   const db = parseDay(typeof b === 'string' ? b : dkey(b));
   if (!da || !db) return 0;
   return Math.round((da.getTime() - db.getTime()) / 864e5);
+}
+
+export function fmtDate(
+  d: Date | string,
+  opt: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'short', year: 'numeric' }
+): string {
