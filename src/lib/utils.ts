@@ -150,3 +150,9 @@ export function monthKey(d: Date | string): string {
 
 export function fill(s: string, vars: Record<string, string | number>): string {
   return String(s).replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));
+}
+
+export function brandFromRow(row: BrandRow, imported = false): Brand {
+  const [mol, name, mfr, strength, form, units, packLabel, mrp, orig] = row;
+  return {
+    id: slug(`${name}-${strength}-${form}`),
