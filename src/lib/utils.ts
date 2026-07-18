@@ -129,3 +129,8 @@ export function daysAgo(n: number): Date {
   return addDays(todayDate(), -n);
 }
 
+export function diffDays(a: Date | string, b: Date | string): number {
+  const da = parseDay(typeof a === 'string' ? a : dkey(a));
+  const db = parseDay(typeof b === 'string' ? b : dkey(b));
+  if (!da || !db) return 0;
+  return Math.round((da.getTime() - db.getTime()) / 864e5);
