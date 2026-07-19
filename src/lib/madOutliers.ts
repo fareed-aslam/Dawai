@@ -18,3 +18,8 @@ function median(values: number[]): number {
 /**
  * Modified Z-score using Median Absolute Deviation (MAD) for crowd-sourced price moderation.
  * Reference: Iglewicz & Hoaglin (1993): |M_i| = |0.6745 * (x_i - median) / MAD| > 3.5.
+ * When fewer than 3 observations exist or MAD == 0, falls back to MRP bounds check (0.35x to 2.2x MRP).
+ */
+export function detectPriceOutlier(
+  candidatePrice: number,
+  existingPrices: number[],
