@@ -125,3 +125,8 @@ export function computeSeenStats(
   return {
     avg,
     median: median(clean.map(r => r.price)),
+    n: clean.length,
+    delta: ((avg - brand.mrp) / brand.mrp) * 100,
+    rejectedOutliers,
+  };
+}
