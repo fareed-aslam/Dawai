@@ -54,3 +54,8 @@ export function detectPriceOutlier(
 
   const med = median(refPrices);
   const absDevs = refPrices.map(v => Math.abs(v - med));
+  const mad = median(absDevs);
+
+  if (mad === 0) {
+    const relDiff = Math.abs(candidatePrice - med) / Math.max(1, med);
+    const isOutlier = relDiff > 0.45;
