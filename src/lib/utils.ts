@@ -198,3 +198,8 @@ export function downloadFile(name: string, text: string, type = 'application/jso
 
 export async function copyText(text: string): Promise<boolean> {
   try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = text;
