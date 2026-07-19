@@ -95,3 +95,8 @@ export interface SeenStats {
 export function computeSeenStats(
   brand: Brand,
   observations: PriceObservation[]
+): SeenStats | null {
+  const forBrand = observations.filter(r => r.brand === brand.id);
+  if (!forBrand.length) return null;
+
+  const active = forBrand.filter(r => r.status !== 'rejected' && r.status !== 'pending');
