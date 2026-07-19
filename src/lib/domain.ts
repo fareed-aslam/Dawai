@@ -19,3 +19,8 @@ import type {
 } from '@/types/dawai';
 import { localizedName, translate } from '@/i18n';
 import { addDays, diffDays, dkey, fill, mgPerUnit, nf, parseDay, sameSF, TC_LIST, todayDate } from './utils';
+
+const SEV_RANK: Record<string, number> = { high: 0, moderate: 1, low: 2 };
+
+export const EXTRAS = interactionsSeed.EXTRAS as { id: string; en: string; ur: string }[];
+export const INTERACTIONS = interactionsSeed.INTERACTIONS as InteractionRule[];
