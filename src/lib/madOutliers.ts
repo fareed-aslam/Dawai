@@ -13,3 +13,8 @@ function median(values: number[]): number {
   const sorted = [...values].sort((a, b) => a - b);
   const mid = Math.floor(sorted.length / 2);
   return sorted.length % 2 === 0 ? (sorted[mid - 1] + sorted[mid]) / 2 : sorted[mid];
+}
+
+/**
+ * Modified Z-score using Median Absolute Deviation (MAD) for crowd-sourced price moderation.
+ * Reference: Iglewicz & Hoaglin (1993): |M_i| = |0.6745 * (x_i - median) / MAD| > 3.5.
