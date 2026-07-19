@@ -44,3 +44,8 @@ export function detectPriceOutlier(
         modifiedZ: 5,
         reason: `Price is >2.2× printed MRP (Rs ${brandMrp}) — flagged for moderation review.`,
       };
+    }
+  }
+
+  const refPrices = existingPrices.length >= 2 ? existingPrices : brandMrp ? [...existingPrices, brandMrp] : existingPrices;
+  if (refPrices.length < 2) {
