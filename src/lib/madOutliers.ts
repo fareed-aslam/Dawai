@@ -69,3 +69,8 @@ export function detectPriceOutlier(
         : undefined,
     };
   }
+
+  const modifiedZ = (0.6745 * (candidatePrice - med)) / mad;
+  const isOutlier = Math.abs(modifiedZ) > 3.5;
+  return {
+    isOutlier,
