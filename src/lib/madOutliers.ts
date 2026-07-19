@@ -79,3 +79,8 @@ export function detectPriceOutlier(
     modifiedZ: +modifiedZ.toFixed(2),
     reason: isOutlier
       ? `MAD modified Z-score ${modifiedZ.toFixed(2)} exceeds ±3.5 threshold (median Rs ${Math.round(med)}).`
+      : undefined,
+  };
+}
+
+export interface SeenStats {
