@@ -74,3 +74,8 @@ export function detectPriceOutlier(
   const isOutlier = Math.abs(modifiedZ) > 3.5;
   return {
     isOutlier,
+    median: med,
+    mad,
+    modifiedZ: +modifiedZ.toFixed(2),
+    reason: isOutlier
+      ? `MAD modified Z-score ${modifiedZ.toFixed(2)} exceeds ±3.5 threshold (median Rs ${Math.round(med)}).`
