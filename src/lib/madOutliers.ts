@@ -84,3 +84,9 @@ export function detectPriceOutlier(
 }
 
 export interface SeenStats {
+  avg: number;
+  median: number;
+  n: number;
+  delta: number;
+  rejectedOutliers: number;
+}
