@@ -45,3 +45,8 @@ export function infoOf(m: Molecule): DrugInfoSheet {
   // Dynamic sensible default INFO sheet for imported new molecules
   const d = infoSeed.defaults;
   return {
+    key: m.ik || m.id,
+    se: {
+      en: 'Check the pack leaflet for side effects specific to this imported medicine; stop and seek help if rash, swelling or breathing trouble occurs.',
+      ur: 'اس درآمد شدہ دوا کے ضمنی اثرات کے لیے پیک کا پرچہ دیکھیں؛ خارش، سوجن یا سانس کی تکلیف ہو تو فوراً روکیں۔',
+    },
