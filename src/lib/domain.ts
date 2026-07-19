@@ -40,3 +40,8 @@ export const SENIOR_CAUTION = profileRulesSeed.SENIOR_CAUTION as string[];
 export const INFO_LIST = infoSeed.INFO_LIST as DrugInfoSheet[];
 export const INFO_MAP: Record<string, DrugInfoSheet> = Object.fromEntries(INFO_LIST.map(i => [i.key, i]));
 
+export function infoOf(m: Molecule): DrugInfoSheet {
+  if (INFO_MAP[m.ik]) return INFO_MAP[m.ik];
+  // Dynamic sensible default INFO sheet for imported new molecules
+  const d = infoSeed.defaults;
+  return {
