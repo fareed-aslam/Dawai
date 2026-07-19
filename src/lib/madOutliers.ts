@@ -28,3 +28,8 @@ export function detectPriceOutlier(
   // Always guard against absurdly extreme ratios vs printed MRP
   if (brandMrp && brandMrp > 0) {
     if (candidatePrice < brandMrp * 0.35) {
+      return {
+        isOutlier: true,
+        median: brandMrp,
+        mad: 0,
+        modifiedZ: -5,
