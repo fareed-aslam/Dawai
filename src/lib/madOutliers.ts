@@ -49,3 +49,8 @@ export function detectPriceOutlier(
 
   const refPrices = existingPrices.length >= 2 ? existingPrices : brandMrp ? [...existingPrices, brandMrp] : existingPrices;
   if (refPrices.length < 2) {
+    return { isOutlier: false, median: candidatePrice, mad: 0, modifiedZ: 0 };
+  }
+
+  const med = median(refPrices);
+  const absDevs = refPrices.map(v => Math.abs(v - med));
