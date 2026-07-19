@@ -105,3 +105,8 @@ export function computeSeenStats(
   // Apply MAD filter to exclude statistical outliers even if unmoderated
   const prices = active.map(r => r.price);
   const med = median(prices);
+  const mad = median(prices.map(p => Math.abs(p - med)));
+
+  let clean = active;
+  let rejectedOutliers = 0;
+  if (active.length >= 4 && mad > 0) {
