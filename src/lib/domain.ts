@@ -35,3 +35,8 @@ export const PREG_HIGH = profileRulesSeed.PREG_HIGH as string[];
 export const PREG_MOD = profileRulesSeed.PREG_MOD as string[];
 export const LACT_LIST = profileRulesSeed.LACT_LIST as string[];
 export const CHILD_AVOID = profileRulesSeed.CHILD_AVOID as string[];
+export const SENIOR_CAUTION = profileRulesSeed.SENIOR_CAUTION as string[];
+
+export const INFO_LIST = infoSeed.INFO_LIST as DrugInfoSheet[];
+export const INFO_MAP: Record<string, DrugInfoSheet> = Object.fromEntries(INFO_LIST.map(i => [i.key, i]));
+
