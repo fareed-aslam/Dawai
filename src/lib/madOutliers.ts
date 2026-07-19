@@ -90,3 +90,8 @@ export interface SeenStats {
   delta: number;
   rejectedOutliers: number;
 }
+
+/** Compute robust street-price statistics for a brand using approved, non-outlier observations. */
+export function computeSeenStats(
+  brand: Brand,
+  observations: PriceObservation[]
