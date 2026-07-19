@@ -33,3 +33,8 @@ export function detectPriceOutlier(
         median: brandMrp,
         mad: 0,
         modifiedZ: -5,
+        reason: `Price is >65% below printed MRP (Rs ${brandMrp}) — possible counterfeit or pack-size mismatch.`,
+      };
+    }
+    if (candidatePrice > brandMrp * 2.2) {
+      return {
