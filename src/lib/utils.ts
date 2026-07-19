@@ -208,3 +208,8 @@ export async function copyText(text: string): Promise<boolean> {
     let ok = false;
     try {
       ok = document.execCommand('copy');
+    } catch {}
+    ta.remove();
+    return ok;
+  }
+}
