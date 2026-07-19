@@ -50,3 +50,9 @@ export function infoOf(m: Molecule): DrugInfoSheet {
       en: 'Check the pack leaflet for side effects specific to this imported medicine; stop and seek help if rash, swelling or breathing trouble occurs.',
       ur: 'اس درآمد شدہ دوا کے ضمنی اثرات کے لیے پیک کا پرچہ دیکھیں؛ خارش، سوجن یا سانس کی تکلیف ہو تو فوراً روکیں۔',
     },
+    ci: {
+      en: 'Tell your doctor or pharmacist about allergies, liver or kidney disease and all other medicines you take before starting.',
+      ur: 'شروع کرنے سے پہلے ڈاکٹر یا فارماسسٹ کو الرجی، جگر یا گردے کی بیماری اور باقی دواؤں کے بارے میں بتائیں۔',
+    },
+    preg: { en: d.PREG_ASK[0], ur: d.PREG_ASK[1] },
+    lact: { en: d.LACT_CAUTION[0], ur: d.LACT_CAUTION[1] },
