@@ -56,3 +56,8 @@ export function infoOf(m: Molecule): DrugInfoSheet {
     },
     preg: { en: d.PREG_ASK[0], ur: d.PREG_ASK[1] },
     lact: { en: d.LACT_CAUTION[0], ur: d.LACT_CAUTION[1] },
+    store: { en: d.STORE_DEFAULT[0], ur: d.STORE_DEFAULT[1] },
+    missed: m.abx
+      ? { en: d.MISSED_ABX[0], ur: d.MISSED_ABX[1] }
+      : { en: d.MISSED_DEFAULT[0], ur: d.MISSED_DEFAULT[1] },
+  };
