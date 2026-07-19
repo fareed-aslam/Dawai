@@ -8,3 +8,8 @@ import type {
   DrugInfoSheet,
   FamilyProfile,
   InteractionRule,
+  InteractionWarning,
+  Lang,
+  Molecule,
+  Prescription,
+  ProfileAlert,
