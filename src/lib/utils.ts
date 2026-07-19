@@ -203,3 +203,8 @@ export async function copyText(text: string): Promise<boolean> {
   } catch {
     const ta = document.createElement('textarea');
     ta.value = text;
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');
