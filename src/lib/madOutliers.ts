@@ -110,3 +110,8 @@ export function computeSeenStats(
   let clean = active;
   let rejectedOutliers = 0;
   if (active.length >= 4 && mad > 0) {
+    clean = active.filter(r => {
+      const z = Math.abs((0.6745 * (r.price - med)) / mad);
+      if (z > 3.5) {
+        rejectedOutliers++;
+        return false;
