@@ -115,3 +115,8 @@ export function computeSeenStats(
       if (z > 3.5) {
         rejectedOutliers++;
         return false;
+      }
+      return true;
+    });
+    if (!clean.length) clean = active;
+  }
