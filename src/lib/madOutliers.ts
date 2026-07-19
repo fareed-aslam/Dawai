@@ -64,3 +64,8 @@ export function detectPriceOutlier(
       median: med,
       mad: 0,
       modifiedZ: +(relDiff * 10).toFixed(2),
+      reason: isOutlier
+        ? `Deviates ${(relDiff * 100).toFixed(0)}% from community median (Rs ${Math.round(med)}).`
+        : undefined,
+    };
+  }
