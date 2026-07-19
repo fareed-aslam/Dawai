@@ -23,3 +23,8 @@ function median(values: number[]): number {
 export function detectPriceOutlier(
   candidatePrice: number,
   existingPrices: number[],
+  brandMrp?: number
+): MadCheckResult {
+  // Always guard against absurdly extreme ratios vs printed MRP
+  if (brandMrp && brandMrp > 0) {
+    if (candidatePrice < brandMrp * 0.35) {
