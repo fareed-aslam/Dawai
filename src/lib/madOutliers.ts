@@ -38,3 +38,9 @@ export function detectPriceOutlier(
     }
     if (candidatePrice > brandMrp * 2.2) {
       return {
+        isOutlier: true,
+        median: brandMrp,
+        mad: 0,
+        modifiedZ: 5,
+        reason: `Price is >2.2× printed MRP (Rs ${brandMrp}) — flagged for moderation review.`,
+      };
