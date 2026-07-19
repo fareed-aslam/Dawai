@@ -120,3 +120,8 @@ export function computeSeenStats(
     });
     if (!clean.length) clean = active;
   }
+
+  const avg = clean.reduce((s, r) => s + r.price, 0) / clean.length;
+  return {
+    avg,
+    median: median(clean.map(r => r.price)),
