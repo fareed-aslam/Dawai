@@ -100,3 +100,8 @@ export function computeSeenStats(
   if (!forBrand.length) return null;
 
   const active = forBrand.filter(r => r.status !== 'rejected' && r.status !== 'pending');
+  if (!active.length) return null;
+
+  // Apply MAD filter to exclude statistical outliers even if unmoderated
+  const prices = active.map(r => r.price);
+  const med = median(prices);
