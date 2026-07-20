@@ -66,3 +66,9 @@ export function infoOf(m: Molecule): DrugInfoSheet {
 // ---------- Cabinet helpers ----------
 export const personKey = (it: { who: string; name?: string }) =>
   it.who === 'other' ? 'other:' + (it.name || 'Other') : it.who;
+
+export function whoLabel(it: { who: string; name?: string }, lang: Lang): string {
+  return it.who === 'other' ? it.name || translate(lang, 'who_other') : translate(lang, 'who_' + it.who);
+}
+
+export const courseActive = (it: CabinetItem, onDay = todayDate()): boolean =>
