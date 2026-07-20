@@ -61,3 +61,8 @@ export function infoOf(m: Molecule): DrugInfoSheet {
       ? { en: d.MISSED_ABX[0], ur: d.MISSED_ABX[1] }
       : { en: d.MISSED_DEFAULT[0], ur: d.MISSED_DEFAULT[1] },
   };
+}
+
+// ---------- Cabinet helpers ----------
+export const personKey = (it: { who: string; name?: string }) =>
+  it.who === 'other' ? 'other:' + (it.name || 'Other') : it.who;
