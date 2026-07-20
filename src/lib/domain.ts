@@ -72,3 +72,8 @@ export function whoLabel(it: { who: string; name?: string }, lang: Lang): string
 }
 
 export const courseActive = (it: CabinetItem, onDay = todayDate()): boolean =>
+  !it.until || diffDays(it.until, onDay) >= 0;
+
+export const cheapestEq = (b: Brand, brands: Brand[]): Brand => {
+  const eq = brands.filter(x => sameSF(x, b)).sort((x, y) => x.unit - y.unit);
+  return eq[0] || b;
