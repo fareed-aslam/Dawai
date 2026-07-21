@@ -87,3 +87,9 @@ export const itemMonthly = (it: CabinetItem, brMap: Record<string, Brand>): numb
 
 // ---------- Interaction engine (37 rules + 4g paracetamol limit) ----------
 export function checkInteractions(
+  items: CabinetItem[],
+  extras: string[],
+  molMap: Record<string, Molecule>,
+  brMap: Record<string, Brand>
+): InteractionWarning[] {
+  const entities: { id: string; mol?: string; name: string; tokens: Set<string> }[] = [];
