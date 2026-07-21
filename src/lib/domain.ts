@@ -77,3 +77,8 @@ export const courseActive = (it: CabinetItem, onDay = todayDate()): boolean =>
 export const cheapestEq = (b: Brand, brands: Brand[]): Brand => {
   const eq = brands.filter(x => sameSF(x, b)).sort((x, y) => x.unit - y.unit);
   return eq[0] || b;
+};
+
+export const itemMonthly = (it: CabinetItem, brMap: Record<string, Brand>): number => {
+  const b = brMap[it.brand];
+  if (!b || !courseActive(it)) return 0;
