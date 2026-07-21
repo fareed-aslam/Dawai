@@ -82,3 +82,8 @@ export const cheapestEq = (b: Brand, brands: Brand[]): Brand => {
 export const itemMonthly = (it: CabinetItem, brMap: Record<string, Brand>): number => {
   const b = brMap[it.brand];
   if (!b || !courseActive(it)) return 0;
+  return b.unit * it.dose * 30;
+};
+
+// ---------- Interaction engine (37 rules + 4g paracetamol limit) ----------
+export function checkInteractions(
