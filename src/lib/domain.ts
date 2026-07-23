@@ -93,3 +93,8 @@ export function checkInteractions(
   brMap: Record<string, Brand>
 ): InteractionWarning[] {
   const entities: { id: string; mol?: string; name: string; tokens: Set<string> }[] = [];
+
+  items.forEach(it => {
+    const b = brMap[it.brand];
+    if (!b) return;
+    const m = molMap[b.mol];
