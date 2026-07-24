@@ -114,3 +114,8 @@ export function checkInteractions(
       id: 'ex:' + eid,
       name: e.en,
       tokens: new Set([eid]),
+    });
+  });
+
+  const out: InteractionWarning[] = [];
+
