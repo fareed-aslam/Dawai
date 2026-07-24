@@ -119,3 +119,8 @@ export function checkInteractions(
 
   const out: InteractionWarning[] = [];
 
+  for (const r of INTERACTIONS) {
+    if (r.dup) {
+      const hits = entities.filter(e => e.mol && e.tokens.has(r.dup!));
+      const distinctMols = new Set(hits.map(h => h.mol));
+      if (distinctMols.size >= 2) {
