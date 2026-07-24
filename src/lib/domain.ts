@@ -140,3 +140,9 @@ export function checkInteractions(
       for (const ah of aHits) {
         for (const bh of bHits) {
           if (ah.id !== bh.id) {
+            matched = true;
+            partyNames.add(ah.name);
+            partyNames.add(bh.name);
+          }
+        }
+      }
