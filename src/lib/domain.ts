@@ -156,3 +156,8 @@ export function checkInteractions(
         });
       }
     }
+  }
+
+  // Paracetamol 4g / day limit
+  const paraMol = molMap.paracetamol;
+  const mg = items
