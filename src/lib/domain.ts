@@ -135,3 +135,8 @@ export function checkInteractions(
     } else if (r.a && r.b) {
       const aHits = entities.filter(e => r.a!.some(tok => e.tokens.has(tok)));
       const bHits = entities.filter(e => r.b!.some(tok => e.tokens.has(tok)));
+      let matched = false;
+      const partyNames = new Set<string>();
+      for (const ah of aHits) {
+        for (const bh of bHits) {
+          if (ah.id !== bh.id) {
