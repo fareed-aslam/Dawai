@@ -103,3 +103,9 @@ export function checkInteractions(
       id: it.id,
       mol: m.id,
       name: b.name,
+      tokens: new Set([m.id, ...(m.groups || [])]),
+    });
+  });
+
+  extras.forEach(eid => {
+    const e = EXTRA_MAP[eid];
