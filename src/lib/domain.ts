@@ -146,3 +146,8 @@ export function checkInteractions(
           }
         }
       }
+      if (matched) {
+        out.push({
+          sev: r.sev,
+          t: r.t,
+          parties: [...partyNames],
