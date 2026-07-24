@@ -161,3 +161,9 @@ export function checkInteractions(
   // Paracetamol 4g / day limit
   const paraMol = molMap.paracetamol;
   const mg = items
+    .filter(it => brMap[it.brand]?.mol === 'paracetamol')
+    .reduce((s, it) => s + mgPerUnit(brMap[it.brand]) * it.dose, 0);
+  if (paraMol?.maxDaily && mg > paraMol.maxDaily) {
+    out.push({
+      sev: 'high',
+      t: 'Paracetamol over 4 g / day',
