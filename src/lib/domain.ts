@@ -130,3 +130,8 @@ export function checkInteractions(
           parties: [...new Set(hits.map(h => h.name))],
           en: r.en,
           ur: r.ur,
+        });
+      }
+    } else if (r.a && r.b) {
+      const aHits = entities.filter(e => r.a!.some(tok => e.tokens.has(tok)));
+      const bHits = entities.filter(e => r.b!.some(tok => e.tokens.has(tok)));
