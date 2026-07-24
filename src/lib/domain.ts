@@ -151,3 +151,8 @@ export function checkInteractions(
           sev: r.sev,
           t: r.t,
           parties: [...partyNames],
+          en: r.en,
+          ur: r.ur,
+        });
+      }
+    }
