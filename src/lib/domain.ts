@@ -124,3 +124,9 @@ export function checkInteractions(
       const hits = entities.filter(e => e.mol && e.tokens.has(r.dup!));
       const distinctMols = new Set(hits.map(h => h.mol));
       if (distinctMols.size >= 2) {
+        out.push({
+          sev: r.sev,
+          t: r.t,
+          parties: [...new Set(hits.map(h => h.name))],
+          en: r.en,
+          ur: r.ur,
