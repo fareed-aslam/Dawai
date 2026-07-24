@@ -98,3 +98,8 @@ export function checkInteractions(
     const b = brMap[it.brand];
     if (!b) return;
     const m = molMap[b.mol];
+    if (!m) return;
+    entities.push({
+      id: it.id,
+      mol: m.id,
+      name: b.name,
