@@ -109,3 +109,8 @@ export function checkInteractions(
 
   extras.forEach(eid => {
     const e = EXTRA_MAP[eid];
+    if (!e) return;
+    entities.push({
+      id: 'ex:' + eid,
+      name: e.en,
+      tokens: new Set([eid]),
