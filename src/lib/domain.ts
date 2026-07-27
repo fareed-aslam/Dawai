@@ -273,3 +273,8 @@ export function profileAlerts(
       msg: fill(translate(lang, 'pa_senior'), { mol: molName }),
     });
   }
+
+  return alerts.sort((a, b) => SEV_RANK[a.sev] - SEV_RANK[b.sev]);
+}
+
+export function personAlerts(
