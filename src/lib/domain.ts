@@ -209,3 +209,8 @@ export function profileAlerts(
     }
   });
 
+  (profile.conditions || []).forEach(cd => {
+    const rule = COND_MAP[cd];
+    if (!rule) return;
+    if (rule.high.includes(molId)) {
+      alerts.push({
