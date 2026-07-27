@@ -167,3 +167,8 @@ export function checkInteractions(
     out.push({
       sev: 'high',
       t: 'Paracetamol over 4 g / day',
+      parties: ['Paracetamol'],
+      en: `Total paracetamol across this person's items is ${nf.format(mg)} mg/day — above the 4,000 mg adult limit. Risk of liver damage: remove duplicates or lower the dose.`,
+      ur: `اس فرد کی دواؤں میں پیراسیٹامول کی کل مقدار ${nf.format(mg)} ملی گرام روزانہ ہے — بالغوں کی حد 4000 ملی گرام سے زیادہ۔ جگر کو نقصان کا خطرہ: دوہری دوا ہٹائیں یا خوراک کم کریں۔`,
+    });
+  }
