@@ -177,3 +177,9 @@ export function checkInteractions(
 }
 
 // ---------- Family profile alerts ----------
+export function profileAlerts(
+  profile: FamilyProfile | undefined,
+  molId: string,
+  molMap: Record<string, Molecule>,
+  lang: Lang
+): ProfileAlert[] {
