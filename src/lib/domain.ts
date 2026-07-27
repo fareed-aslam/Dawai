@@ -246,3 +246,8 @@ export function profileAlerts(
       });
     }
   }
+
+  if (profile.lactating && LACT_LIST.includes(molId)) {
+    alerts.push({
+      sev: 'moderate',
+      mol: molId,
