@@ -199,3 +199,8 @@ export function profileAlerts(
         kind: 'allergy',
         msg: fill(translate(lang, 'pa_allergy_high'), { mol: molName, allergy: translate(lang, 'al_' + al) }),
       });
+    } else if (rule.moderate.includes(molId)) {
+      alerts.push({
+        sev: 'moderate',
+        mol: molId,
+        kind: 'allergy',
