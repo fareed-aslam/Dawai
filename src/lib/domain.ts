@@ -220,3 +220,8 @@ export function profileAlerts(
         msg: fill(translate(lang, 'pa_cond_high'), { mol: molName, cond: translate(lang, 'cd_' + cd) }),
       });
     } else if (rule.moderate.includes(molId)) {
+      alerts.push({
+        sev: 'moderate',
+        mol: molId,
+        kind: 'condition',
+        msg: fill(translate(lang, 'pa_cond_mod'), { mol: molName, cond: translate(lang, 'cd_' + cd) }),
