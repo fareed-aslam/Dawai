@@ -172,3 +172,8 @@ export function checkInteractions(
       ur: `اس فرد کی دواؤں میں پیراسیٹامول کی کل مقدار ${nf.format(mg)} ملی گرام روزانہ ہے — بالغوں کی حد 4000 ملی گرام سے زیادہ۔ جگر کو نقصان کا خطرہ: دوہری دوا ہٹائیں یا خوراک کم کریں۔`,
     });
   }
+
+  return out.sort((x, y) => SEV_RANK[x.sev] - SEV_RANK[y.sev]);
+}
+
+// ---------- Family profile alerts ----------
