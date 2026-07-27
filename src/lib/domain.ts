@@ -262,3 +262,8 @@ export function profileAlerts(
       mol: molId,
       kind: 'age',
       msg: fill(translate(lang, 'pa_child'), { mol: molName }),
+    });
+  }
+
+  if (profile.age === 'senior' && SENIOR_CAUTION.includes(molId)) {
+    alerts.push({
