@@ -251,3 +251,9 @@ export function profileAlerts(
     alerts.push({
       sev: 'moderate',
       mol: molId,
+      kind: 'lactation',
+      msg: fill(translate(lang, 'pa_lact'), { mol: molName }),
+    });
+  }
+
+  if ((profile.age === 'infant' || profile.age === 'child') && CHILD_AVOID.includes(molId)) {
