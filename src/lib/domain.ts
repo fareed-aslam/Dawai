@@ -230,3 +230,9 @@ export function profileAlerts(
   });
 
   if (profile.pregnant) {
+    if (PREG_HIGH.includes(molId)) {
+      alerts.push({
+        sev: 'high',
+        mol: molId,
+        kind: 'pregnancy',
+        msg: fill(translate(lang, 'pa_preg_high'), { mol: molName }),
