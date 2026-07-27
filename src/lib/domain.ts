@@ -193,3 +193,9 @@ export function profileAlerts(
     const rule = ALLERGY_MAP[al];
     if (!rule) return;
     if (rule.high.includes(molId)) {
+      alerts.push({
+        sev: 'high',
+        mol: molId,
+        kind: 'allergy',
+        msg: fill(translate(lang, 'pa_allergy_high'), { mol: molName, allergy: translate(lang, 'al_' + al) }),
+      });
