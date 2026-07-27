@@ -183,3 +183,8 @@ export function profileAlerts(
   molMap: Record<string, Molecule>,
   lang: Lang
 ): ProfileAlert[] {
+  if (!profile) return [];
+  const m = molMap[molId];
+  if (!m) return [];
+  const molName = localizedName(lang, m);
+  const alerts: ProfileAlert[] = [];
