@@ -204,3 +204,8 @@ export function profileAlerts(
         sev: 'moderate',
         mol: molId,
         kind: 'allergy',
+        msg: fill(translate(lang, 'pa_allergy_mod'), { mol: molName, allergy: translate(lang, 'al_' + al) }),
+      });
+    }
+  });
+
