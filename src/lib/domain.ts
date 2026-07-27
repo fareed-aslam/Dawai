@@ -257,3 +257,8 @@ export function profileAlerts(
   }
 
   if ((profile.age === 'infant' || profile.age === 'child') && CHILD_AVOID.includes(molId)) {
+    alerts.push({
+      sev: 'high',
+      mol: molId,
+      kind: 'age',
+      msg: fill(translate(lang, 'pa_child'), { mol: molName }),
