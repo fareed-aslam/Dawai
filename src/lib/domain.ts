@@ -236,3 +236,8 @@ export function profileAlerts(
         mol: molId,
         kind: 'pregnancy',
         msg: fill(translate(lang, 'pa_preg_high'), { mol: molName }),
+      });
+    } else if (PREG_MOD.includes(molId)) {
+      alerts.push({
+        sev: 'moderate',
+        mol: molId,
