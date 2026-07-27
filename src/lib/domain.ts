@@ -188,3 +188,8 @@ export function profileAlerts(
   if (!m) return [];
   const molName = localizedName(lang, m);
   const alerts: ProfileAlert[] = [];
+
+  (profile.allergies || []).forEach(al => {
+    const rule = ALLERGY_MAP[al];
+    if (!rule) return;
+    if (rule.high.includes(molId)) {
