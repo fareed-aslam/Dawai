@@ -225,3 +225,8 @@ export function profileAlerts(
         mol: molId,
         kind: 'condition',
         msg: fill(translate(lang, 'pa_cond_mod'), { mol: molName, cond: translate(lang, 'cd_' + cd) }),
+      });
+    }
+  });
+
+  if (profile.pregnant) {
