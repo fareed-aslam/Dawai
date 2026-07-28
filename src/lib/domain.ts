@@ -294,3 +294,8 @@ export function personAlerts(
     if (!b) return;
     profileAlerts(prof, b.mol, molMap, lang).forEach(a => {
       const k = `${a.mol}|${a.kind}|${a.msg}`;
+      if (!seen.has(k)) {
+        seen.add(k);
+        out.push({ ...a, brandName: b.name });
+      }
+    });
