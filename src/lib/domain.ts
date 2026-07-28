@@ -283,3 +283,8 @@ export function personAlerts(
   profiles: FamilyProfile[],
   molMap: Record<string, Molecule>,
   brMap: Record<string, Brand>,
+  lang: Lang
+): ProfileAlert[] {
+  const prof = profiles.find(p => p.who === who);
+  if (!prof) return [];
+  const out: ProfileAlert[] = [];
