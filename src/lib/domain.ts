@@ -278,3 +278,8 @@ export function profileAlerts(
 }
 
 export function personAlerts(
+  who: string,
+  items: CabinetItem[],
+  profiles: FamilyProfile[],
+  molMap: Record<string, Molecule>,
+  brMap: Record<string, Brand>,
