@@ -299,3 +299,8 @@ export function personAlerts(
         out.push({ ...a, brandName: b.name });
       }
     });
+  });
+  return out.sort((a, b) => SEV_RANK[a.sev] - SEV_RANK[b.sev]);
+}
+
+// ---------- Stock & expiry ----------
