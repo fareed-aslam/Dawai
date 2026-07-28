@@ -288,3 +288,9 @@ export function personAlerts(
   const prof = profiles.find(p => p.who === who);
   if (!prof) return [];
   const out: ProfileAlert[] = [];
+  const seen = new Set<string>();
+  items.forEach(it => {
+    const b = brMap[it.brand];
+    if (!b) return;
+    profileAlerts(prof, b.mol, molMap, lang).forEach(a => {
+      const k = `${a.mol}|${a.kind}|${a.msg}`;
