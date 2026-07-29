@@ -304,3 +304,9 @@ export function personAlerts(
 }
 
 // ---------- Stock & expiry ----------
+export function expiryStatus(ym?: string): { status: 'unknown' | 'expired' | 'soon' | 'ok'; daysLeft: number | null } {
+  if (!ym || !/^\d{4}-\d{2}$/.test(ym)) return { status: 'unknown', daysLeft: null };
+  const [y, m] = ym.split('-').map(Number);
+  const lastDay = new Date(y, m, 0); // last day of month
+  const daysLeft = diffDays(lastDay, todayDate());
+  if (daysLeft < 0) return { status: 'expired', daysLeft };
