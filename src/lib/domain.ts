@@ -320,3 +320,8 @@ export function daysOfStock(it: CabinetItem): number | null {
 }
 
 export function isLiquidOld(it: CabinetItem, brMap: Record<string, Brand>): boolean {
+  const b = brMap[it.brand];
+  if (!b || !it.opened) return false;
+  if (!['syrup', 'suspension', 'drops'].includes(b.form)) return false;
+  return diffDays(todayDate(), it.opened) > 28;
+}
