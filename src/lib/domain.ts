@@ -310,3 +310,8 @@ export function expiryStatus(ym?: string): { status: 'unknown' | 'expired' | 'so
   const lastDay = new Date(y, m, 0); // last day of month
   const daysLeft = diffDays(lastDay, todayDate());
   if (daysLeft < 0) return { status: 'expired', daysLeft };
+  if (daysLeft <= 90) return { status: 'soon', daysLeft };
+  return { status: 'ok', daysLeft };
+}
+
+export function daysOfStock(it: CabinetItem): number | null {
