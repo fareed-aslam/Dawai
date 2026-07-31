@@ -315,3 +315,8 @@ export function expiryStatus(ym?: string): { status: 'unknown' | 'expired' | 'so
 }
 
 export function daysOfStock(it: CabinetItem): number | null {
+  if (it.qty == null || it.qty < 0 || !it.dose) return null;
+  return Math.floor(it.qty / it.dose);
+}
+
+export function isLiquidOld(it: CabinetItem, brMap: Record<string, Brand>): boolean {
