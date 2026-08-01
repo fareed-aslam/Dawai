@@ -347,3 +347,8 @@ export const RX_COLORS = ['#0f9d8a', '#e4603d', '#6b4fc8', '#2c6fcf', '#b87a00',
 export function rxCalc(item: RxItem, brMap: Record<string, Brand>, allBrands: Brand[]) {
   const b = brMap[item.brand];
   if (!b) return null;
+  const totalUnits = item.dose * item.freq * item.days;
+  const packs = Math.ceil(totalUnits / b.units);
+  const cost = packs * b.mrp;
+  const cheap = cheapestEq(b, allBrands);
+  const cheapPacks = Math.ceil(totalUnits / cheap.units);
