@@ -389,3 +389,8 @@ export function scheduledOn(
   });
   return out.sort((a, b) => a.tm.localeCompare(b.tm));
 }
+
+export function adherenceOn(
+  dayStr: string,
+  items: CabinetItem[],
+  takenMap: Record<string, string[]>,
