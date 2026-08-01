@@ -341,3 +341,9 @@ export const STD_TIMES: Record<number, string[]> = {
   3: ['08:00', '14:00', '20:00'],
   4: ['06:00', '12:00', '18:00', '22:00'],
 };
+
+export const RX_COLORS = ['#0f9d8a', '#e4603d', '#6b4fc8', '#2c6fcf', '#b87a00', '#c53d3d'];
+
+export function rxCalc(item: RxItem, brMap: Record<string, Brand>, allBrands: Brand[]) {
+  const b = brMap[item.brand];
+  if (!b) return null;
