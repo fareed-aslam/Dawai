@@ -368,3 +368,8 @@ export function rxTotals(rx: Prescription, brMap: Record<string, Brand>, allBran
     }
   });
   return { cost, cheapCost, saving: Math.max(0, cost - cheapCost) };
+}
+
+// ---------- Reminders & Adherence ----------
+export const doseKey = (it: { id: string }, tm: string) => `${it.id}@${tm}`;
+
