@@ -325,3 +325,9 @@ export function isLiquidOld(it: CabinetItem, brMap: Record<string, Brand>): bool
   if (!['syrup', 'suspension', 'drops'].includes(b.form)) return false;
   return diffDays(todayDate(), it.opened) > 28;
 }
+
+export function stockIssues(items: CabinetItem[], brMap: Record<string, Brand>) {
+  return items.filter(it => {
+    const ex = expiryStatus(it.expiry);
+    const dos = daysOfStock(it);
+    return ex.status === 'expired' || ex.status === 'soon' || (dos != null && dos <= 7) || isLiquidOld(it, brMap);
