@@ -352,3 +352,8 @@ export function rxCalc(item: RxItem, brMap: Record<string, Brand>, allBrands: Br
   const cost = packs * b.mrp;
   const cheap = cheapestEq(b, allBrands);
   const cheapPacks = Math.ceil(totalUnits / cheap.units);
+  const cheapCost = cheapPacks * cheap.mrp;
+  const end = dkey(addDays(item.start, Math.max(0, item.days - 1)));
+  return { b, totalUnits, packs, cost, cheap, cheapPacks, cheapCost, saving: Math.max(0, cost - cheapCost), end };
+}
+
