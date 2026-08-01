@@ -373,3 +373,8 @@ export function rxTotals(rx: Prescription, brMap: Record<string, Brand>, allBran
 // ---------- Reminders & Adherence ----------
 export const doseKey = (it: { id: string }, tm: string) => `${it.id}@${tm}`;
 
+export function scheduledOn(
+  dayStr: string,
+  items: CabinetItem[],
+  brMap: Record<string, Brand>
+): { it: CabinetItem; tm: string }[] {
