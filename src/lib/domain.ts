@@ -336,3 +336,8 @@ export function stockIssues(items: CabinetItem[], brMap: Record<string, Brand>) 
 
 // ---------- Prescriptions ----------
 export const STD_TIMES: Record<number, string[]> = {
+  1: ['08:00'],
+  2: ['08:00', '20:00'],
+  3: ['08:00', '14:00', '20:00'],
+  4: ['06:00', '12:00', '18:00', '22:00'],
+};
