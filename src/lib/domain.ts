@@ -331,3 +331,8 @@ export function stockIssues(items: CabinetItem[], brMap: Record<string, Brand>) 
     const ex = expiryStatus(it.expiry);
     const dos = daysOfStock(it);
     return ex.status === 'expired' || ex.status === 'soon' || (dos != null && dos <= 7) || isLiquidOld(it, brMap);
+  });
+}
+
+// ---------- Prescriptions ----------
+export const STD_TIMES: Record<number, string[]> = {
