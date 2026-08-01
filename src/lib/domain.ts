@@ -378,3 +378,9 @@ export function scheduledOn(
   items: CabinetItem[],
   brMap: Record<string, Brand>
 ): { it: CabinetItem; tm: string }[] {
+  const day = parseDay(dayStr);
+  if (!day) return [];
+  const out: { it: CabinetItem; tm: string }[] = [];
+  items.forEach(it => {
+    if (!brMap[it.brand] || !it.times?.length) return;
+    if (it.added && diffDays(dayStr, it.added) < 0) return;
