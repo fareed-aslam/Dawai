@@ -394,3 +394,9 @@ export function adherenceOn(
   dayStr: string,
   items: CabinetItem[],
   takenMap: Record<string, string[]>,
+  brMap: Record<string, Brand>
+): number | null {
+  const sched = scheduledOn(dayStr, items, brMap);
+  if (!sched.length) return null;
+  const taken = new Set(takenMap[dayStr] || []);
+  const hit = sched.filter(s => taken.has(doseKey(s.it, s.tm))).length;
