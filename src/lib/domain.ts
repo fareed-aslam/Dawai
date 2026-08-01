@@ -400,3 +400,8 @@ export function adherenceOn(
   if (!sched.length) return null;
   const taken = new Set(takenMap[dayStr] || []);
   const hit = sched.filter(s => taken.has(doseKey(s.it, s.tm))).length;
+  return hit / sched.length;
+}
+
+export function adherenceStreak(
+  items: CabinetItem[],
