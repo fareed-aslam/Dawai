@@ -384,3 +384,8 @@ export function scheduledOn(
   items.forEach(it => {
     if (!brMap[it.brand] || !it.times?.length) return;
     if (it.added && diffDays(dayStr, it.added) < 0) return;
+    if (it.until && diffDays(it.until, dayStr) < 0) return;
+    it.times.forEach(tm => out.push({ it, tm }));
+  });
+  return out.sort((a, b) => a.tm.localeCompare(b.tm));
+}
