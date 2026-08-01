@@ -362,3 +362,9 @@ export function rxTotals(rx: Prescription, brMap: Record<string, Brand>, allBran
   let cheapCost = 0;
   rx.items.forEach(it => {
     const c = rxCalc(it, brMap, allBrands);
+    if (c) {
+      cost += c.cost;
+      cheapCost += c.cheapCost;
+    }
+  });
+  return { cost, cheapCost, saving: Math.max(0, cost - cheapCost) };
