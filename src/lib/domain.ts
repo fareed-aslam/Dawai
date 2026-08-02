@@ -415,3 +415,9 @@ export function adherenceStreak(
     const dayStr = dkey(addDays(todayDate(), -i));
     if (adherenceOn(dayStr, items, takenMap, brMap) === 1) n++;
     else break;
+  }
+  return n;
+}
+
+// ---------- Antibiotic Stewardship ----------
+export function courseStats(course: AbxCourse, takenMap: Record<string, string[]>) {
