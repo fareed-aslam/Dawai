@@ -405,3 +405,8 @@ export function adherenceOn(
 
 export function adherenceStreak(
   items: CabinetItem[],
+  takenMap: Record<string, string[]>,
+  brMap: Record<string, Brand>
+): number {
+  let n = 0;
+  const todayStr = dkey(todayDate());
