@@ -410,3 +410,8 @@ export function adherenceStreak(
 ): number {
   let n = 0;
   const todayStr = dkey(todayDate());
+  const todayFull = adherenceOn(todayStr, items, takenMap, brMap) === 1;
+  for (let i = todayFull ? 0 : 1; i < 365; i++) {
+    const dayStr = dkey(addDays(todayDate(), -i));
+    if (adherenceOn(dayStr, items, takenMap, brMap) === 1) n++;
+    else break;
