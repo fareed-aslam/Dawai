@@ -431,3 +431,9 @@ export function courseStats(course: AbxCourse, takenMap: Record<string, string[]
     const k = dkey(addDays(course.start, i));
     const list = takenMap[k] || [];
     taken += list.filter(x => x.startsWith(course.itemId + '@')).length;
+  }
+  taken = Math.min(expected, taken);
+
+  const daysElapsed = Math.max(0, Math.min(course.days, diffDays(today, course.start) + 1));
+  const expectedSoFar = daysElapsed * course.perDay;
+  const ended = diffDays(today, endDate) > 0;
