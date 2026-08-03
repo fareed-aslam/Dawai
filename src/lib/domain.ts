@@ -426,3 +426,8 @@ export function courseStats(course: AbxCourse, takenMap: Record<string, string[]
   const endStr = dkey(endDate);
   const today = todayDate();
 
+  let taken = 0;
+  for (let i = 0; i < course.days; i++) {
+    const k = dkey(addDays(course.start, i));
+    const list = takenMap[k] || [];
+    taken += list.filter(x => x.startsWith(course.itemId + '@')).length;
