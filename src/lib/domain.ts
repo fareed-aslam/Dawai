@@ -421,3 +421,8 @@ export function adherenceStreak(
 
 // ---------- Antibiotic Stewardship ----------
 export function courseStats(course: AbxCourse, takenMap: Record<string, string[]>) {
+  const expected = course.days * course.perDay;
+  const endDate = addDays(course.start, Math.max(0, course.days - 1));
+  const endStr = dkey(endDate);
+  const today = todayDate();
+
