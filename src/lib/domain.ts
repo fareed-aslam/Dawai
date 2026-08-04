@@ -447,3 +447,8 @@ export function courseStats(course: AbxCourse, takenMap: Record<string, string[]
   } else if (expectedSoFar - taken > course.perDay) {
     status = 'late';
   } else {
+    status = 'ongoing';
+  }
+
+  const leftover = status === 'stopped' || status === 'incomplete' ? Math.max(0, expected - taken) : 0;
+  return { expected, taken, pct, endStr, status, leftover, ended, expectedSoFar };
