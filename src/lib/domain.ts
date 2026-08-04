@@ -558,3 +558,8 @@ export function biggestPriceGap(molecules: Molecule[], brands: Brand[]) {
     Object.values(groups).forEach(u => {
       if (u.length < 2) return;
       const r = Math.max(...u) / Math.min(...u);
+      if (r > gap.r) gap = { r, m };
+    });
+  });
+  return gap;
+}
