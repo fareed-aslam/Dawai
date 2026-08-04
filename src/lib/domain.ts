@@ -532,3 +532,8 @@ export function suggestItems(query: string, index: SearchSuggestion[]): SearchSu
   return index
     .map(it => {
       let s = 0;
+      for (const k of it.keys) {
+        const kk = k.toLowerCase();
+        if (kk === q) s = Math.max(s, 3);
+        else if (kk.startsWith(q)) s = Math.max(s, 2);
+        else if (kk.includes(q)) s = Math.max(s, 1);
