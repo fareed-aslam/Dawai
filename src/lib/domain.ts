@@ -442,3 +442,8 @@ export function courseStats(course: AbxCourse, takenMap: Record<string, string[]
   let status: 'stopped' | 'complete' | 'incomplete' | 'late' | 'ongoing' = 'ongoing';
   if (course.stopped) {
     status = 'stopped';
+  } else if (ended) {
+    status = pct >= 90 ? 'complete' : 'incomplete';
+  } else if (expectedSoFar - taken > course.perDay) {
+    status = 'late';
+  } else {
