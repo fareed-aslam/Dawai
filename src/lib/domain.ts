@@ -511,3 +511,8 @@ export function buildSearchIndex(
     ix.push({
       type: 'class',
       label: translate(lang, 'tc_' + tc),
+      sub: translate('ur', 'tc_' + tc),
+      tc,
+      keys: [
+        translate('en', 'tc_' + tc),
+        translate('ur', 'tc_' + tc),
