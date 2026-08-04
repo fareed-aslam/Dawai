@@ -474,3 +474,8 @@ export function buildSearchIndex(
   lang: Lang
 ): SearchSuggestion[] {
   const ix: SearchSuggestion[] = [];
+  molecules.forEach(m => {
+    ix.push({
+      type: 'molecule',
+      label: m.en,
+      sub: m.cls,
