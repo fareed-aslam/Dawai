@@ -489,3 +489,9 @@ export function buildSearchIndex(
         sub: m.en,
         mol: m.id,
         keys: [tag],
+      });
+    });
+  });
+
+  const seen = new Set<string>();
+  brands.forEach(b => {
