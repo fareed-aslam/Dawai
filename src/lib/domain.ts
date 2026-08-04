@@ -463,3 +463,8 @@ export function completionStreak(courses: AbxCourse[], takenMap: Record<string, 
     if (st.status === 'complete') s++;
     else break;
   }
+  return s;
+}
+
+// ---------- Search Index ----------
+export function buildSearchIndex(
