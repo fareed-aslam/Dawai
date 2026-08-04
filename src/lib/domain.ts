@@ -505,3 +505,9 @@ export function buildSearchIndex(
       brand: b.id,
       keys: [b.name],
     });
+  });
+
+  TC_LIST.forEach((tc: TherapeuticClass) => {
+    ix.push({
+      type: 'class',
+      label: translate(lang, 'tc_' + tc),
