@@ -437,3 +437,8 @@ export function courseStats(course: AbxCourse, takenMap: Record<string, string[]
   const daysElapsed = Math.max(0, Math.min(course.days, diffDays(today, course.start) + 1));
   const expectedSoFar = daysElapsed * course.perDay;
   const ended = diffDays(today, endDate) > 0;
+  const pct = expected > 0 ? Math.round((taken / expected) * 100) : 0;
+
+  let status: 'stopped' | 'complete' | 'incomplete' | 'late' | 'ongoing' = 'ongoing';
+  if (course.stopped) {
+    status = 'stopped';
