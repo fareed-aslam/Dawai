@@ -526,3 +526,9 @@ export function buildSearchIndex(
 }
 
 export function suggestItems(query: string, index: SearchSuggestion[]): SearchSuggestion[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return [];
+  const pri: Record<string, number> = { brand: 0, molecule: 1, condition: 2, class: 3 };
+  return index
+    .map(it => {
+      let s = 0;
