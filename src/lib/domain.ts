@@ -484,3 +484,8 @@ export function buildSearchIndex(
     });
     (m.tags || []).forEach(tag => {
       ix.push({
+        type: 'condition',
+        label: tag,
+        sub: m.en,
+        mol: m.id,
+        keys: [tag],
