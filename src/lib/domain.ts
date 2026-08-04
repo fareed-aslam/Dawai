@@ -548,3 +548,8 @@ export function suggestItems(query: string, index: SearchSuggestion[]): SearchSu
 
 export function biggestPriceGap(molecules: Molecule[], brands: Brand[]) {
   let gap = { r: 1, m: molecules[0] };
+  molecules.forEach(m => {
+    const groups: Record<string, number[]> = {};
+    brands
+      .filter(b => b.mol === m.id)
+      .forEach(b => {
