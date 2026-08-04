@@ -500,3 +500,8 @@ export function buildSearchIndex(
     ix.push({
       type: 'brand',
       label: b.name,
+      sub: `${b.mfr} · ${molMap[b.mol].en}`,
+      mol: b.mol,
+      brand: b.id,
+      keys: [b.name],
+    });
