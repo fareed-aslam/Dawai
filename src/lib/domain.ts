@@ -458,3 +458,8 @@ export function completionStreak(courses: AbxCourse[], takenMap: Record<string, 
   const sorted = [...courses].sort((a, b) => b.start.localeCompare(a.start));
   let s = 0;
   for (const c of sorted) {
+    const st = courseStats(c, takenMap);
+    if (st.status === 'ongoing' || st.status === 'late') continue;
+    if (st.status === 'complete') s++;
+    else break;
+  }
