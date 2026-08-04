@@ -542,3 +542,9 @@ export function suggestItems(query: string, index: SearchSuggestion[]): SearchSu
     })
     .filter(x => x.s > 0)
     .sort((a, b) => b.s - a.s || pri[a.it.type] - pri[b.it.type] || a.it.label.localeCompare(b.it.label))
+    .slice(0, 8)
+    .map(x => x.it);
+}
+
+export function biggestPriceGap(molecules: Molecule[], brands: Brand[]) {
+  let gap = { r: 1, m: molecules[0] };
