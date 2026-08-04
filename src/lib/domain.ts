@@ -468,3 +468,9 @@ export function completionStreak(courses: AbxCourse[], takenMap: Record<string, 
 
 // ---------- Search Index ----------
 export function buildSearchIndex(
+  molecules: Molecule[],
+  brands: Brand[],
+  molMap: Record<string, Molecule>,
+  lang: Lang
+): SearchSuggestion[] {
+  const ix: SearchSuggestion[] = [];
