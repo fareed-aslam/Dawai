@@ -516,3 +516,8 @@ export function buildSearchIndex(
       keys: [
         translate('en', 'tc_' + tc),
         translate('ur', 'tc_' + tc),
+        translate('sd', 'tc_' + tc),
+        translate('ps', 'tc_' + tc),
+      ],
+    });
+  });
