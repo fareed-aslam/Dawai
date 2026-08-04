@@ -8,3 +8,8 @@ const CSV_ALIASES: Record<string, string[]> = {
   tc: ['tc', 'therapeutic class', 'category', 'group'],
   cls: ['class', 'drug class', 'pharmacology'],
   uses: ['uses', 'used for', 'indication', 'indications'],
+  uses_ur: ['uses_ur', 'indication_ur'],
+  counsel: ['counsel', 'counselling', 'advice', 'note'],
+  brand: ['brand', 'brand name', 'trade name', 'product', 'medicine'],
+  manufacturer: ['manufacturer', 'company', 'mfr', 'pharma', 'maker'],
+  strength: ['strength', 'dose', 'dosage', 'mg'],
