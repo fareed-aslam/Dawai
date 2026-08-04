@@ -521,3 +521,8 @@ export function buildSearchIndex(
       ],
     });
   });
+
+  return ix;
+}
+
+export function suggestItems(query: string, index: SearchSuggestion[]): SearchSuggestion[] {
