@@ -479,3 +479,8 @@ export function buildSearchIndex(
       type: 'molecule',
       label: m.en,
       sub: m.cls,
+      mol: m.id,
+      keys: [m.en, m.ur, m.sd || '', m.ps || '', m.id].filter(Boolean),
+    });
+    (m.tags || []).forEach(tag => {
+      ix.push({
