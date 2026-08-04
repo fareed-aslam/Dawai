@@ -452,3 +452,9 @@ export function courseStats(course: AbxCourse, takenMap: Record<string, string[]
 
   const leftover = status === 'stopped' || status === 'incomplete' ? Math.max(0, expected - taken) : 0;
   return { expected, taken, pct, endStr, status, leftover, ended, expectedSoFar };
+}
+
+export function completionStreak(courses: AbxCourse[], takenMap: Record<string, string[]>): number {
+  const sorted = [...courses].sort((a, b) => b.start.localeCompare(a.start));
+  let s = 0;
+  for (const c of sorted) {
