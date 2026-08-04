@@ -537,3 +537,8 @@ export function suggestItems(query: string, index: SearchSuggestion[]): SearchSu
         if (kk === q) s = Math.max(s, 3);
         else if (kk.startsWith(q)) s = Math.max(s, 2);
         else if (kk.includes(q)) s = Math.max(s, 1);
+      }
+      return { it, s };
+    })
+    .filter(x => x.s > 0)
+    .sort((a, b) => b.s - a.s || pri[a.it.type] - pri[b.it.type] || a.it.label.localeCompare(b.it.label))
