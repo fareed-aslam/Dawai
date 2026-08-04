@@ -495,3 +495,8 @@ export function buildSearchIndex(
 
   const seen = new Set<string>();
   brands.forEach(b => {
+    if (seen.has(b.name) || !molMap[b.mol]) return;
+    seen.add(b.name);
+    ix.push({
+      type: 'brand',
+      label: b.name,
