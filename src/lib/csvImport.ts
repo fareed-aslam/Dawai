@@ -18,3 +18,9 @@ const CSV_ALIASES: Record<string, string[]> = {
   pack: ['pack', 'pack label', 'packing'],
   mrp: ['mrp', 'price', 'pack price', 'retail price', 'rs'],
   originator: ['originator', 'orig', 'innovator'],
+  gtin: ['gtin', 'barcode', 'ean', 'ean13', 'ean-13'],
+};
+
+/** RFC-4180 compliant character-level CSV parser (handles quotes, escaped quotes, CRLF, UTF-8 BOM). */
+export function parseCsv(text: string): string[][] {
+  const s = text.replace(/^\uFEFF/, '');
