@@ -13,3 +13,8 @@ const CSV_ALIASES: Record<string, string[]> = {
   brand: ['brand', 'brand name', 'trade name', 'product', 'medicine'],
   manufacturer: ['manufacturer', 'company', 'mfr', 'pharma', 'maker'],
   strength: ['strength', 'dose', 'dosage', 'mg'],
+  form: ['form', 'dosage form', 'type'],
+  units: ['units', 'pack size', 'packsize', 'qty', 'count', 'tablets', 'capsules'],
+  pack: ['pack', 'pack label', 'packing'],
+  mrp: ['mrp', 'price', 'pack price', 'retail price', 'rs'],
+  originator: ['originator', 'orig', 'innovator'],
