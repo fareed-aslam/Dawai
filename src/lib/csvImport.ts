@@ -45,3 +45,8 @@ export function parseCsv(text: string): string[][] {
     } else if (c === '"') {
       inQ = true;
     } else if (c === ',') {
+      row.push(field);
+      field = '';
+    } else if (c === '\r' || c === '\n') {
+      if (c === '\r' && s[i + 1] === '\n') i++;
+      row.push(field);
