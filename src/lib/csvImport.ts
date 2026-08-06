@@ -87,3 +87,8 @@ export interface CsvImportResult {
  */
 export function importDrapMrp(
   csvText: string,
+  existingMolecules: Molecule[],
+  existingBrands: Brand[],
+  lang: Lang
+): CsvImportResult {
+  const rows = parseCsv(csvText);
