@@ -50,3 +50,8 @@ export function parseCsv(text: string): string[][] {
     } else if (c === '\r' || c === '\n') {
       if (c === '\r' && s[i + 1] === '\n') i++;
       row.push(field);
+      field = '';
+      if (row.some(x => x.trim() !== '')) rows.push(row);
+      row = [];
+    } else {
+      field += c;
