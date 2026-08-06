@@ -66,3 +66,8 @@ function csvColumns(header: string[]): Record<string, number> {
   const norm = header.map(h => h.trim().toLowerCase().replace(/\s+/g, ' '));
   const col: Record<string, number> = {};
   Object.entries(CSV_ALIASES).forEach(([key, names]) => {
+    const idx = norm.findIndex(h => names.includes(h));
+    if (idx >= 0) col[key] = idx;
+  });
+  return col;
+}
