@@ -29,3 +29,8 @@ export function parseCsv(text: string): string[][] {
   let field = '';
   let inQ = false;
 
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (inQ) {
+      if (c === '"') {
+        if (s[i + 1] === '"') {
