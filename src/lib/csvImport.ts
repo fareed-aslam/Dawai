@@ -81,3 +81,9 @@ export interface CsvImportResult {
 }
 
 /**
+ * Enhanced DRAP-style CSV importer (implements Student Extension #1):
+ * - Matches existing molecules OR automatically creates new Molecule records when unknown molecules appear
+ *   using optional `molecule_ur`, `tc`, `class`, `uses`, `uses_ur`, `counsel` columns (with sensible defaults).
+ */
+export function importDrapMrp(
+  csvText: string,
