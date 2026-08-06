@@ -60,3 +60,9 @@ export function parseCsv(text: string): string[][] {
   row.push(field);
   if (row.some(x => x.trim() !== '')) rows.push(row);
   return rows;
+}
+
+function csvColumns(header: string[]): Record<string, number> {
+  const norm = header.map(h => h.trim().toLowerCase().replace(/\s+/g, ' '));
+  const col: Record<string, number> = {};
+  Object.entries(CSV_ALIASES).forEach(([key, names]) => {
