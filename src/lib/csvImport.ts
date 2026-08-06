@@ -76,3 +76,8 @@ export interface CsvImportResult {
   ok: BrandRow[];
   newMolecules: Molecule[];
   bad: { row: number; reason: string }[];
+  gtin: Record<string, string>;
+  cols: Record<string, number> | null;
+}
+
+/**
