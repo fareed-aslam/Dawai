@@ -34,3 +34,8 @@ export function parseCsv(text: string): string[][] {
     if (inQ) {
       if (c === '"') {
         if (s[i + 1] === '"') {
+          field += '"';
+          i++;
+        } else {
+          inQ = false;
+        }
