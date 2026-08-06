@@ -71,3 +71,8 @@ function csvColumns(header: string[]): Record<string, number> {
   });
   return col;
 }
+
+export interface CsvImportResult {
+  ok: BrandRow[];
+  newMolecules: Molecule[];
+  bad: { row: number; reason: string }[];
