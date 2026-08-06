@@ -24,3 +24,8 @@ const CSV_ALIASES: Record<string, string[]> = {
 /** RFC-4180 compliant character-level CSV parser (handles quotes, escaped quotes, CRLF, UTF-8 BOM). */
 export function parseCsv(text: string): string[][] {
   const s = text.replace(/^\uFEFF/, '');
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let field = '';
+  let inQ = false;
+
