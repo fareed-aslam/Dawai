@@ -55,3 +55,8 @@ export function parseCsv(text: string): string[][] {
       row = [];
     } else {
       field += c;
+    }
+  }
+  row.push(field);
+  if (row.some(x => x.trim() !== '')) rows.push(row);
+  return rows;
