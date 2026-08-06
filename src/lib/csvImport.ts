@@ -97,3 +97,8 @@ export function importDrapMrp(
   const col = csvColumns(rows[0]);
   const required = ['molecule', 'brand', 'manufacturer', 'strength', 'form', 'units', 'mrp'];
   if (required.some(k => col[k] == null)) {
+    return {
+      ok: [],
+      newMolecules: [],
+      bad: [{ row: 1, reason: translate(lang, 'set_csv_err_cols') }],
+      gtin: {},
