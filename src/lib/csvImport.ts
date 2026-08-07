@@ -108,3 +108,8 @@ export function importDrapMrp(
 
   const ok: BrandRow[] = [];
   const bad: { row: number; reason: string }[] = [];
+  const gtin: Record<string, string> = {};
+  const seenBrands = new Set(existingBrands.map(b => b.id));
+
+  const molByKey = new Map<string, Molecule>();
+  existingMolecules.forEach(m => {
