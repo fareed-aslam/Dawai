@@ -102,3 +102,9 @@ export function importDrapMrp(
       newMolecules: [],
       bad: [{ row: 1, reason: translate(lang, 'set_csv_err_cols') }],
       gtin: {},
+      cols: col,
+    };
+  }
+
+  const ok: BrandRow[] = [];
+  const bad: { row: number; reason: string }[] = [];
