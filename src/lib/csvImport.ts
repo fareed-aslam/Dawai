@@ -113,3 +113,8 @@ export function importDrapMrp(
 
   const molByKey = new Map<string, Molecule>();
   existingMolecules.forEach(m => {
+    molByKey.set(m.id.toLowerCase(), m);
+    molByKey.set(m.en.toLowerCase(), m);
+    if (m.ur) molByKey.set(m.ur.trim(), m);
+  });
+
