@@ -134,3 +134,8 @@ export function importDrapMrp(
     if (!rawMol) {
       bad.push({ row: line, reason: `${translate(lang, 'set_csv_err_mol')}: (empty)` });
       return;
+    }
+    if (!FORMS.includes(formRaw)) {
+      bad.push({ row: line, reason: `${translate(lang, 'set_csv_err_form')}: ${get('form')}` });
+      return;
+    }
