@@ -176,3 +176,8 @@ export function importDrapMrp(
         uses: { en: usesEn, ur: usesUr },
         counsel: { en: counselEn, ur: counselUr },
         tags: [molEn.toLowerCase(), molUr, ...usesEn.toLowerCase().split(/[\s,;]+/).filter(w => w.length > 3).slice(0, 4)],
+        imported: true,
+      };
+      molByKey.set(mol.id, mol);
+      molByKey.set(mol.en.toLowerCase(), mol);
+      newMolecules.push(mol);
