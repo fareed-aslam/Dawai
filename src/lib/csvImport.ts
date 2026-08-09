@@ -160,3 +160,8 @@ export function importDrapMrp(
       const tc: TherapeuticClass = TC_LIST.includes(rawTc) ? rawTc : 'other';
       const molEn = rawMol.charAt(0).toUpperCase() + rawMol.slice(1);
       const molUr = get('molecule_ur') || molEn;
+      const cls = get('cls') || 'DRAP imported medicine';
+      const usesEn = get('uses') || `Prescription / OTC medicine containing ${molEn}. Verify indication with your pharmacist.`;
+      const usesUr = get('uses_ur') || `${molUr} پر مشتمل درآمد شدہ دوا۔ استعمال کے لیے فارماسسٹ سے تصدیق کریں۔`;
+      const counselEn = get('counsel') || 'Take exactly as prescribed; verify strength and expiry on the physical carton.';
+      const counselUr = 'ڈاکٹر کی ہدایت کے مطابق لیں؛ ڈبے پر طاقت اور میعاد کی تصدیق کریں۔';
