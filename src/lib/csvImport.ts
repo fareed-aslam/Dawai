@@ -123,3 +123,8 @@ export function importDrapMrp(
   rows.slice(1).forEach((r, i) => {
     const get = (k: string) => (col[k] == null ? '' : String(r[col[k]] ?? '').trim());
     const rawMol = get('molecule');
+    const brandName = get('brand');
+    const mfr = get('manufacturer');
+    const strength = get('strength');
+    const formRaw = get('form').toLowerCase() as DosageForm;
+    const units = +get('units');
