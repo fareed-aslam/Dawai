@@ -155,3 +155,8 @@ export function importDrapMrp(
       if (!molId) {
         bad.push({ row: line, reason: `${translate(lang, 'set_csv_err_mol')}: ${rawMol}` });
         return;
+      }
+      const rawTc = get('tc').toLowerCase() as TherapeuticClass;
+      const tc: TherapeuticClass = TC_LIST.includes(rawTc) ? rawTc : 'other';
+      const molEn = rawMol.charAt(0).toUpperCase() + rawMol.slice(1);
+      const molUr = get('molecule_ur') || molEn;
