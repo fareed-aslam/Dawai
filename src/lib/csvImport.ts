@@ -139,3 +139,8 @@ export function importDrapMrp(
       bad.push({ row: line, reason: `${translate(lang, 'set_csv_err_form')}: ${get('form')}` });
       return;
     }
+    if (!(units > 0) || !(mrp > 0)) {
+      bad.push({ row: line, reason: translate(lang, 'set_csv_err_num') });
+      return;
+    }
+
