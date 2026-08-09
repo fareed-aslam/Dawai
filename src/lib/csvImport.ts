@@ -165,3 +165,8 @@ export function importDrapMrp(
       const usesUr = get('uses_ur') || `${molUr} پر مشتمل درآمد شدہ دوا۔ استعمال کے لیے فارماسسٹ سے تصدیق کریں۔`;
       const counselEn = get('counsel') || 'Take exactly as prescribed; verify strength and expiry on the physical carton.';
       const counselUr = 'ڈاکٹر کی ہدایت کے مطابق لیں؛ ڈبے پر طاقت اور میعاد کی تصدیق کریں۔';
+
+      mol = {
+        id: molId,
+        en: molEn,
+        ur: molUr,
