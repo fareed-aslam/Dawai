@@ -181,3 +181,8 @@ export function importDrapMrp(
       molByKey.set(mol.id, mol);
       molByKey.set(mol.en.toLowerCase(), mol);
       newMolecules.push(mol);
+    }
+
+    const id = slug(`${brandName}-${strength}-${formRaw}`);
+    if (seenBrands.has(id)) {
+      bad.push({ row: line, reason: `${translate(lang, 'set_csv_dup')}: ${brandName}` });
