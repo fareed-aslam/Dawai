@@ -144,3 +144,8 @@ export function importDrapMrp(
       return;
     }
 
+    // Resolve existing molecule or create a new molecule record!
+    let mol =
+      molByKey.get(rawMol.toLowerCase()) ||
+      molByKey.get(slug(rawMol)) ||
+      molByKey.get(rawMol);
