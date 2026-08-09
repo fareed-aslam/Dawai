@@ -118,3 +118,8 @@ export function importDrapMrp(
     if (m.ur) molByKey.set(m.ur.trim(), m);
   });
 
+  const newMolecules: Molecule[] = [];
+
+  rows.slice(1).forEach((r, i) => {
+    const get = (k: string) => (col[k] == null ? '' : String(r[col[k]] ?? '').trim());
+    const rawMol = get('molecule');
