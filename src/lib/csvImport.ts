@@ -128,3 +128,9 @@ export function importDrapMrp(
     const strength = get('strength');
     const formRaw = get('form').toLowerCase() as DosageForm;
     const units = +get('units');
+    const mrp = +get('mrp').replace(/[^0-9.]/g, '');
+    const line = i + 2;
+
+    if (!rawMol) {
+      bad.push({ row: line, reason: `${translate(lang, 'set_csv_err_mol')}: (empty)` });
+      return;
