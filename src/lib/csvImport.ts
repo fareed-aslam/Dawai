@@ -149,3 +149,9 @@ export function importDrapMrp(
       molByKey.get(rawMol.toLowerCase()) ||
       molByKey.get(slug(rawMol)) ||
       molByKey.get(rawMol);
+
+    if (!mol) {
+      const molId = slug(rawMol);
+      if (!molId) {
+        bad.push({ row: line, reason: `${translate(lang, 'set_csv_err_mol')}: ${rawMol}` });
+        return;
