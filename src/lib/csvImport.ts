@@ -191,3 +191,9 @@ export function importDrapMrp(
     seenBrands.add(id);
 
     const pack =
+      get('pack') ||
+      `${units} ${formRaw === 'tablet' ? 'tabs' : formRaw === 'capsule' ? 'caps' : formRaw}`;
+    const orig = /^(1|true|yes|y)$/i.test(get('originator')) ? 1 : 0;
+
+    ok.push([mol.id, brandName, mfr, strength, formRaw, units, pack, mrp, orig]);
+    const code = get('gtin').replace(/\D/g, '');
