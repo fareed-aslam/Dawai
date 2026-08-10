@@ -207,3 +207,8 @@ export function importDrapMrp(
 export function buildSampleCsv(): string {
   const head =
     'molecule,molecule_ur,tc,class,uses,brand,manufacturer,strength,form,units,pack,mrp,originator,gtin';
+  const rows = [
+    'paracetamol,پیراسیٹامول,pain,Analgesic · antipyretic,Fever and mild pain,Disprol,Reckitt,500 mg,tablet,100,100 tabs,390,0,8964000990011',
+    'metformin,میٹفارمن,diabetes,Biguanide,Type 2 diabetes,Neodipar,Sanofi,500 mg,tablet,50,50 tabs,285,0,8964000990028',
+    'febuxostat,فیبکسوسٹیٹ,other,Xanthine oxidase inhibitor,Chronic gout and high uric acid,Zurig,Getz Pharma,40 mg,tablet,20,20 tabs,540,0,8964000990035',
+    'febuxostat,فیبکسوسٹیٹ,other,Xanthine oxidase inhibitor,Chronic gout and high uric acid,Febuget,Sami Pharma,40 mg,tablet,20,20 tabs,380,0,8964000990042',
