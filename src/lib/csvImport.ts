@@ -186,3 +186,8 @@ export function importDrapMrp(
     const id = slug(`${brandName}-${strength}-${formRaw}`);
     if (seenBrands.has(id)) {
       bad.push({ row: line, reason: `${translate(lang, 'set_csv_dup')}: ${brandName}` });
+      return;
+    }
+    seenBrands.add(id);
+
+    const pack =
