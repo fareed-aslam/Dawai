@@ -202,3 +202,8 @@ export function importDrapMrp(
 
   return { ok, newMolecules, bad, gtin, cols: col };
 }
+
+/** Sample CSV demonstrating both new brands on existing molecules AND brand-new molecules! */
+export function buildSampleCsv(): string {
+  const head =
+    'molecule,molecule_ur,tc,class,uses,brand,manufacturer,strength,form,units,pack,mrp,originator,gtin';
