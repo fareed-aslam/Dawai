@@ -197,3 +197,8 @@ export function importDrapMrp(
 
     ok.push([mol.id, brandName, mfr, strength, formRaw, units, pack, mrp, orig]);
     const code = get('gtin').replace(/\D/g, '');
+    if (code.length >= 8) gtin[code] = id;
+  });
+
+  return { ok, newMolecules, bad, gtin, cols: col };
+}
