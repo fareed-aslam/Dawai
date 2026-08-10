@@ -212,3 +212,8 @@ export function buildSampleCsv(): string {
     'metformin,میٹفارمن,diabetes,Biguanide,Type 2 diabetes,Neodipar,Sanofi,500 mg,tablet,50,50 tabs,285,0,8964000990028',
     'febuxostat,فیبکسوسٹیٹ,other,Xanthine oxidase inhibitor,Chronic gout and high uric acid,Zurig,Getz Pharma,40 mg,tablet,20,20 tabs,540,0,8964000990035',
     'febuxostat,فیبکسوسٹیٹ,other,Xanthine oxidase inhibitor,Chronic gout and high uric acid,Febuget,Sami Pharma,40 mg,tablet,20,20 tabs,380,0,8964000990042',
+    'dapagliflozin,ڈاپاگلیفلوزن,diabetes,SGLT2 inhibitor,Type 2 diabetes and heart failure,Forxiga,AstraZeneca,10 mg,tablet,14,14 tabs,1450,1,8964000990059',
+    'dapagliflozin,ڈاپاگلیفلوزن,diabetes,SGLT2 inhibitor,Type 2 diabetes and heart failure,Dapaglyn,Getz Pharma,10 mg,tablet,14,14 tabs,620,0,8964000990066',
+  ];
+  return [head, ...rows].join('\n');
+}
