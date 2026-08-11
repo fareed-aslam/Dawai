@@ -40,3 +40,8 @@ function detectFreq(line: string): number {
   if (/\b(bd|bid|2x|twice|1\+0\+1|q12h|صبح شام)\b/.test(l)) return 2;
   if (/\b(od|hs|once|1\+0\+0|0\+0\+1|q24h|روزانہ)\b/.test(l)) return 1;
   return 2;
+}
+
+function detectDays(line: string): number {
+  const mWeek = line.match(/(\d+)\s*(week|weeks|wk|wks|ہفتہ|ہفتے)/i);
+  if (mWeek) return Math.min(90, Math.max(1, parseInt(mWeek[1], 10) * 7));
