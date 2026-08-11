@@ -50,3 +50,9 @@ function detectDays(line: string): number {
   return 5;
 }
 
+function detectDose(line: string): number {
+  const m = line.match(/\b(\d+)\s*(tab|tabs|cap|caps|tsp|spoon|sachet|puff)/i);
+  if (m) return Math.min(6, Math.max(1, parseInt(m[1], 10)));
+  return 1;
+}
+
