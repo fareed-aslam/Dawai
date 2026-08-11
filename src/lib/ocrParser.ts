@@ -71,3 +71,9 @@ export function parseOcrPrescriptionText(
   molecules: Molecule[]
 ): OcrParseResult {
   const lines = rawText
+    .split(/\r?\n/)
+    .map(l => l.trim())
+    .filter(Boolean);
+
+  let doctor = '';
+  let dx = '';
