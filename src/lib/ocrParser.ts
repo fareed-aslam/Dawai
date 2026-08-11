@@ -19,3 +19,8 @@ export function levenshtein(a: string, b: string): number {
   }
   return dp[n];
 }
+
+export interface OcrMatchedItem extends RxItem {
+  matchedText: string;
+  confidence: number; // 0..100
+  brandName: string;
