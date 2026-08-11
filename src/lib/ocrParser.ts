@@ -66,3 +66,8 @@ function detectStrengthNum(line: string): string | null {
  * and extracts dosage, frequency (OD/BD/TDS/QID/1+0+1), and duration (days/weeks).
  */
 export function parseOcrPrescriptionText(
+  rawText: string,
+  brands: Brand[],
+  molecules: Molecule[]
+): OcrParseResult {
+  const lines = rawText
