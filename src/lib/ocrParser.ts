@@ -61,3 +61,8 @@ function detectStrengthNum(line: string): string | null {
   return m ? `${m[1]} ${m[2].toLowerCase()}` : null;
 }
 
+/**
+ * Fuzzy-matches OCR-recognised prescription lines against BRANDS and MOLECULES using Levenshtein distance
+ * and extracts dosage, frequency (OD/BD/TDS/QID/1+0+1), and duration (days/weeks).
+ */
+export function parseOcrPrescriptionText(
