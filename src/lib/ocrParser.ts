@@ -56,3 +56,8 @@ function detectDose(line: string): number {
   return 1;
 }
 
+function detectStrengthNum(line: string): string | null {
+  const m = line.match(/(\d+(?:\.\d+)?)\s*(mg|mcg|g|iu)/i);
+  return m ? `${m[1]} ${m[2].toLowerCase()}` : null;
+}
+
