@@ -29,3 +29,8 @@ export interface OcrMatchedItem extends RxItem {
 
 export interface OcrParseResult {
   doctor: string;
+  dx: string;
+  items: OcrMatchedItem[];
+}
+
+function detectFreq(line: string): number {
