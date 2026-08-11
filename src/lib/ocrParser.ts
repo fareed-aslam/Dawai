@@ -34,3 +34,9 @@ export interface OcrParseResult {
 }
 
 function detectFreq(line: string): number {
+  const l = line.toLowerCase();
+  if (/\b(qid|4x|four times|1\+1\+1\+1|q6h)\b/.test(l)) return 4;
+  if (/\b(tds|tid|3x|three times|1\+1\+1|q8h|صبح دوپہر شام)\b/.test(l)) return 3;
+  if (/\b(bd|bid|2x|twice|1\+0\+1|q12h|صبح شام)\b/.test(l)) return 2;
+  if (/\b(od|hs|once|1\+0\+0|0\+0\+1|q24h|روزانہ)\b/.test(l)) return 1;
+  return 2;
