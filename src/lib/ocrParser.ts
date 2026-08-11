@@ -24,3 +24,8 @@ export interface OcrMatchedItem extends RxItem {
   matchedText: string;
   confidence: number; // 0..100
   brandName: string;
+  strength: string;
+}
+
+export interface OcrParseResult {
+  doctor: string;
