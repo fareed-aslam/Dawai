@@ -45,3 +45,8 @@ function detectFreq(line: string): number {
 function detectDays(line: string): number {
   const mWeek = line.match(/(\d+)\s*(week|weeks|wk|wks|ہفتہ|ہفتے)/i);
   if (mWeek) return Math.min(90, Math.max(1, parseInt(mWeek[1], 10) * 7));
+  const mDay = line.match(/(?:x|for|×)?\s*(\d+)\s*(day|days|d\b|دن)/i);
+  if (mDay) return Math.min(90, Math.max(1, parseInt(mDay[1], 10)));
+  return 5;
+}
+
