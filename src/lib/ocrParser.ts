@@ -87,3 +87,9 @@ export function parseOcrPrescriptionText(
       continue;
     }
     if (!dx && /^(dx|diagnosis|c\/o|complaint|تشخیص)/i.test(line)) {
+      dx = line.replace(/^(dx|diagnosis|c\/o|complaint|تشخیص)\s*[:\-]?\s*/i, '').slice(0, 80);
+      continue;
+    }
+
+    // Tokenize words of length >= 4 for fuzzy matching
+    const tokens = line
