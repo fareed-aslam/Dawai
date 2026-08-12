@@ -135,3 +135,8 @@ export function parseOcrPrescriptionText(
           const dist = levenshtein(tLow, mName);
           const maxLen = Math.max(tLow.length, mName.length);
           const sim = (1 - dist / maxLen) * 100;
+          if (sim >= 76 && sim > bestScore) {
+            const candidateBrands = brands.filter(b => b.mol === m.id);
+            const preferred =
+              (lineStrength && candidateBrands.find(b => b.strength.toLowerCase().includes(lineStrength))) ||
+              candidateBrands.sort((a, b) => a.unit - b.unit)[0];
