@@ -82,3 +82,8 @@ export function parseOcrPrescriptionText(
   const today = dkey(todayDate());
 
   for (const line of lines) {
+    if (!doctor && /^(dr\.?|doctor|ڈاکٹر)/i.test(line)) {
+      doctor = line.slice(0, 60);
+      continue;
+    }
+    if (!dx && /^(dx|diagnosis|c\/o|complaint|تشخیص)/i.test(line)) {
