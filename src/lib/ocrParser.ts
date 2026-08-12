@@ -108,3 +108,9 @@ export function parseOcrPrescriptionText(
       const tLow = tok.toLowerCase();
       // Skip common non-medicine keywords
       if (['tab', 'tabs', 'tablet', 'cap', 'capsule', 'syrup', 'days', 'week', 'daily', 'twice', 'after', 'meal', 'before', 'food', 'patient', 'date'].includes(tLow)) {
+        continue;
+      }
+
+      // 1. Check brands
+      for (const b of brands) {
+        const bName = b.name.toLowerCase().split(/\s+/)[0];
