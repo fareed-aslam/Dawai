@@ -119,3 +119,8 @@ export function parseOcrPrescriptionText(
         const maxLen = Math.max(tLow.length, bName.length);
         let sim = (1 - dist / maxLen) * 100;
         if (lineStrength && b.strength.toLowerCase().includes(lineStrength)) {
+          sim += 10;
+        }
+        if (sim >= 74 && sim > bestScore) {
+          bestScore = Math.min(100, Math.round(sim));
+          bestBrand = b;
