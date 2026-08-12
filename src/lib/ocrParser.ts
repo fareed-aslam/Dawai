@@ -114,3 +114,8 @@ export function parseOcrPrescriptionText(
       // 1. Check brands
       for (const b of brands) {
         const bName = b.name.toLowerCase().split(/\s+/)[0];
+        if (bName.length < 4) continue;
+        const dist = levenshtein(tLow, bName);
+        const maxLen = Math.max(tLow.length, bName.length);
+        let sim = (1 - dist / maxLen) * 100;
+        if (lineStrength && b.strength.toLowerCase().includes(lineStrength)) {
