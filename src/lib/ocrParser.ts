@@ -93,3 +93,8 @@ export function parseOcrPrescriptionText(
 
     // Tokenize words of length >= 4 for fuzzy matching
     const tokens = line
+      .replace(/[^a-zA-Z0-9\u0600-\u06FF\s]/g, ' ')
+      .split(/\s+/)
+      .filter(tok => tok.length >= 4);
+
+    if (!tokens.length) continue;
