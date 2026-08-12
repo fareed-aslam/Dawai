@@ -129,3 +129,9 @@ export function parseOcrPrescriptionText(
       }
 
       // 2. Check molecules if no strong brand hit
+      if (bestScore < 85) {
+        for (const m of molecules) {
+          const mName = m.en.toLowerCase();
+          const dist = levenshtein(tLow, mName);
+          const maxLen = Math.max(tLow.length, mName.length);
+          const sim = (1 - dist / maxLen) * 100;
