@@ -98,3 +98,8 @@ export function parseOcrPrescriptionText(
       .filter(tok => tok.length >= 4);
 
     if (!tokens.length) continue;
+
+    let bestBrand: Brand | null = null;
+    let bestScore = 0;
+    let matchedTok = '';
+    const lineStrength = detectStrengthNum(line);
