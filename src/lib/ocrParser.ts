@@ -77,3 +77,8 @@ export function parseOcrPrescriptionText(
 
   let doctor = '';
   let dx = '';
+  const items: OcrMatchedItem[] = [];
+  const usedBrands = new Set<string>();
+  const today = dkey(todayDate());
+
+  for (const line of lines) {
