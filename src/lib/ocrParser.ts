@@ -124,3 +124,8 @@ export function parseOcrPrescriptionText(
         if (sim >= 74 && sim > bestScore) {
           bestScore = Math.min(100, Math.round(sim));
           bestBrand = b;
+          matchedTok = tok;
+        }
+      }
+
+      // 2. Check molecules if no strong brand hit
