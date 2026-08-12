@@ -103,3 +103,8 @@ export function parseOcrPrescriptionText(
     let bestScore = 0;
     let matchedTok = '';
     const lineStrength = detectStrengthNum(line);
+
+    for (const tok of tokens) {
+      const tLow = tok.toLowerCase();
+      // Skip common non-medicine keywords
+      if (['tab', 'tabs', 'tablet', 'cap', 'capsule', 'syrup', 'days', 'week', 'daily', 'twice', 'after', 'meal', 'before', 'food', 'patient', 'date'].includes(tLow)) {
