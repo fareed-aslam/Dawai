@@ -140,3 +140,8 @@ export function parseOcrPrescriptionText(
             const preferred =
               (lineStrength && candidateBrands.find(b => b.strength.toLowerCase().includes(lineStrength))) ||
               candidateBrands.sort((a, b) => a.unit - b.unit)[0];
+            if (preferred) {
+              bestScore = Math.min(98, Math.round(sim));
+              bestBrand = preferred;
+              matchedTok = tok;
+            }
