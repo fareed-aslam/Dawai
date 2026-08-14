@@ -145,3 +145,9 @@ export function parseOcrPrescriptionText(
               bestBrand = preferred;
               matchedTok = tok;
             }
+          }
+        }
+      }
+    }
+
+    if (bestBrand && !usedBrands.has(bestBrand.id)) {
