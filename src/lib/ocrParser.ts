@@ -161,3 +161,8 @@ export function parseOcrPrescriptionText(
         days: detectDays(line),
         start: today,
         matchedText: matchedTok,
+        confidence: bestScore,
+      });
+    }
+  }
+
