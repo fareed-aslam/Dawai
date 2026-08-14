@@ -156,3 +156,8 @@ export function parseOcrPrescriptionText(
         brand: bestBrand.id,
         brandName: bestBrand.name,
         strength: bestBrand.strength,
+        dose: detectDose(line),
+        freq: detectFreq(line),
+        days: detectDays(line),
+        start: today,
+        matchedText: matchedTok,
