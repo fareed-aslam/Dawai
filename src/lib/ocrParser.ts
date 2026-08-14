@@ -151,3 +151,8 @@ export function parseOcrPrescriptionText(
     }
 
     if (bestBrand && !usedBrands.has(bestBrand.id)) {
+      usedBrands.add(bestBrand.id);
+      items.push({
+        brand: bestBrand.id,
+        brandName: bestBrand.name,
+        strength: bestBrand.strength,
