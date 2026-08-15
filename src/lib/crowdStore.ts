@@ -29,3 +29,8 @@ const g = globalThis as unknown as {
 export const SEED_BRANDS = (brandRows as BrandRow[]).map(r => brandFromRow(r));
 export const SEED_BRAND_MAP = Object.fromEntries(SEED_BRANDS.map(b => [b.id, b]));
 
+function buildSeedObservations(): PriceObservation[] {
+  return (seedLogRows as [string, number, string, string, number][]).map(
+    ([brand, price, pharmacy, city, ago]) => ({
+      id: `seed-${brand}-${ago}`,
+      brand,
