@@ -71,3 +71,8 @@ export function saveCrowdPrices(list: PriceObservation[]): void {
     // Graceful fallback to in-memory if filesystem is read-only
   }
 }
+
+export function getOtpStore(): Map<string, OtpChallenge> {
+  if (!g.__dawaiOtps) g.__dawaiOtps = new Map();
+  return g.__dawaiOtps;
+}
