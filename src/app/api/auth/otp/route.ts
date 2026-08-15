@@ -3,3 +3,8 @@ import { getOtpStore } from '@/lib/crowdStore';
 
 export async function POST(req: Request) {
   try {
+    const body = await req.json();
+    const identifier = String(body?.identifier || '').trim();
+    if (identifier.length < 5) {
+      return NextResponse.json(
+        { error: 'Enter a valid Pakistani phone number or email address.' },
