@@ -55,3 +55,9 @@ export function getCrowdPrices(): PriceObservation[] {
       if (Array.isArray(parsed) && parsed.length > 0) {
         g.__dawaiPrices = parsed;
         return g.__dawaiPrices;
+      }
+    }
+  } catch {}
+  g.__dawaiPrices = buildSeedObservations();
+  return g.__dawaiPrices;
+}
