@@ -13,3 +13,9 @@ interface OtpChallenge {
   expiresAt: number;
 }
 
+interface Session {
+  identifier: string;
+  role: 'contributor' | 'moderator';
+  verifiedAt: string;
+}
+
