@@ -19,3 +19,8 @@ export async function POST(req: Request) {
     });
 
     return NextResponse.json({
+      ok: true,
+      identifier,
+      // Returned for local FYP demonstration (in production, dispatch via SMS/Email gateway)
+      demoOtp: otp,
+      expiresInSeconds: 300,
