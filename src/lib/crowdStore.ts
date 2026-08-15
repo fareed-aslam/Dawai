@@ -61,3 +61,8 @@ export function getCrowdPrices(): PriceObservation[] {
   g.__dawaiPrices = buildSeedObservations();
   return g.__dawaiPrices;
 }
+
+export function saveCrowdPrices(list: PriceObservation[]): void {
+  g.__dawaiPrices = list;
+  try {
+    fs.mkdirSync(DATA_DIR, { recursive: true });
