@@ -182,3 +182,8 @@ Dx: Acute Bacterial Sinusitis / Throat Infection
     label: 'Diabetes & Lipids Follow-up (Glucophage + Lipitor + Risek)',
     text: `Dr. Saima Tariq — Aga Khan Medical Centre Karachi
 Dx: Type 2 Diabetes & Dyslipidaemia
+1. Tab Glucophage 500mg — 1 tab BD x 30 days
+2. Tab Lipitor 20mg — 1 tab OD x 30 days
+3. Cap Risek 20mg — 1 cap OD before breakfast x 14 days`,
+  },
+];
