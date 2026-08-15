@@ -45,3 +45,8 @@ function buildSeedObservations(): PriceObservation[] {
     })
   );
 }
+
+export function getCrowdPrices(): PriceObservation[] {
+  if (g.__dawaiPrices) return g.__dawaiPrices;
+  try {
+    if (fs.existsSync(PRICES_FILE)) {
