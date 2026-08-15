@@ -172,3 +172,8 @@ export function parseOcrPrescriptionText(
 export const SAMPLE_OCR_PRESCRIPTIONS = [
   {
     label: 'Respiratory Infection (Augmentin + Panadol + Rigix)',
+    text: `Dr. Kamran Siddiqui — Shifa Clinic Lahore
+Dx: Acute Bacterial Sinusitis / Throat Infection
+1. Tab Augmentin 625mg — 1 tab BD (1+0+1) x 7 days
+2. Tab Panadol 500mg — 1 tab TDS x 5 days
+3. Tab Rigix 10mg — 1 tab OD (0+0+1) x 7 days`,
