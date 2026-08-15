@@ -177,3 +177,8 @@ Dx: Acute Bacterial Sinusitis / Throat Infection
 1. Tab Augmentin 625mg — 1 tab BD (1+0+1) x 7 days
 2. Tab Panadol 500mg — 1 tab TDS x 5 days
 3. Tab Rigix 10mg — 1 tab OD (0+0+1) x 7 days`,
+  },
+  {
+    label: 'Diabetes & Lipids Follow-up (Glucophage + Lipitor + Risek)',
+    text: `Dr. Saima Tariq — Aga Khan Medical Centre Karachi
+Dx: Type 2 Diabetes & Dyslipidaemia
