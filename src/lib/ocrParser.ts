@@ -166,3 +166,9 @@ export function parseOcrPrescriptionText(
     }
   }
 
+  return { doctor, dx, items };
+}
+
+export const SAMPLE_OCR_PRESCRIPTIONS = [
+  {
+    label: 'Respiratory Infection (Augmentin + Panadol + Rigix)',
