@@ -8,3 +8,8 @@ import { brandFromRow, daysAgo, dkey } from './utils';
 const DATA_DIR = path.join(process.cwd(), '.dawai-data');
 const PRICES_FILE = path.join(DATA_DIR, 'crowd-prices.json');
 
+interface OtpChallenge {
+  otp: string;
+  expiresAt: number;
+}
+
