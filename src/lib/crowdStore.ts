@@ -50,3 +50,8 @@ export function getCrowdPrices(): PriceObservation[] {
   if (g.__dawaiPrices) return g.__dawaiPrices;
   try {
     if (fs.existsSync(PRICES_FILE)) {
+      const raw = fs.readFileSync(PRICES_FILE, 'utf8');
+      const parsed = JSON.parse(raw) as PriceObservation[];
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        g.__dawaiPrices = parsed;
+        return g.__dawaiPrices;
