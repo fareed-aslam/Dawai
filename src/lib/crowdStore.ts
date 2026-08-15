@@ -34,3 +34,9 @@ function buildSeedObservations(): PriceObservation[] {
     ([brand, price, pharmacy, city, ago]) => ({
       id: `seed-${brand}-${ago}`,
       brand,
+      price,
+      pharmacy,
+      city,
+      date: dkey(daysAgo(ago)),
+      seed: true,
+      source: 'seed',
