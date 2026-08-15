@@ -76,3 +76,8 @@ export function getOtpStore(): Map<string, OtpChallenge> {
   if (!g.__dawaiOtps) g.__dawaiOtps = new Map();
   return g.__dawaiOtps;
 }
+
+export function getSessionStore(): Map<string, Session> {
+  if (!g.__dawaiSessions) g.__dawaiSessions = new Map();
+  return g.__dawaiSessions;
+}
