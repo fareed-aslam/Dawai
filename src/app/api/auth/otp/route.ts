@@ -8,3 +8,9 @@ export async function POST(req: Request) {
     if (identifier.length < 5) {
       return NextResponse.json(
         { error: 'Enter a valid Pakistani phone number or email address.' },
+        { status: 400 }
+      );
+    }
+
+    const otp = String(Math.floor(100000 + Math.random() * 900000));
+    getOtpStore().set(identifier.toLowerCase(), {
