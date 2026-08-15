@@ -66,3 +66,8 @@ export function saveCrowdPrices(list: PriceObservation[]): void {
   g.__dawaiPrices = list;
   try {
     fs.mkdirSync(DATA_DIR, { recursive: true });
+    fs.writeFileSync(PRICES_FILE, JSON.stringify(list, null, 2));
+  } catch {
+    // Graceful fallback to in-memory if filesystem is read-only
+  }
+}
