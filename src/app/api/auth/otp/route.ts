@@ -24,3 +24,8 @@ export async function POST(req: Request) {
       // Returned for local FYP demonstration (in production, dispatch via SMS/Email gateway)
       demoOtp: otp,
       expiresInSeconds: 300,
+    });
+  } catch {
+    return NextResponse.json({ error: 'Invalid request body.' }, { status: 400 });
+  }
+}
