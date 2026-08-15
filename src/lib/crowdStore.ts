@@ -19,3 +19,8 @@ interface Session {
   verifiedAt: string;
 }
 
+// Module-level globals survive across HMR in Next.js dev server
+const g = globalThis as unknown as {
+  __dawaiPrices?: PriceObservation[];
+  __dawaiOtps?: Map<string, OtpChallenge>;
+  __dawaiSessions?: Map<string, Session>;
