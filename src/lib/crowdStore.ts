@@ -24,3 +24,8 @@ const g = globalThis as unknown as {
   __dawaiPrices?: PriceObservation[];
   __dawaiOtps?: Map<string, OtpChallenge>;
   __dawaiSessions?: Map<string, Session>;
+};
+
+export const SEED_BRANDS = (brandRows as BrandRow[]).map(r => brandFromRow(r));
+export const SEED_BRAND_MAP = Object.fromEntries(SEED_BRANDS.map(b => [b.id, b]));
+
