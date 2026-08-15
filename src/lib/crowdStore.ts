@@ -40,3 +40,8 @@ function buildSeedObservations(): PriceObservation[] {
       date: dkey(daysAgo(ago)),
       seed: true,
       source: 'seed',
+      status: 'approved',
+      isOutlier: false,
+    })
+  );
+}
