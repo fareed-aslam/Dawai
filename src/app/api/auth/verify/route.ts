@@ -19,3 +19,8 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Incorrect OTP code.' }, { status: 401 });
     }
 
+    store.delete(key);
+    const token = crypto.randomBytes(20).toString('hex');
+    const verifiedAt = new Date().toISOString();
+    // In FYP demo mode, verified users receive moderator privileges so moderation queue can be evaluated end-to-end
+    const session = { identifier, role: 'moderator' as const, verifiedAt };
