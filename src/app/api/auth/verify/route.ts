@@ -8,3 +8,8 @@ export async function POST(req: Request) {
     const identifier = String(body?.identifier || '').trim();
     const otp = String(body?.otp || '').trim();
 
+    const store = getOtpStore();
+    const key = identifier.toLowerCase();
+    const challenge = store.get(key);
+
+    if (!challenge || challenge.expiresAt < Date.now()) {
