@@ -34,3 +34,8 @@ export async function POST(req: Request) {
         role: session.role,
         verifiedAt,
       },
+    });
+  } catch {
+    return NextResponse.json({ error: 'Invalid request body.' }, { status: 400 });
+  }
+}
