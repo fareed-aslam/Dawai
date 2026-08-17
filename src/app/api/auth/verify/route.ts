@@ -13,3 +13,9 @@ export async function POST(req: Request) {
     const challenge = store.get(key);
 
     if (!challenge || challenge.expiresAt < Date.now()) {
+      return NextResponse.json({ error: 'OTP expired or not requested.' }, { status: 400 });
+    }
+    if (challenge.otp !== otp) {
+      return NextResponse.json({ error: 'Incorrect OTP code.' }, { status: 401 });
+    }
+
