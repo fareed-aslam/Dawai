@@ -24,3 +24,8 @@ export async function POST(req: Request) {
     const verifiedAt = new Date().toISOString();
     // In FYP demo mode, verified users receive moderator privileges so moderation queue can be evaluated end-to-end
     const session = { identifier, role: 'moderator' as const, verifiedAt };
+    getSessionStore().set(token, session);
+
+    return NextResponse.json({
+      ok: true,
+      user: {
