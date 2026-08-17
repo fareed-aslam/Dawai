@@ -29,3 +29,8 @@ export async function POST(req: Request) {
     return NextResponse.json({
       ok: true,
       user: {
+        identifier,
+        token,
+        role: session.role,
+        verifiedAt,
+      },
