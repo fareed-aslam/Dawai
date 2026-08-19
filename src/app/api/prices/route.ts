@@ -8,3 +8,8 @@ export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
   const brand = searchParams.get('brand');
   const includePending = searchParams.get('includePending') !== 'false';
+
+  let list = getCrowdPrices();
+  if (brand) list = list.filter(r => r.brand === brand);
+  if (!includePending) list = list.filter(r => r.status === 'approved');
+
