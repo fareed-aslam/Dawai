@@ -13,3 +13,8 @@ export async function GET(req: Request) {
   if (brand) list = list.filter(r => r.brand === brand);
   if (!includePending) list = list.filter(r => r.status === 'approved');
 
+  const approvedCount = list.filter(r => r.status === 'approved').length;
+  const pendingCount = list.filter(r => r.status === 'pending').length;
+
+  return NextResponse.json({
+    observations: list,
