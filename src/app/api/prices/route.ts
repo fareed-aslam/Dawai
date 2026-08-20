@@ -18,3 +18,8 @@ export async function GET(req: Request) {
 
   return NextResponse.json({
     observations: list,
+    stats: { total: list.length, approved: approvedCount, pending: pendingCount },
+  });
+}
+
+export async function POST(req: Request) {
