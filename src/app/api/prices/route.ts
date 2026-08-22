@@ -63,3 +63,8 @@ export async function POST(req: Request) {
     const updated = [entry, ...list];
     saveCrowdPrices(updated);
 
+    return NextResponse.json({
+      ok: true,
+      entry,
+      mad,
+      authenticated: !!session,
