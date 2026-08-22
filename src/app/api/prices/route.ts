@@ -23,3 +23,8 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
+  try {
+    const authHeader = req.headers.get('authorization') || '';
+    const token = authHeader.replace(/^Bearer\s+/i, '').trim();
+    const session = token ? getSessionStore().get(token) : undefined;
+
