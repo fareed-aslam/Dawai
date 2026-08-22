@@ -43,3 +43,8 @@ export async function POST(req: Request) {
     const existingApproved = list
       .filter(r => r.brand === brand && r.status !== 'rejected' && r.status !== 'pending')
       .map(r => r.price);
+
+    const mad = detectPriceOutlier(price, existingApproved, brandInfo?.mrp);
+
+    const entry: PriceObservation = {
+      id: `c-${uid()}`,
