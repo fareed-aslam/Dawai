@@ -27,3 +27,7 @@ export async function PATCH(
     saveCrowdPrices(list);
 
     return NextResponse.json({ ok: true, entry: list[idx] });
+  } catch {
+    return NextResponse.json({ error: 'Failed to update observation.' }, { status: 400 });
+  }
+}
