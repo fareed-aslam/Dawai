@@ -28,3 +28,8 @@ export async function POST(req: Request) {
     const token = authHeader.replace(/^Bearer\s+/i, '').trim();
     const session = token ? getSessionStore().get(token) : undefined;
 
+    const body = await req.json();
+    const brand = String(body?.brand || '').trim();
+    const price = Number(body?.price);
+    const pharmacy = String(body?.pharmacy || '—').trim().slice(0, 80);
+    const city = String(body?.city || '—').trim().slice(0, 50);
