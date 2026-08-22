@@ -58,3 +58,8 @@ export async function POST(req: Request) {
       isOutlier: mad.isOutlier,
       madZ: mad.modifiedZ,
       submittedBy: session?.identifier || 'anonymous-device',
+    };
+
+    const updated = [entry, ...list];
+    saveCrowdPrices(updated);
+
