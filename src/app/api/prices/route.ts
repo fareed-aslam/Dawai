@@ -53,3 +53,8 @@ export async function POST(req: Request) {
       pharmacy: pharmacy || '—',
       city: city || '—',
       date: dkey(todayDate()),
+      source: 'community',
+      status: mad.isOutlier ? 'pending' : 'approved',
+      isOutlier: mad.isOutlier,
+      madZ: mad.modifiedZ,
+      submittedBy: session?.identifier || 'anonymous-device',
