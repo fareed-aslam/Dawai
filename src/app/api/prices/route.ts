@@ -33,3 +33,8 @@ export async function POST(req: Request) {
     const price = Number(body?.price);
     const pharmacy = String(body?.pharmacy || '—').trim().slice(0, 80);
     const city = String(body?.city || '—').trim().slice(0, 50);
+
+    if (!brand || !(price > 0) || !Number.isFinite(price)) {
+      return NextResponse.json({ error: 'Valid brand and positive price are required.' }, { status: 400 });
+    }
+
