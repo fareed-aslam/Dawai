@@ -12,3 +12,8 @@ export async function PATCH(
     if (status !== 'approved' && status !== 'rejected') {
       return NextResponse.json({ error: 'Status must be approved or rejected.' }, { status: 400 });
     }
+
+    const list = getCrowdPrices();
+    const idx = list.findIndex(r => r.id === id);
+    if (idx === -1) {
+      return NextResponse.json({ error: 'Observation not found.' }, { status: 404 });
