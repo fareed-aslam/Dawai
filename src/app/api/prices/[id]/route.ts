@@ -17,3 +17,8 @@ export async function PATCH(
     const idx = list.findIndex(r => r.id === id);
     if (idx === -1) {
       return NextResponse.json({ error: 'Observation not found.' }, { status: 404 });
+    }
+
+    list[idx] = {
+      ...list[idx],
+      status,
