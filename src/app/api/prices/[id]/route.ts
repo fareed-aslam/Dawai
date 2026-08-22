@@ -22,3 +22,8 @@ export async function PATCH(
     list[idx] = {
       ...list[idx],
       status,
+      isOutlier: status === 'rejected' ? true : false,
+    };
+    saveCrowdPrices(list);
+
+    return NextResponse.json({ ok: true, entry: list[idx] });
