@@ -48,3 +48,8 @@ export async function POST(req: Request) {
 
     const entry: PriceObservation = {
       id: `c-${uid()}`,
+      brand,
+      price: Math.round(price),
+      pharmacy: pharmacy || '—',
+      city: city || '—',
+      date: dkey(todayDate()),
