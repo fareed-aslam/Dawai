@@ -68,3 +68,8 @@ export async function POST(req: Request) {
       entry,
       mad,
       authenticated: !!session,
+    });
+  } catch {
+    return NextResponse.json({ error: 'Failed to save price observation.' }, { status: 400 });
+  }
+}
