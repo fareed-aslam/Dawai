@@ -38,3 +38,8 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Valid brand and positive price are required.' }, { status: 400 });
     }
 
+    const list = getCrowdPrices();
+    const brandInfo = SEED_BRAND_MAP[brand];
+    const existingApproved = list
+      .filter(r => r.brand === brand && r.status !== 'rejected' && r.status !== 'pending')
+      .map(r => r.price);
