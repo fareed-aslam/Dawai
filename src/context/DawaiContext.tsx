@@ -82,3 +82,9 @@ interface DawaiContextValue {
   linkGtin: (code: string, brandId: string) => void;
 
   // Recent searches
+  recent: RecentSearch[];
+  pushRecent: (label: string, mol: string, brand?: string) => void;
+  clearRecent: () => void;
+
+  // Prices (seed + local + crowd synced)
+  localPrices: PriceObservation[];
