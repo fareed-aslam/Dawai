@@ -106,3 +106,9 @@ interface DawaiContextValue {
   addCabinetItem: (item: Omit<CabinetItem, 'id' | 'added'>) => CabinetItem;
   removeCabinetItem: (id: string) => void;
   updateCabinetItem: (id: string, patch: Partial<CabinetItem>) => void;
+  extras: Record<string, string[]>;
+  toggleExtra: (pKey: string, extraId: string) => void;
+  family: FamilyProfile[];
+  saveFamilyProfile: (profile: Omit<FamilyProfile, 'id'> & { id?: string }) => void;
+  removeFamilyProfile: (id: string) => void;
+  prescriptions: Prescription[];
