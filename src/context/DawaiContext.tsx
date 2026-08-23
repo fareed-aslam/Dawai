@@ -94,3 +94,9 @@ interface DawaiContextValue {
   setCrowdUser: (u: CrowdUser | null) => void;
   addPriceObservation: (obs: Omit<PriceObservation, 'id' | 'date'>) => Promise<{
     entry: PriceObservation;
+    outlierFlagged?: boolean;
+    reason?: string;
+  }>;
+  syncCommunityPrices: () => Promise<void>;
+  moderatePrice: (id: string, status: 'approved' | 'rejected') => Promise<void>;
+
