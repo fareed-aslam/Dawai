@@ -58,3 +58,9 @@ interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
 }
+
+interface DawaiContextValue {
+  hydrated: boolean;
+  lang: Lang;
+  setLang: (l: Lang) => void;
+  t: (key: string) => string;
