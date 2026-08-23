@@ -88,3 +88,9 @@ interface DawaiContextValue {
 
   // Prices (seed + local + crowd synced)
   localPrices: PriceObservation[];
+  communityPrices: PriceObservation[];
+  allPrices: PriceObservation[];
+  crowdUser: CrowdUser | null;
+  setCrowdUser: (u: CrowdUser | null) => void;
+  addPriceObservation: (obs: Omit<PriceObservation, 'id' | 'date'>) => Promise<{
+    entry: PriceObservation;
