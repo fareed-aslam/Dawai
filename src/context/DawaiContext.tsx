@@ -64,3 +64,9 @@ interface DawaiContextValue {
   lang: Lang;
   setLang: (l: Lang) => void;
   t: (key: string) => string;
+  settings: AppSettings;
+  updateSettings: (next: Partial<AppSettings>) => void;
+
+  // Dataset (seed + DRAP imported molecules & brands)
+  molecules: Molecule[];
+  molMap: Record<string, Molecule>;
