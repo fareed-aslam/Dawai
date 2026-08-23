@@ -119,3 +119,9 @@ interface DawaiContextValue {
   addAbxCourse: (data: { brand: string; who: CabinetItem['who']; name: string; days: number; perDay: number; start?: string; itemId?: string }) => void;
   stopAbxCourse: (id: string) => void;
   removeAbxCourse: (id: string) => void;
+  abxQuizBest: number | null;
+  setAbxQuizBest: (score: number) => void;
+  taken: Record<string, string[]>;
+  toggleTaken: (day: string, dKey: string) => void;
+  safetyChecks: boolean[];
+  setSafetyChecks: (arr: boolean[]) => void;
