@@ -76,3 +76,9 @@ interface DawaiContextValue {
   drap: DrapImportStore | null;
   applyDrapImport: (rows: BrandRow[], newMols: Molecule[], gtinMap: Record<string, string>) => void;
   removeDrapImport: () => void;
+
+  // GTIN barcodes
+  gtinMap: Record<string, string>;
+  linkGtin: (code: string, brandId: string) => void;
+
+  // Recent searches
