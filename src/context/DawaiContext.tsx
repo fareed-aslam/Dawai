@@ -16,3 +16,9 @@ import type {
   FamilyProfile,
   InboxMessage,
   Lang,
+  Molecule,
+  Prescription,
+  PriceObservation,
+  RecentSearch,
+  SearchSuggestion,
+} from '@/types/dawai';
