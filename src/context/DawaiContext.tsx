@@ -125,3 +125,9 @@ interface DawaiContextValue {
   toggleTaken: (day: string, dKey: string) => void;
   safetyChecks: boolean[];
   setSafetyChecks: (arr: boolean[]) => void;
+
+  // Inbox, Tour, Demo, Reset, Export/Import
+  inbox: InboxMessage[];
+  unreadCount: number;
+  markInboxRead: (id?: string) => void;
+  clearInbox: () => void;
