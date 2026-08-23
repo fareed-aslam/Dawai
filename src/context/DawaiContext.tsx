@@ -112,3 +112,10 @@ interface DawaiContextValue {
   saveFamilyProfile: (profile: Omit<FamilyProfile, 'id'> & { id?: string }) => void;
   removeFamilyProfile: (id: string) => void;
   prescriptions: Prescription[];
+  savePrescription: (rx: Omit<Prescription, 'id'> & { id?: string }) => Prescription;
+  removePrescription: (id: string) => void;
+  sendPrescriptionToReminders: (rxId: string) => void;
+  abxCourses: AbxCourse[];
+  addAbxCourse: (data: { brand: string; who: CabinetItem['who']; name: string; days: number; perDay: number; start?: string; itemId?: string }) => void;
+  stopAbxCourse: (id: string) => void;
+  removeAbxCourse: (id: string) => void;
