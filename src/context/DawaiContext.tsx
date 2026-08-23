@@ -70,3 +70,9 @@ interface DawaiContextValue {
   // Dataset (seed + DRAP imported molecules & brands)
   molecules: Molecule[];
   molMap: Record<string, Molecule>;
+  brands: Brand[];
+  brMap: Record<string, Brand>;
+  searchIndex: SearchSuggestion[];
+  drap: DrapImportStore | null;
+  applyDrapImport: (rows: BrandRow[], newMols: Molecule[], gtinMap: Record<string, string>) => void;
+  removeDrapImport: () => void;
