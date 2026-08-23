@@ -46,3 +46,9 @@ import {
   scheduledOn,
   STD_TIMES,
   whoLabel,
+} from '@/lib/domain';
+
+interface ToastItem {
+  id: string;
+  msg: string;
+  type: '' | 'ok' | 'bad';
