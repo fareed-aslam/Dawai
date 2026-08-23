@@ -34,3 +34,9 @@ import {
   uid,
 } from '@/lib/utils';
 import {
+  buildSearchIndex,
+  cheapestEq,
+  checkInteractions,
+  courseActive,
+  courseStats,
+  daysOfStock,
