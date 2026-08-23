@@ -52,3 +52,9 @@ interface ToastItem {
   id: string;
   msg: string;
   type: '' | 'ok' | 'bad';
+}
+
+interface BeforeInstallPromptEvent extends Event {
+  prompt: () => Promise<void>;
+  userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
+}
