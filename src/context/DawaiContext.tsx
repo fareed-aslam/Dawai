@@ -100,3 +100,9 @@ interface DawaiContextValue {
   syncCommunityPrices: () => Promise<void>;
   moderatePrice: (id: string, status: 'approved' | 'rejected') => Promise<void>;
 
+  // Cabinet, Extras, Family, Rx, Abx, Taken, Checks
+  cabinet: CabinetItem[];
+  setCabinet: (items: CabinetItem[]) => void;
+  addCabinetItem: (item: Omit<CabinetItem, 'id' | 'added'>) => CabinetItem;
+  removeCabinetItem: (id: string) => void;
+  updateCabinetItem: (id: string, patch: Partial<CabinetItem>) => void;
