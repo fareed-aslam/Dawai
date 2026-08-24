@@ -215,3 +215,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const [inboxOpen, setInboxOpen] = useState(false);
   const [tourOpen, setTourOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
+  const [addModalBrandId, setAddModalBrandId] = useState<string | null>(null);
+  const [ocrModalOpen, setOcrModalOpen] = useState(false);
+  const [ocrDraftRx, setOcrDraftRx] = useState<Partial<Prescription> | null>(null);
+
+  // PWA & SW
+  const [swActive, setSwActive] = useState(false);
