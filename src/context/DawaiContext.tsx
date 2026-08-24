@@ -143,3 +143,9 @@ interface DawaiContextValue {
   // Modals & UI helpers
   toasts: ToastItem[];
   toast: (msg: string, type?: '' | 'ok' | 'bad') => void;
+  scannerOpen: boolean;
+  setScannerOpen: (open: boolean) => void;
+  inboxOpen: boolean;
+  setInboxOpen: (open: boolean) => void;
+  tourOpen: boolean;
+  setTourOpen: (open: boolean) => void;
