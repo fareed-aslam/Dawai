@@ -179,3 +179,9 @@ function makeSeedLogs(): PriceObservation[] {
       pharmacy,
       city,
       date: dkey(daysAgo(ago)),
+      seed: true,
+      source: 'seed',
+      status: 'approved',
+    })
+  );
+}
