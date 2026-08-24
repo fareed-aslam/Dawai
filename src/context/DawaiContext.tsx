@@ -155,3 +155,9 @@ interface DawaiContextValue {
   setAddModalBrandId: (brandId: string | null) => void;
   ocrModalOpen: boolean;
   setOcrModalOpen: (open: boolean) => void;
+  ocrDraftRx: Partial<Prescription> | null;
+  setOcrDraftRx: (draft: Partial<Prescription> | null) => void;
+
+  // PWA & Service Worker
+  swActive: boolean;
+  canInstallPwa: boolean;
