@@ -149,3 +149,9 @@ interface DawaiContextValue {
   setInboxOpen: (open: boolean) => void;
   tourOpen: boolean;
   setTourOpen: (open: boolean) => void;
+  shortcutsOpen: boolean;
+  setShortcutsOpen: (open: boolean) => void;
+  addModalBrandId: string | null;
+  setAddModalBrandId: (brandId: string | null) => void;
+  ocrModalOpen: boolean;
+  setOcrModalOpen: (open: boolean) => void;
