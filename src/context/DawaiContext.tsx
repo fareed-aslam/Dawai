@@ -161,3 +161,9 @@ interface DawaiContextValue {
   // PWA & Service Worker
   swActive: boolean;
   canInstallPwa: boolean;
+  installPwa: () => Promise<void>;
+  scheduleBackgroundNotifs: () => void;
+}
+
+const DawaiContext = createContext<DawaiContextValue | null>(null);
+
