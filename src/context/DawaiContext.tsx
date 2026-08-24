@@ -227,3 +227,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const t = useCallback((k: string) => translate(lang, k), [lang]);
 
   const toast = useCallback((msg: string, type: '' | 'ok' | 'bad' = '') => {
+    const id = uid();
+    setToasts(prev => [...prev, { id, msg, type }]);
+    setTimeout(() => {
+      setToasts(prev => prev.filter(x => x.id !== id));
+    }, 3200);
+  }, []);
+
