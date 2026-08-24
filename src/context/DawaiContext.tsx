@@ -191,3 +191,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Lang>('en');
   const [settings, setSettingsState] = useState<AppSettings>({ text: 'normal', motion: 'auto' });
   const [drap, setDrap] = useState<DrapImportStore | null>(null);
+  const [userGtin, setUserGtin] = useState<Record<string, string>>({});
+  const [recent, setRecent] = useState<RecentSearch[]>([]);
+  const [localPrices, setLocalPrices] = useState<PriceObservation[]>([]);
+  const [communityPrices, setCommunityPrices] = useState<PriceObservation[]>([]);
+  const [crowdUser, setCrowdUserState] = useState<CrowdUser | null>(null);
+
