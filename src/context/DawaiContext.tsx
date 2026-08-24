@@ -185,3 +185,9 @@ function makeSeedLogs(): PriceObservation[] {
     })
   );
 }
+
+export function DawaiProvider({ children }: { children: React.ReactNode }) {
+  const [hydrated, setHydrated] = useState(false);
+  const [lang, setLangState] = useState<Lang>('en');
+  const [settings, setSettingsState] = useState<AppSettings>({ text: 'normal', motion: 'auto' });
+  const [drap, setDrap] = useState<DrapImportStore | null>(null);
