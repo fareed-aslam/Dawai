@@ -131,3 +131,9 @@ interface DawaiContextValue {
   unreadCount: number;
   markInboxRead: (id?: string) => void;
   clearInbox: () => void;
+  tourDone: boolean;
+  dismissTour: () => void;
+  isDemo: boolean;
+  loadDemo: () => void;
+  clearDemo: () => void;
+  resetAll: () => void;
