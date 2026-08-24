@@ -173,3 +173,9 @@ const BASE_BRAND_ROWS = brandRowsSeed as BrandRow[];
 function makeSeedLogs(): PriceObservation[] {
   return (seedLogRows as [string, number, string, string, number][]).map(
     ([brand, price, pharmacy, city, ago]) => ({
+      id: `s-${brand}-${ago}`,
+      brand,
+      price,
+      pharmacy,
+      city,
+      date: dkey(daysAgo(ago)),
