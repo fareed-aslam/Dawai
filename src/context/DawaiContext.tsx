@@ -137,3 +137,9 @@ interface DawaiContextValue {
   loadDemo: () => void;
   clearDemo: () => void;
   resetAll: () => void;
+  exportBackupData: () => string;
+  importBackupData: (jsonStr: string) => boolean;
+
+  // Modals & UI helpers
+  toasts: ToastItem[];
+  toast: (msg: string, type?: '' | 'ok' | 'bad') => void;
