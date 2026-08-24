@@ -209,3 +209,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const [tourDone, setTourDone] = useState(true);
   const [isDemo, setIsDemo] = useState(false);
 
+  // Global overlays
+  const [toasts, setToasts] = useState<ToastItem[]>([]);
+  const [scannerOpen, setScannerOpen] = useState(false);
+  const [inboxOpen, setInboxOpen] = useState(false);
+  const [tourOpen, setTourOpen] = useState(false);
+  const [shortcutsOpen, setShortcutsOpen] = useState(false);
