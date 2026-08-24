@@ -167,3 +167,9 @@ interface DawaiContextValue {
 
 const DawaiContext = createContext<DawaiContextValue | null>(null);
 
+const BASE_MOLECULES = moleculesSeed as Molecule[];
+const BASE_BRAND_ROWS = brandRowsSeed as BrandRow[];
+
+function makeSeedLogs(): PriceObservation[] {
+  return (seedLogRows as [string, number, string, string, number][]).map(
+    ([brand, price, pharmacy, city, ago]) => ({
