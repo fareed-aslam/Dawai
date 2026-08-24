@@ -197,3 +197,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const [communityPrices, setCommunityPrices] = useState<PriceObservation[]>([]);
   const [crowdUser, setCrowdUserState] = useState<CrowdUser | null>(null);
 
+  const [cabinet, setCabinetState] = useState<CabinetItem[]>([]);
+  const [extras, setExtrasState] = useState<Record<string, string[]>>({});
+  const [family, setFamilyState] = useState<FamilyProfile[]>([]);
+  const [prescriptions, setPrescriptionsState] = useState<Prescription[]>([]);
+  const [abxCourses, setAbxCoursesState] = useState<AbxCourse[]>([]);
+  const [abxQuizBest, setAbxQuizBestState] = useState<number | null>(null);
