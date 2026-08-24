@@ -221,3 +221,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   // PWA & SW
   const [swActive, setSwActive] = useState(false);
+  const installPromptRef = useRef<BeforeInstallPromptEvent | null>(null);
+  const [canInstallPwa, setCanInstallPwa] = useState(false);
+
+  const t = useCallback((k: string) => translate(lang, k), [lang]);
+
+  const toast = useCallback((msg: string, type: '' | 'ok' | 'bad' = '') => {
