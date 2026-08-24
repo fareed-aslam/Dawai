@@ -203,3 +203,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const [prescriptions, setPrescriptionsState] = useState<Prescription[]>([]);
   const [abxCourses, setAbxCoursesState] = useState<AbxCourse[]>([]);
   const [abxQuizBest, setAbxQuizBestState] = useState<number | null>(null);
+  const [taken, setTakenState] = useState<Record<string, string[]>>({});
+  const [safetyChecks, setSafetyChecksState] = useState<boolean[]>(Array(8).fill(false));
+  const [inbox, setInboxState] = useState<InboxMessage[]>([]);
+  const [tourDone, setTourDone] = useState(true);
+  const [isDemo, setIsDemo] = useState(false);
+
