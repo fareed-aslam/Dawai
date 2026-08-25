@@ -234,3 +234,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     }, 3200);
   }, []);
 
+  // Hydrate from localStorage (`dawai:*`) on mount
+  useEffect(() => {
+    const savedLang = store.get<Lang>('lang', 'en');
+    setLangState(['en', 'ur', 'sd', 'ps'].includes(savedLang) ? savedLang : 'en');
+    setSettingsState(store.get<AppSettings>('settings', { text: 'normal', motion: 'auto' }));
+    setDrap(store.get<DrapImportStore | null>('drap', null));
