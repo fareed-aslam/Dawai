@@ -240,3 +240,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setLangState(['en', 'ur', 'sd', 'ps'].includes(savedLang) ? savedLang : 'en');
     setSettingsState(store.get<AppSettings>('settings', { text: 'normal', motion: 'auto' }));
     setDrap(store.get<DrapImportStore | null>('drap', null));
+    setUserGtin(store.get<Record<string, string>>('gtin', {}));
+    setRecent(store.get<RecentSearch[]>('recent', []));
+    setLocalPrices(store.get<PriceObservation[]>('pricelog', []));
+    setCrowdUserState(store.get<CrowdUser | null>('crowd_user', null));
+    setCabinetState(store.get<CabinetItem[]>('cabinet', []));
+    setExtrasState(store.get<Record<string, string[]>>('extras', {}));
