@@ -367,3 +367,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       }
     });
     return merged.filter(r => brMap[r.brand]);
+  }, [communityPrices, localPrices, brMap]);
+
+  // Setters persisted to localStorage
+  const setLang = useCallback((l: Lang) => {
+    setLangState(l);
+    store.set('lang', l);
