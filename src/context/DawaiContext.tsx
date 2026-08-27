@@ -288,3 +288,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (typeof window === 'undefined') return;
     if ('serviceWorker' in navigator) {
+      navigator.serviceWorker
+        .register('/sw.js')
+        .then(() => setSwActive(true))
+        .catch(() => setSwActive(false));
+    }
+    const handler = (e: Event) => {
