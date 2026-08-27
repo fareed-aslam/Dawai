@@ -306,3 +306,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const syncCommunityPrices = useCallback(async () => {
     try {
       const res = await fetch('/api/prices?includePending=true', { cache: 'no-store' });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (Array.isArray(data.observations)) {
+        setCommunityPrices(data.observations);
+      }
+    } catch {
