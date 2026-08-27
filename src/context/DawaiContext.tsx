@@ -318,3 +318,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     syncCommunityPrices();
+  }, [syncCommunityPrices]);
+
+  // Build combined molecules & brands (seed + imported DRAP rows & new molecules!)
+  const molecules = useMemo(() => {
+    const importedMols = drap?.molecules || [];
+    const ids = new Set(BASE_MOLECULES.map(m => m.id));
