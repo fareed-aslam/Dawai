@@ -276,3 +276,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   // Apply lang, RTL dir, text size, motion attributes to <html>
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isRtl(lang) ? 'rtl' : 'ltr';
+    document.documentElement.dataset.text = settings.text === 'large' ? 'large' : 'normal';
+    document.documentElement.dataset.motion = settings.motion === 'reduce' ? 'reduce' : 'auto';
