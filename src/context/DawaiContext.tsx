@@ -312,3 +312,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         setCommunityPrices(data.observations);
       }
     } catch {
+      // Offline fallback: keep seed + local prices
+    }
+  }, []);
+
+  useEffect(() => {
+    syncCommunityPrices();
