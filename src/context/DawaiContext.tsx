@@ -373,3 +373,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const setLang = useCallback((l: Lang) => {
     setLangState(l);
     store.set('lang', l);
+  }, []);
+
+  const updateSettings = useCallback((next: Partial<AppSettings>) => {
+    setSettingsState(prev => {
+      const merged = { ...prev, ...next };
+      store.set('settings', merged);
