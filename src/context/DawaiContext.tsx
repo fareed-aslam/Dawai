@@ -336,3 +336,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const brands = useMemo(() => {
     const base = BASE_BRAND_ROWS.map(r => brandFromRow(r, false));
     const ids = new Set(base.map(b => b.id));
+    const imported = (drap?.rows || []).map(r => brandFromRow(r, true)).filter(b => {
+      if (!molMap[b.mol] || ids.has(b.id)) return false;
+      ids.add(b.id);
+      return true;
+    });
+    return [...base, ...imported];
