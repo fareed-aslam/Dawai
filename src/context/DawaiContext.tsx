@@ -264,3 +264,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         href: '/',
         when: dkey(todayDate()),
         read: false,
+      };
+      setInboxState([welcome]);
+      store.set('inbox', [welcome]);
+    } else {
+      setInboxState(savedInbox);
+    }
