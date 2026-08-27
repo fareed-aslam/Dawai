@@ -361,3 +361,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const seen = new Set(base.map(p => p.id));
     const merged = [...base];
     localPrices.forEach(lp => {
+      if (!seen.has(lp.id)) {
+        seen.add(lp.id);
+        merged.unshift(lp);
+      }
+    });
+    return merged.filter(r => brMap[r.brand]);
