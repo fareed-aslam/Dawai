@@ -385,3 +385,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   const applyDrapImport = useCallback(
     (rows: BrandRow[], newMols: Molecule[], newGtin: Record<string, string>) => {
+      const existing = store.get<DrapImportStore | null>('drap', null);
+      const mergedRows = [...(existing?.rows || []), ...rows];
+      const existingMols = existing?.molecules || [];
+      const molIds = new Set(existingMols.map(m => m.id));
+      const mergedMols = [...existingMols, ...newMols.filter(m => !molIds.has(m.id))];
+      const next: DrapImportStore = {
