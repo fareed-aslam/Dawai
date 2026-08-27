@@ -246,3 +246,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setCrowdUserState(store.get<CrowdUser | null>('crowd_user', null));
     setCabinetState(store.get<CabinetItem[]>('cabinet', []));
     setExtrasState(store.get<Record<string, string[]>>('extras', {}));
+    setFamilyState(store.get<FamilyProfile[]>('family', []));
+    setPrescriptionsState(store.get<Prescription[]>('rx', []));
+    setAbxCoursesState(store.get<AbxCourse[]>('abx', []));
+    setAbxQuizBestState(store.get<number | null>('abxquiz', null));
+    setTakenState(store.get<Record<string, string[]>>('taken', {}));
+    const savedChecks = store.get<boolean[]>('checks', []);
