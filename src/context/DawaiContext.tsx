@@ -349,3 +349,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     [brands]
   );
 
+  const searchIndex = useMemo(
+    () => buildSearchIndex(molecules, brands, molMap, lang),
+    [molecules, brands, molMap, lang]
+  );
+
+  const gtinMap = useMemo(() => ({ ...GTIN_EXTENDED, ...userGtin }), [userGtin]);
