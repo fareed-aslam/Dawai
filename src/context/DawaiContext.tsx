@@ -355,3 +355,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   );
 
   const gtinMap = useMemo(() => ({ ...GTIN_EXTENDED, ...userGtin }), [userGtin]);
+
+  const allPrices = useMemo(() => {
+    const base = communityPrices.length ? communityPrices : makeSeedLogs();
+    const seen = new Set(base.map(p => p.id));
+    const merged = [...base];
+    localPrices.forEach(lp => {
