@@ -252,3 +252,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setAbxQuizBestState(store.get<number | null>('abxquiz', null));
     setTakenState(store.get<Record<string, string[]>>('taken', {}));
     const savedChecks = store.get<boolean[]>('checks', []);
+    setSafetyChecksState(savedChecks.length === 8 ? savedChecks : Array(8).fill(false));
+    const savedInbox = store.get<InboxMessage[]>('inbox', []);
+    if (!savedInbox.length) {
+      const welcome: InboxMessage = {
+        id: uid(),
+        key: 'welcome',
