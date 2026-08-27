@@ -324,3 +324,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const molecules = useMemo(() => {
     const importedMols = drap?.molecules || [];
     const ids = new Set(BASE_MOLECULES.map(m => m.id));
+    const extrasMols = importedMols.filter(m => !ids.has(m.id));
+    return [...BASE_MOLECULES, ...extrasMols];
+  }, [drap]);
+
+  const molMap = useMemo(
+    () => Object.fromEntries(molecules.map(m => [m.id, m])),
