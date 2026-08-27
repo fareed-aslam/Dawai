@@ -258,3 +258,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const welcome: InboxMessage = {
         id: uid(),
         key: 'welcome',
+        type: 'info',
+        title: translate(savedLang, 'in_welcome'),
+        body: translate(savedLang, 'in_welcome_b'),
+        href: '/',
+        when: dkey(todayDate()),
+        read: false,
