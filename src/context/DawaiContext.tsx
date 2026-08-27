@@ -300,3 +300,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     };
     window.addEventListener('beforeinstallprompt', handler);
     return () => window.removeEventListener('beforeinstallprompt', handler);
+  }, []);
+
+  // Fetch community crowd-sourced prices from Next.js API
+  const syncCommunityPrices = useCallback(async () => {
+    try {
+      const res = await fetch('/api/prices?includePending=true', { cache: 'no-store' });
