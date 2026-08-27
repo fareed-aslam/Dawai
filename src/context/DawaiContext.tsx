@@ -270,3 +270,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     } else {
       setInboxState(savedInbox);
     }
+    setTourDone(!!store.get<string | null>('tour', null));
+    setIsDemo(!!store.get<boolean>('demo', false));
+    setHydrated(true);
+  }, []);
+
+  // Apply lang, RTL dir, text size, motion attributes to <html>
