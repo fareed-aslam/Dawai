@@ -282,3 +282,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.dir = isRtl(lang) ? 'rtl' : 'ltr';
     document.documentElement.dataset.text = settings.text === 'large' ? 'large' : 'normal';
     document.documentElement.dataset.motion = settings.motion === 'reduce' ? 'reduce' : 'auto';
+  }, [lang, settings]);
+
+  // Register Service Worker + listen for PWA install prompt
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if ('serviceWorker' in navigator) {
