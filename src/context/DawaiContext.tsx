@@ -294,3 +294,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         .catch(() => setSwActive(false));
     }
     const handler = (e: Event) => {
+      e.preventDefault();
+      installPromptRef.current = e as BeforeInstallPromptEvent;
+      setCanInstallPwa(true);
+    };
+    window.addEventListener('beforeinstallprompt', handler);
+    return () => window.removeEventListener('beforeinstallprompt', handler);
