@@ -379,3 +379,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setSettingsState(prev => {
       const merged = { ...prev, ...next };
       store.set('settings', merged);
+      return merged;
+    });
+  }, []);
+
+  const applyDrapImport = useCallback(
+    (rows: BrandRow[], newMols: Molecule[], newGtin: Record<string, string>) => {
