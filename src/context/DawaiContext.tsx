@@ -391,3 +391,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const molIds = new Set(existingMols.map(m => m.id));
       const mergedMols = [...existingMols, ...newMols.filter(m => !molIds.has(m.id))];
       const next: DrapImportStore = {
+        asOf: dkey(todayDate()),
+        rows: mergedRows,
+        molecules: mergedMols,
+      };
+      setDrap(next);
+      store.set('drap', next);
