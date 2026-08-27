@@ -342,3 +342,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       return true;
     });
     return [...base, ...imported];
+  }, [drap, molMap]);
+
+  const brMap = useMemo(
+    () => Object.fromEntries(brands.map(b => [b.id, b])),
+    [brands]
+  );
+
