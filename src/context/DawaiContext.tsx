@@ -330,3 +330,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   const molMap = useMemo(
     () => Object.fromEntries(molecules.map(m => [m.id, m])),
+    [molecules]
+  );
+
+  const brands = useMemo(() => {
+    const base = BASE_BRAND_ROWS.map(r => brandFromRow(r, false));
+    const ids = new Set(base.map(b => b.id));
