@@ -421,3 +421,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     });
   }, []);
 
+  const pushRecent = useCallback((label: string, mol: string, brand?: string) => {
+    setRecent(prev => {
+      const next = [{ label, mol, brand }, ...prev.filter(x => x.label !== label)].slice(0, 8);
+      store.set('recent', next);
+      return next;
+    });
