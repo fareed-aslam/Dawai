@@ -397,3 +397,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       };
       setDrap(next);
       store.set('drap', next);
+      if (Object.keys(newGtin).length) {
+        setUserGtin(prev => {
+          const merged = { ...prev, ...newGtin };
+          store.set('gtin', merged);
+          return merged;
+        });
