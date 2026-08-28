@@ -403,3 +403,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
           store.set('gtin', merged);
           return merged;
         });
+      }
+    },
+    []
+  );
+
+  const removeDrapImport = useCallback(() => {
