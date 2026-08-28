@@ -409,3 +409,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   );
 
   const removeDrapImport = useCallback(() => {
+    setDrap(null);
+    store.del('drap');
+  }, []);
+
+  const linkGtin = useCallback((code: string, brandId: string) => {
+    setUserGtin(prev => {
