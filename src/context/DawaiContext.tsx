@@ -415,3 +415,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   const linkGtin = useCallback((code: string, brandId: string) => {
     setUserGtin(prev => {
+      const next = { ...prev, [code]: brandId };
+      store.set('gtin', next);
+      return next;
+    });
+  }, []);
+
