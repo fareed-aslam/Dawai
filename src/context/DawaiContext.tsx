@@ -470,3 +470,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         }
       } catch {}
       // Offline fallback to local storage
+      setLocalPrices(prev => {
+        const next = [fallbackEntry, ...prev];
+        store.set('pricelog', next);
+        return next;
+      });
+      return { entry: fallbackEntry };
