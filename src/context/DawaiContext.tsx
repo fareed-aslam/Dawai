@@ -433,3 +433,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setRecent([]);
     store.set('recent', []);
   }, []);
+
+  const setCrowdUser = useCallback((u: CrowdUser | null) => {
+    setCrowdUserState(u);
+    if (u) store.set('crowd_user', u);
+    else store.del('crowd_user');
+  }, []);
