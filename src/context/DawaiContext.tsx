@@ -439,3 +439,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     if (u) store.set('crowd_user', u);
     else store.del('crowd_user');
   }, []);
+
+  const addPriceObservation = useCallback(
+    async (obs: Omit<PriceObservation, 'id' | 'date'>) => {
+      const fallbackEntry: PriceObservation = {
+        ...obs,
+        id: uid(),
