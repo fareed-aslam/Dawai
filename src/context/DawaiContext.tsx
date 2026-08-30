@@ -445,3 +445,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const fallbackEntry: PriceObservation = {
         ...obs,
         id: uid(),
+        date: dkey(todayDate()),
+        source: 'local',
+        status: 'approved',
+      };
+      try {
+        const res = await fetch('/api/prices', {
