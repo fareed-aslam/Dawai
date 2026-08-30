@@ -451,3 +451,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       };
       try {
         const res = await fetch('/api/prices', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            ...(crowdUser?.token ? { Authorization: `Bearer ${crowdUser.token}` } : {}),
+          },
+          body: JSON.stringify(obs),
