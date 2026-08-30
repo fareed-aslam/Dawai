@@ -457,3 +457,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             ...(crowdUser?.token ? { Authorization: `Bearer ${crowdUser.token}` } : {}),
           },
           body: JSON.stringify(obs),
+        });
+        if (res.ok) {
+          const data = await res.json();
+          const entry = data.entry as PriceObservation;
+          await syncCommunityPrices();
+          return {
