@@ -482,3 +482,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   const moderatePrice = useCallback(
     async (id: string, status: 'approved' | 'rejected') => {
+      const res = await fetch(`/api/prices/${id}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ status }),
+      });
+      if (res.ok) {
