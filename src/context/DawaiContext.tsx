@@ -463,3 +463,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
           const entry = data.entry as PriceObservation;
           await syncCommunityPrices();
           return {
+            entry,
+            outlierFlagged: Boolean(data.mad?.isOutlier),
+            reason: data.mad?.reason as string | undefined,
+          };
+        }
+      } catch {}
+      // Offline fallback to local storage
