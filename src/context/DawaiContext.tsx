@@ -427,3 +427,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       store.set('recent', next);
       return next;
     });
+  }, []);
+
+  const clearRecent = useCallback(() => {
+    setRecent([]);
+    store.set('recent', []);
+  }, []);
