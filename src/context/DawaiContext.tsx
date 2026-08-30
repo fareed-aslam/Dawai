@@ -476,3 +476,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         return next;
       });
       return { entry: fallbackEntry };
+    },
+    [crowdUser, syncCommunityPrices]
+  );
+
+  const moderatePrice = useCallback(
+    async (id: string, status: 'approved' | 'rejected') => {
