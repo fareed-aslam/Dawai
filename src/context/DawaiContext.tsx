@@ -494,3 +494,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     [syncCommunityPrices]
   );
 
+  // Inbox notification helper
+  const notify = useCallback((msg: Omit<InboxMessage, 'id' | 'when' | 'read'>) => {
+    setInboxState(prev => {
+      if (msg.key && prev.some(n => n.key === msg.key)) return prev;
+      const item: InboxMessage = {
+        ...msg,
