@@ -488,3 +488,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         body: JSON.stringify({ status }),
       });
       if (res.ok) {
+        await syncCommunityPrices();
+      }
+    },
+    [syncCommunityPrices]
+  );
+
