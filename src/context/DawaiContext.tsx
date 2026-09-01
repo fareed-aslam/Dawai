@@ -500,3 +500,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       if (msg.key && prev.some(n => n.key === msg.key)) return prev;
       const item: InboxMessage = {
         ...msg,
+        id: uid(),
+        when: dkey(todayDate()),
+        read: false,
+      };
+      const next = [item, ...prev].slice(0, 40);
+      store.set('inbox', next);
