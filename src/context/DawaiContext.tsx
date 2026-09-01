@@ -518,3 +518,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         if (!b) return;
         const exp = expiryStatus(it.expiry);
         if (exp.status === 'expired') {
+          notify({
+            key: `exp:${it.id}`,
+            type: 'alert',
+            title: fill(t('in_expired'), { name: b.name }),
+            body: t('in_expired_b'),
+            href: '/cabinet?tab=stock',
