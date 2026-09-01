@@ -506,3 +506,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       };
       const next = [item, ...prev].slice(0, 40);
       store.set('inbox', next);
+      return next;
+    });
+  }, []);
+
+  // Scan alerts whenever cabinet / abx / taken change
+  const runAlertScan = useCallback(
