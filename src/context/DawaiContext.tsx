@@ -512,3 +512,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   // Scan alerts whenever cabinet / abx / taken change
   const runAlertScan = useCallback(
+    (cab: CabinetItem[], ex: Record<string, string[]>, courses: AbxCourse[], tk: Record<string, string[]>) => {
+      cab.forEach(it => {
+        const b = brMap[it.brand];
+        if (!b) return;
+        const exp = expiryStatus(it.expiry);
+        if (exp.status === 'expired') {
