@@ -524,3 +524,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             title: fill(t('in_expired'), { name: b.name }),
             body: t('in_expired_b'),
             href: '/cabinet?tab=stock',
+          });
+        } else if (exp.daysLeft != null && exp.daysLeft <= 30) {
+          notify({
+            key: `soon:${it.id}`,
+            type: 'warn',
+            title: fill(t('in_soon'), { name: b.name }),
