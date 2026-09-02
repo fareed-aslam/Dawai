@@ -772,3 +772,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       }
       setPrescriptionsState(prev => {
         const next = prev.map(r => (r.id === rxId ? { ...r, sent: true } : r));
+        store.set('rx', next);
+        return next;
+      });
+      toast(
+        newCourses.length ? `${t('rx_sent_ok')} · ${t('rx_abx_note')}` : t('rx_sent_ok'),
+        'ok'
