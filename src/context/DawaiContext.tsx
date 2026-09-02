@@ -560,3 +560,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             type: 'alert',
             title: fill(t('in_inter'), { who: whoLabel(items[0], lang) }),
             body: t('in_inter_b'),
+            href: '/cabinet',
+          });
+        }
+      });
+
+      // Antibiotic courses ending today or late
