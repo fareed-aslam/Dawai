@@ -669,3 +669,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     });
     notify({
       key: `rx:${full.id}`,
+      type: 'info',
+      title: fill(t('in_rx'), { who: whoLabel(full, lang) }),
+      body: t('in_rx_b'),
+      href: '/prescriptions',
+    });
+    return full;
