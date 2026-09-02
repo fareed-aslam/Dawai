@@ -615,3 +615,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const removeCabinetItem = useCallback((id: string) => {
     setCabinetState(prev => {
       const next = prev.filter(it => it.id !== id);
+      store.set('cabinet', next);
+      return next;
+    });
+  }, []);
+
+  const updateCabinetItem = useCallback((id: string, patch: Partial<CabinetItem>) => {
