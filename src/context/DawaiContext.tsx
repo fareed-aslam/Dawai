@@ -827,3 +827,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       };
       store.set('taken', next);
       return next;
+    });
+  }, []);
+
+  const setSafetyChecks = useCallback((arr: boolean[]) => {
+    setSafetyChecksState(arr);
+    store.set('checks', arr);
