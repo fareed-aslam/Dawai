@@ -566,3 +566,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       });
 
       // Antibiotic courses ending today or late
+      const todayStr = dkey(todayDate());
+      courses.forEach(c => {
+        const b = brMap[c.brand];
+        if (!b) return;
+        const st = courseStats(c, tk);
+        if (st.endStr === todayStr && !c.stopped) {
