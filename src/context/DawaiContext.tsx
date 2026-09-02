@@ -796,3 +796,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       });
       store.set('abx', next);
       return next;
+    });
+    if (targetItemId) {
+      updateCabinetItem(targetItemId, { until: dkey(daysAgo(1)) });
+    }
+  }, [updateCabinetItem]);
+
