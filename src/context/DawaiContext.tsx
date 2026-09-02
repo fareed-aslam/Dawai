@@ -633,3 +633,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const list = prev[pKey] || [];
       const next = {
         ...prev,
+        [pKey]: list.includes(extraId) ? list.filter(x => x !== extraId) : [...list, extraId],
+      };
+      store.set('extras', next);
+      return next;
+    });
+  }, []);
