@@ -536,3 +536,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         }
         const dos = daysOfStock(it);
         if (dos != null && dos <= 7 && courseActive(it)) {
+          const alt = cheapestEq(b, brands);
+          notify({
+            key: `refill:${it.id}`,
+            type: 'warn',
+            title: fill(t('in_refill'), { name: b.name, n: dos }),
+            body: fill(t('in_refill_b'), { alt: alt.name }),
