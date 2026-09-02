@@ -790,3 +790,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const next = prev.map(c => {
         if (c.id === id) {
           targetItemId = c.itemId;
+          return { ...c, stopped: todayStr };
+        }
+        return c;
+      });
+      store.set('abx', next);
+      return next;
