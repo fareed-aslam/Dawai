@@ -530,3 +530,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             key: `soon:${it.id}`,
             type: 'warn',
             title: fill(t('in_soon'), { name: b.name }),
+            body: t('in_soon_b'),
+            href: '/cabinet?tab=stock',
+          });
+        }
+        const dos = daysOfStock(it);
+        if (dos != null && dos <= 7 && courseActive(it)) {
