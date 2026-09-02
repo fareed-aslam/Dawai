@@ -730,3 +730,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       rx.items.forEach(line => {
         const b = brMap[line.brand];
         if (!b) return;
+        const times = STD_TIMES[Math.min(4, Math.max(1, line.freq))] || ['08:00'];
+        const until = dkey(addDays(line.start, Math.max(0, line.days - 1)));
+        const cabItem: CabinetItem = {
+          id: uid(),
+          brand: line.brand,
+          dose: line.dose * line.freq,
