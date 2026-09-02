@@ -724,3 +724,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     (rxId: string) => {
       const rx = prescriptions.find(r => r.id === rxId);
       if (!rx) return;
+      const newCabItems: CabinetItem[] = [];
+      const newCourses: AbxCourse[] = [];
+
+      rx.items.forEach(line => {
+        const b = brMap[line.brand];
+        if (!b) return;
