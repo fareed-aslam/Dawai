@@ -802,3 +802,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     }
   }, [updateCabinetItem]);
 
+  const removeAbxCourse = useCallback((id: string) => {
+    setAbxCoursesState(prev => {
+      const next = prev.filter(c => c.id !== id);
+      store.set('abx', next);
+      return next;
+    });
