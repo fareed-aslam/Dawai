@@ -597,3 +597,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setCabinetState(items);
     store.set('cabinet', items);
   }, []);
+
+  const addCabinetItem = useCallback(
+    (item: Omit<CabinetItem, 'id' | 'added'>): CabinetItem => {
+      const full: CabinetItem = { ...item, id: uid(), added: dkey(todayDate()) };
+      setCabinetState(prev => {
+        const next = [...prev, full];
