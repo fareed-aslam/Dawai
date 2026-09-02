@@ -766,3 +766,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       if (newCourses.length) {
         setAbxCoursesState(prev => {
           const next = [...newCourses, ...prev];
+          store.set('abx', next);
+          return next;
+        });
+      }
+      setPrescriptionsState(prev => {
+        const next = prev.map(r => (r.id === rxId ? { ...r, sent: true } : r));
