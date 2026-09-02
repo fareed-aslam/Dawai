@@ -742,3 +742,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
           added: line.start,
           until,
           rxId: rx.id,
+        };
+        newCabItems.push(cabItem);
+        if (molMap[b.mol]?.abx) {
+          newCourses.push({
+            id: uid(),
+            brand: line.brand,
