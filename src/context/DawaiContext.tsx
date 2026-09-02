@@ -554,3 +554,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       });
       Object.entries(groups).forEach(([pk, items]) => {
         const warns = checkInteractions(items, ex[pk] || [], molMap, brMap);
+        if (warns.some(w => w.sev === 'high')) {
+          notify({
+            key: `inter:${pk}:${warns.length}`,
+            type: 'alert',
+            title: fill(t('in_inter'), { who: whoLabel(items[0], lang) }),
+            body: t('in_inter_b'),
