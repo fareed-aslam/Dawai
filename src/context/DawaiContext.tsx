@@ -627,3 +627,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       return next;
     });
   }, []);
+
+  const toggleExtra = useCallback((pKey: string, extraId: string) => {
+    setExtrasState(prev => {
+      const list = prev[pKey] || [];
+      const next = {
+        ...prev,
