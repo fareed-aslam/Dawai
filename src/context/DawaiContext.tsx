@@ -542,3 +542,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             type: 'warn',
             title: fill(t('in_refill'), { name: b.name, n: dos }),
             body: fill(t('in_refill_b'), { alt: alt.name }),
+            href: '/cabinet?tab=stock',
+          });
+        }
+      });
+
+      // High-severity interactions per person
