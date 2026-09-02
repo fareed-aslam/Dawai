@@ -754,3 +754,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             days: line.days,
             perDay: line.freq,
             itemId: cabItem.id,
+          });
+        }
+      });
+
+      setCabinetState(prev => {
+        const next = [...prev, ...newCabItems];
