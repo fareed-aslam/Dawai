@@ -651,3 +651,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const removeFamilyProfile = useCallback((id: string) => {
+    setFamilyState(prev => {
+      const next = prev.filter(p => p.id !== id);
+      store.set('family', next);
+      return next;
+    });
+  }, []);
