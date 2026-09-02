@@ -778,3 +778,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       toast(
         newCourses.length ? `${t('rx_sent_ok')} · ${t('rx_abx_note')}` : t('rx_sent_ok'),
         'ok'
+      );
+    },
+    [brMap, molMap, prescriptions, t, toast]
+  );
+
+  const stopAbxCourse = useCallback((id: string) => {
