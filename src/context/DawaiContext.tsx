@@ -621,3 +621,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const updateCabinetItem = useCallback((id: string, patch: Partial<CabinetItem>) => {
+    setCabinetState(prev => {
+      const next = prev.map(it => (it.id === id ? { ...it, ...patch } : it));
+      store.set('cabinet', next);
+      return next;
+    });
+  }, []);
