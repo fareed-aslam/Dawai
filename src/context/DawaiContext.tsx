@@ -603,3 +603,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const full: CabinetItem = { ...item, id: uid(), added: dkey(todayDate()) };
       setCabinetState(prev => {
         const next = [...prev, full];
+        store.set('cabinet', next);
+        runAlertScan(next, extras, abxCourses, taken);
+        return next;
+      });
+      return full;
+    },
