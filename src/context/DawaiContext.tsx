@@ -718,3 +718,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       });
     },
     [addCabinetItem]
+  );
+
+  const sendPrescriptionToReminders = useCallback(
+    (rxId: string) => {
+      const rx = prescriptions.find(r => r.id === rxId);
+      if (!rx) return;
