@@ -748,3 +748,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
           newCourses.push({
             id: uid(),
             brand: line.brand,
+            who: rx.who,
+            name: rx.name,
+            start: line.start,
+            days: line.days,
+            perDay: line.freq,
+            itemId: cabItem.id,
