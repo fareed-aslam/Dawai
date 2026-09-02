@@ -663,3 +663,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       ? ({ ...rx, id: rx.id } as Prescription)
       : { ...rx, id: uid() };
     setPrescriptionsState(prev => {
+      const next = rx.id ? prev.map(p => (p.id === rx.id ? full : p)) : [full, ...prev];
+      store.set('rx', next);
+      return next;
+    });
+    notify({
+      key: `rx:${full.id}`,
