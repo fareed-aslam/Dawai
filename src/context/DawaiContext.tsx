@@ -821,3 +821,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const toggleTaken = useCallback((day: string, dKeyStr: string) => {
     setTakenState(prev => {
       const list = prev[day] || [];
+      const next = {
+        ...prev,
+        [day]: list.includes(dKeyStr) ? list.filter(x => x !== dKeyStr) : [...list, dKeyStr],
+      };
+      store.set('taken', next);
+      return next;
