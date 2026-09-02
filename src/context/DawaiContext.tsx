@@ -585,3 +585,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             type: 'warn',
             title: fill(t('in_abx_late'), { name: b.name }),
             body: t('in_abx_late_b'),
+            href: '/prescriptions?tab=abx',
+          });
+        }
+      });
+    },
+    [brMap, brands, lang, molMap, notify, t]
