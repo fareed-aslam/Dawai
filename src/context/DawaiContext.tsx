@@ -609,3 +609,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       });
       return full;
     },
+    [abxCourses, extras, runAlertScan, taken]
+  );
+
+  const removeCabinetItem = useCallback((id: string) => {
+    setCabinetState(prev => {
+      const next = prev.filter(it => it.id !== id);
