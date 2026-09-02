@@ -814,3 +814,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setAbxQuizBestState(prev => {
       const best = prev == null ? score : Math.max(prev, score);
       store.set('abxquiz', best);
+      return best;
+    });
+  }, []);
+
+  const toggleTaken = useCallback((day: string, dKeyStr: string) => {
+    setTakenState(prev => {
+      const list = prev[day] || [];
