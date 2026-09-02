@@ -706,3 +706,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         brand: data.brand,
         who: data.who,
         name: data.name,
+        start,
+        days: data.days,
+        perDay: data.perDay,
+        itemId,
+      };
+      setAbxCoursesState(prev => {
