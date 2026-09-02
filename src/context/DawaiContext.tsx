@@ -833,3 +833,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const setSafetyChecks = useCallback((arr: boolean[]) => {
     setSafetyChecksState(arr);
     store.set('checks', arr);
+  }, []);
+
+  const markInboxRead = useCallback((id?: string) => {
+    setInboxState(prev => {
+      const next = prev.map(n => (!id || n.id === id ? { ...n, read: true } : n));
+      store.set('inbox', next);
