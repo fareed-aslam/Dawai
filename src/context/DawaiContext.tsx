@@ -693,3 +693,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       if (!itemId) {
         const added = addCabinetItem({
           brand: data.brand,
+          dose: data.perDay,
+          who: data.who,
+          name: data.name,
+          times: STD_TIMES[Math.min(4, Math.max(1, data.perDay))] || ['08:00'],
+          until,
+        });
+        itemId = added.id;
