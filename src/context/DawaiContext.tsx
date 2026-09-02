@@ -700,3 +700,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
           until,
         });
         itemId = added.id;
+      }
+      const course: AbxCourse = {
+        id: uid(),
+        brand: data.brand,
+        who: data.who,
+        name: data.name,
