@@ -675,3 +675,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       href: '/prescriptions',
     });
     return full;
+  }, [lang, notify, t]);
+
+  const removePrescription = useCallback((id: string) => {
+    setPrescriptionsState(prev => {
+      const next = prev.filter(r => r.id !== id);
+      store.set('rx', next);
