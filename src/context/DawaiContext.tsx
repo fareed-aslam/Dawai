@@ -657,3 +657,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       return next;
     });
   }, []);
+
+  const savePrescription = useCallback((rx: Omit<Prescription, 'id'> & { id?: string }): Prescription => {
+    const full: Prescription = rx.id
+      ? ({ ...rx, id: rx.id } as Prescription)
+      : { ...rx, id: uid() };
+    setPrescriptionsState(prev => {
