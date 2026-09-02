@@ -681,3 +681,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setPrescriptionsState(prev => {
       const next = prev.filter(r => r.id !== id);
       store.set('rx', next);
+      return next;
+    });
+  }, []);
+
+  const addAbxCourse = useCallback(
+    (data: { brand: string; who: CabinetItem['who']; name: string; days: number; perDay: number; start?: string; itemId?: string }) => {
