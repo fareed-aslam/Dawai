@@ -572,3 +572,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         if (!b) return;
         const st = courseStats(c, tk);
         if (st.endStr === todayStr && !c.stopped) {
+          notify({
+            key: `abxend:${c.id}`,
+            type: 'info',
+            title: fill(t('in_abx_end'), { name: b.name }),
+            body: t('in_abx_end_b'),
+            href: '/prescriptions?tab=abx',
