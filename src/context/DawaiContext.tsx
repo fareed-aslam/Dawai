@@ -808,3 +808,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       store.set('abx', next);
       return next;
     });
+  }, []);
+
+  const setAbxQuizBest = useCallback((score: number) => {
+    setAbxQuizBestState(prev => {
+      const best = prev == null ? score : Math.max(prev, score);
+      store.set('abxquiz', best);
