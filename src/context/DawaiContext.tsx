@@ -591,3 +591,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       });
     },
     [brMap, brands, lang, molMap, notify, t]
+  );
+
+  const setCabinet = useCallback((items: CabinetItem[]) => {
+    setCabinetState(items);
+    store.set('cabinet', items);
+  }, []);
