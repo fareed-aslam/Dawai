@@ -687,3 +687,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   const addAbxCourse = useCallback(
     (data: { brand: string; who: CabinetItem['who']; name: string; days: number; perDay: number; start?: string; itemId?: string }) => {
+      const start = data.start || dkey(todayDate());
+      const until = dkey(addDays(start, Math.max(0, data.days - 1)));
+      let itemId = data.itemId;
+      if (!itemId) {
+        const added = addCabinetItem({
+          brand: data.brand,
