@@ -548,3 +548,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       });
 
       // High-severity interactions per person
+      const groups: Record<string, CabinetItem[]> = {};
+      cab.filter(c => courseActive(c)).forEach(it => {
+        (groups[personKey(it)] ||= []).push(it);
+      });
+      Object.entries(groups).forEach(([pk, items]) => {
+        const warns = checkInteractions(items, ex[pk] || [], molMap, brMap);
