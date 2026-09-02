@@ -639,3 +639,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       return next;
     });
   }, []);
+
+  const saveFamilyProfile = useCallback((profile: Omit<FamilyProfile, 'id'> & { id?: string }) => {
+    setFamilyState(prev => {
+      const next = profile.id
+        ? prev.map(p => (p.id === profile.id ? ({ ...profile, id: profile.id } as FamilyProfile) : p))
+        : [...prev, { ...profile, id: uid() }];
