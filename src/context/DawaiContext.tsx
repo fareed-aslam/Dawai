@@ -784,3 +784,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   );
 
   const stopAbxCourse = useCallback((id: string) => {
+    const todayStr = dkey(todayDate());
+    let targetItemId = '';
+    setAbxCoursesState(prev => {
+      const next = prev.map(c => {
+        if (c.id === id) {
+          targetItemId = c.itemId;
