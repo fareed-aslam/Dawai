@@ -578,3 +578,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
             title: fill(t('in_abx_end'), { name: b.name }),
             body: t('in_abx_end_b'),
             href: '/prescriptions?tab=abx',
+          });
+        } else if (st.status === 'late') {
+          notify({
+            key: `abxlate:${c.id}`,
+            type: 'warn',
+            title: fill(t('in_abx_late'), { name: b.name }),
+            body: t('in_abx_late_b'),
