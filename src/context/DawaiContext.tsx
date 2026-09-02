@@ -712,3 +712,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         itemId,
       };
       setAbxCoursesState(prev => {
+        const next = [course, ...prev];
+        store.set('abx', next);
+        return next;
+      });
+    },
+    [addCabinetItem]
