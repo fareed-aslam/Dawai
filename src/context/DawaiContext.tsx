@@ -948,3 +948,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   }, [runAlertScan, toast]);
 
   const clearDemo = useCallback(() => {
+    ['cabinet', 'extras', 'taken', 'family', 'rx', 'abx', 'demo', 'inbox'].forEach(k => store.del(k));
+    setCabinetState([]);
+    setExtrasState({});
+    setTakenState({});
+    setFamilyState([]);
+    setPrescriptionsState([]);
