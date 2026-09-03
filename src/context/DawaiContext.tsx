@@ -899,3 +899,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         ],
       },
     ];
+
+    const doneItemId = uid();
+    const stoppedItemId = uid();
+    const demoAbx: AbxCourse[] = [
+      { id: uid(), brand: 'augmentin-625-mg-tablet', who: 'me', name: '', start: dkey(daysAgo(2)), days: 7, perDay: 2, itemId: demoAbxActiveItem.id },
+      { id: uid(), brand: 'azitma-500-mg-tablet', who: 'ammi', name: '', start: dkey(daysAgo(20)), days: 3, perDay: 1, itemId: doneItemId },
