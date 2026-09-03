@@ -893,3 +893,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         date: dkey(daysAgo(2)),
         dx: 'Ear infection & fever',
         sent: true,
+        items: [
+          { brand: 'amoxil-250-mg-5-ml-suspension', dose: 1, freq: 3, days: 7, start: dkey(daysAgo(2)) },
+          { brand: 'calpol-120-mg-5-ml-syrup', dose: 1, freq: 3, days: 5, start: dkey(daysAgo(2)) },
+        ],
+      },
+    ];
