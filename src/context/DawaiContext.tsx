@@ -1069,3 +1069,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <DawaiContext.Provider
+      value={{
+        hydrated,
+        lang,
+        setLang,
+        t,
+        settings,
