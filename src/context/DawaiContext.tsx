@@ -966,3 +966,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setExtrasState({});
     setTakenState({});
     setFamilyState([]);
+    setPrescriptionsState([]);
+    setAbxCoursesState([]);
+    setLocalPrices([]);
+    setRecent([]);
+    setDrap(null);
+    setUserGtin({});
