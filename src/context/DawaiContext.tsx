@@ -954,3 +954,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setTakenState({});
     setFamilyState([]);
     setPrescriptionsState([]);
+    setAbxCoursesState([]);
+    setInboxState([]);
+    setIsDemo(false);
+    toast('Demo household cleared');
+  }, [toast]);
+
