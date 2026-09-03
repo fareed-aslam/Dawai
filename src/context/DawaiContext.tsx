@@ -917,3 +917,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     for (let i = 1; i <= 2; i++) {
       const k = dkey(daysAgo(i));
       tk[k] = [...(tk[k] || []), doseKey(demoAbxActiveItem, '08:00'), doseKey(demoAbxActiveItem, '20:00')];
+    }
+    // Tick completed course
+    for (let i = 0; i < 3; i++) {
+      const k = dkey(daysAgo(20 - i));
+      tk[k] = [...(tk[k] || []), `${doneItemId}@08:00`];
+    }
