@@ -851,3 +851,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const dismissTour = useCallback(() => {
     setTourDone(true);
     store.set('tour', 'done');
+  }, []);
+
+  // Demo Household (same rich 3-person household + prescription + 3 antibiotic courses + 6-day history)
+  const loadDemo = useCallback(() => {
+    const items: CabinetItem[] = [
+      { id: uid(), brand: 'glucophage-500-mg-tablet', dose: 2, who: 'ammi', name: '', times: ['08:00', '20:00'], added: dkey(daysAgo(7)), expiry: '2027-03', qty: 46 },
