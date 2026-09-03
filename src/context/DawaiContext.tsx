@@ -887,3 +887,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const demoRx: Prescription[] = [
       {
         id: uid(),
+        who: 'child',
+        name: '',
+        doctor: 'Dr. Ayesha Mahmood (Paediatric OPD)',
+        date: dkey(daysAgo(2)),
+        dx: 'Ear infection & fever',
+        sent: true,
