@@ -960,3 +960,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     toast('Demo household cleared');
   }, [toast]);
 
+  const resetAll = useCallback(() => {
+    store.keys().forEach(k => store.del(k));
+    setCabinetState([]);
+    setExtrasState({});
+    setTakenState({});
+    setFamilyState([]);
