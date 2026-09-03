@@ -923,3 +923,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const k = dkey(daysAgo(20 - i));
       tk[k] = [...(tk[k] || []), `${doneItemId}@08:00`];
     }
+    // Tick partial stopped course
+    tk[dkey(daysAgo(40))] = [`${stoppedItemId}@08:00`, `${stoppedItemId}@20:00`];
+    tk[dkey(daysAgo(39))] = [`${stoppedItemId}@08:00`];
+
+    const ex = { abbu: ['antacid'] };
+
