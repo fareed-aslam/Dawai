@@ -942,3 +942,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setTakenState(tk);
     store.set('taken', tk);
     setIsDemo(true);
+    store.set('demo', true);
+    runAlertScan(allItems, ex, demoAbx, tk);
+    toast('Demo household loaded across Cabinet, Family, Rx, Antibiotics & Reminders', 'ok');
+  }, [runAlertScan, toast]);
+
+  const clearDemo = useCallback(() => {
