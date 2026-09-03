@@ -972,3 +972,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setRecent([]);
     setDrap(null);
     setUserGtin({});
+    setInboxState([]);
+    setIsDemo(false);
+    setAbxQuizBestState(null);
+    setSafetyChecksState(Array(8).fill(false));
+    setCrowdUserState(null);
+    toast(t('set_reset_done'), 'ok');
