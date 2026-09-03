@@ -1063,3 +1063,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       installPromptRef.current = null;
       toast('Dawai installed as an app!', 'ok');
     }
+  }, [toast]);
+
+  const unreadCount = useMemo(() => inbox.filter(n => !n.read).length, [inbox]);
+
+  return (
+    <DawaiContext.Provider
