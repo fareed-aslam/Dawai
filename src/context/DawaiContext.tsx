@@ -1051,3 +1051,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (hydrated) scheduleBackgroundNotifs();
+  }, [hydrated, scheduleBackgroundNotifs]);
+
+  const installPwa = useCallback(async () => {
+    const ev = installPromptRef.current;
+    if (!ev) return;
+    await ev.prompt();
