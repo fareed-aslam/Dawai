@@ -1008,3 +1008,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   // Background Service Worker + Foreground Notification Scheduler
   const notifTimersRef = useRef<number[]>([]);
   const scheduleBackgroundNotifs = useCallback(() => {
+    if (typeof window === 'undefined') return;
+    notifTimersRef.current.forEach(id => clearTimeout(id));
+    notifTimersRef.current = [];
+
+    if (!('Notification' in window) || Notification.permission !== 'granted') return;
+
