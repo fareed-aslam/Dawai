@@ -1057,3 +1057,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const ev = installPromptRef.current;
     if (!ev) return;
     await ev.prompt();
+    const choice = await ev.userChoice;
+    if (choice.outcome === 'accepted') {
+      setCanInstallPwa(false);
+      installPromptRef.current = null;
+      toast('Dawai installed as an app!', 'ok');
+    }
