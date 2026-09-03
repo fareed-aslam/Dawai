@@ -839,3 +839,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setInboxState(prev => {
       const next = prev.map(n => (!id || n.id === id ? { ...n, read: true } : n));
       store.set('inbox', next);
+      return next;
+    });
+  }, []);
+
+  const clearInbox = useCallback(() => {
+    setInboxState([]);
