@@ -1032,3 +1032,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       if (!b) return;
       const title = `Dawai · ${tm}`;
       const body = `${t('r_notif_body')}: ${b.name} ${b.strength} (${whoLabel(it, lang)})`;
+      swPayload.push({ title, body, timestamp: at.getTime(), tag: dk, doseKey: dk });
+      const tid = window.setTimeout(() => {
+        try {
+          new Notification(title, { body, icon: '/icon.svg' });
+        } catch {}
+      }, delay);
