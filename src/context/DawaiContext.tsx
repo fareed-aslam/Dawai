@@ -936,3 +936,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setFamilyState(demoFam);
     store.set('family', demoFam);
     setPrescriptionsState(demoRx);
+    store.set('rx', demoRx);
+    setAbxCoursesState(demoAbx);
+    store.set('abx', demoAbx);
+    setTakenState(tk);
+    store.set('taken', tk);
+    setIsDemo(true);
