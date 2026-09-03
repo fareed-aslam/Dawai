@@ -1020,3 +1020,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const now = Date.now();
     const swPayload: { title: string; body: string; timestamp: number; tag: string; doseKey: string }[] = [];
 
+    sched.forEach(({ it, tm }) => {
+      const dk = doseKey(it, tm);
+      if (doneSet.has(dk)) return;
+      const [h, mi] = tm.split(':').map(Number);
+      const at = todayDate();
+      at.setHours(h, mi, 0, 0);
