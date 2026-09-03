@@ -875,3 +875,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       until: dkey(addDays(todayDate(), 4)),
       expiry: '2027-09',
       qty: 10,
+    };
+    const allItems = [...items, demoAbxActiveItem];
+
+    const demoFam: FamilyProfile[] = [
+      { id: uid(), who: 'ammi', name: 'Ammi', age: 'adult', sex: 'f', pregnant: false, lactating: false, allergies: [], conditions: ['diabetes'], notes: 'HbA1c review due in December.' },
+      { id: uid(), who: 'abbu', name: 'Abbu', age: 'senior', sex: 'm', pregnant: false, lactating: false, allergies: ['sulfa'], conditions: ['ulcer', 'asthma'], notes: 'Had a stomach bleed in 2023.' },
