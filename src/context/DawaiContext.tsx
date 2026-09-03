@@ -990,3 +990,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       null,
       2
     );
+  }, []);
+
+  const importBackupData = useCallback((jsonStr: string): boolean => {
+    try {
+      const obj = JSON.parse(jsonStr);
+      if (obj?.app !== 'dawai' || !obj?.data) return false;
