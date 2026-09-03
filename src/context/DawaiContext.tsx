@@ -996,3 +996,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     try {
       const obj = JSON.parse(jsonStr);
       if (obj?.app !== 'dawai' || !obj?.data) return false;
+      store.keys().forEach(k => store.del(k));
+      Object.entries(obj.data).forEach(([k, v]) => store.set(k, v));
+      window.location.reload();
+      return true;
+    } catch {
+      return false;
