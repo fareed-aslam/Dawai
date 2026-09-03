@@ -881,3 +881,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const demoFam: FamilyProfile[] = [
       { id: uid(), who: 'ammi', name: 'Ammi', age: 'adult', sex: 'f', pregnant: false, lactating: false, allergies: [], conditions: ['diabetes'], notes: 'HbA1c review due in December.' },
       { id: uid(), who: 'abbu', name: 'Abbu', age: 'senior', sex: 'm', pregnant: false, lactating: false, allergies: ['sulfa'], conditions: ['ulcer', 'asthma'], notes: 'Had a stomach bleed in 2023.' },
+      { id: uid(), who: 'child', name: 'Child', age: 'child', sex: 'm', pregnant: false, lactating: false, allergies: [], conditions: [], notes: 'Weight 18 kg.' },
+    ];
+
+    const demoRx: Prescription[] = [
+      {
+        id: uid(),
