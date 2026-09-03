@@ -1044,3 +1044,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
       navigator.serviceWorker.controller.postMessage({
         type: 'SCHEDULE_REMINDERS',
+        items: swPayload,
+      });
+    }
+  }, [brMap, cabinet, lang, t, taken]);
+
+  useEffect(() => {
+    if (hydrated) scheduleBackgroundNotifs();
