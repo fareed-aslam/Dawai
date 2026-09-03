@@ -863,3 +863,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       { id: uid(), brand: 'eziday-50-mg-tablet', dose: 1, who: 'abbu', name: '', times: ['09:00'], added: dkey(daysAgo(7)), expiry: '2027-06', qty: 10 },
       { id: uid(), brand: 'calpol-120-mg-5-ml-syrup', dose: 3, who: 'child', name: '', times: ['08:00', '14:00', '20:00'], added: dkey(daysAgo(7)), expiry: '2027-01', qty: 9, opened: dkey(daysAgo(40)) },
     ];
+
+    const demoAbxActiveItem: CabinetItem = {
+      id: uid(),
+      brand: 'augmentin-625-mg-tablet',
+      dose: 2,
+      who: 'me',
