@@ -1026,3 +1026,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       const [h, mi] = tm.split(':').map(Number);
       const at = todayDate();
       at.setHours(h, mi, 0, 0);
+      const delay = at.getTime() - now;
+      if (delay <= 0 || delay >= 864e5) return;
+      const b = brMap[it.brand];
+      if (!b) return;
+      const title = `Dawai · ${tm}`;
+      const body = `${t('r_notif_body')}: ${b.name} ${b.strength} (${whoLabel(it, lang)})`;
