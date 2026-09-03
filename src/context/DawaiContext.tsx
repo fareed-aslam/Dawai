@@ -845,3 +845,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
   const clearInbox = useCallback(() => {
     setInboxState([]);
+    store.set('inbox', []);
+  }, []);
+
+  const dismissTour = useCallback(() => {
+    setTourDone(true);
+    store.set('tour', 'done');
