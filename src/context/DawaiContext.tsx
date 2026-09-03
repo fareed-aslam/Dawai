@@ -905,3 +905,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const demoAbx: AbxCourse[] = [
       { id: uid(), brand: 'augmentin-625-mg-tablet', who: 'me', name: '', start: dkey(daysAgo(2)), days: 7, perDay: 2, itemId: demoAbxActiveItem.id },
       { id: uid(), brand: 'azitma-500-mg-tablet', who: 'ammi', name: '', start: dkey(daysAgo(20)), days: 3, perDay: 1, itemId: doneItemId },
+      { id: uid(), brand: 'ciproxin-500-mg-tablet', who: 'abbu', name: '', start: dkey(daysAgo(40)), days: 5, perDay: 2, itemId: stoppedItemId, stopped: dkey(daysAgo(38)) },
+    ];
+
+    const tk: Record<string, string[]> = {};
+    const keys = items.flatMap(it => it.times.map(tm => doseKey(it, tm)));
+    for (let i = 1; i <= 6; i++) {
