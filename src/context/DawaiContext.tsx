@@ -978,3 +978,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     setSafetyChecksState(Array(8).fill(false));
     setCrowdUserState(null);
     toast(t('set_reset_done'), 'ok');
+  }, [t, toast]);
+
+  const exportBackupData = useCallback(() => {
+    const data: Record<string, unknown> = {};
+    store.keys().forEach(k => {
+      data[k] = store.get(k, null);
