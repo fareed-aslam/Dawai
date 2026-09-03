@@ -1014,3 +1014,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
     if (!('Notification' in window) || Notification.permission !== 'granted') return;
 
+    const todayStr = dkey(todayDate());
+    const sched = scheduledOn(todayStr, cabinet, brMap);
+    const doneSet = new Set(taken[todayStr] || []);
+    const now = Date.now();
+    const swPayload: { title: string; body: string; timestamp: number; tag: string; doseKey: string }[] = [];
+
