@@ -911,3 +911,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const tk: Record<string, string[]> = {};
     const keys = items.flatMap(it => it.times.map(tm => doseKey(it, tm)));
     for (let i = 1; i <= 6; i++) {
+      tk[dkey(daysAgo(i))] = i === 3 || i === 5 ? keys.filter((_, j) => j % 3 !== 0) : [...keys];
+    }
+    // Tick active antibiotic doses for past 2 days
+    for (let i = 1; i <= 2; i++) {
+      const k = dkey(daysAgo(i));
+      tk[k] = [...(tk[k] || []), doseKey(demoAbxActiveItem, '08:00'), doseKey(demoAbxActiveItem, '20:00')];
