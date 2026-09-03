@@ -1002,3 +1002,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
       return true;
     } catch {
       return false;
+    }
+  }, []);
+
+  // Background Service Worker + Foreground Notification Scheduler
+  const notifTimersRef = useRef<number[]>([]);
+  const scheduleBackgroundNotifs = useCallback(() => {
