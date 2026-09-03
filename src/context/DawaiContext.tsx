@@ -857,3 +857,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
   const loadDemo = useCallback(() => {
     const items: CabinetItem[] = [
       { id: uid(), brand: 'glucophage-500-mg-tablet', dose: 2, who: 'ammi', name: '', times: ['08:00', '20:00'], added: dkey(daysAgo(7)), expiry: '2027-03', qty: 46 },
+      { id: uid(), brand: 'lipitor-20-mg-tablet', dose: 1, who: 'ammi', name: '', times: ['22:00'], added: dkey(daysAgo(7)), expiry: '2026-08', qty: 4 },
+      { id: uid(), brand: 'loprin-75-mg-tablet', dose: 1, who: 'abbu', name: '', times: ['09:00'], added: dkey(daysAgo(7)), expiry: '2026-11', qty: 18 },
+      { id: uid(), brand: 'brufen-400-mg-tablet', dose: 2, who: 'abbu', name: '', times: ['09:00', '21:00'], added: dkey(daysAgo(7)), expiry: '2028-01', qty: 5 },
+      { id: uid(), brand: 'eziday-50-mg-tablet', dose: 1, who: 'abbu', name: '', times: ['09:00'], added: dkey(daysAgo(7)), expiry: '2027-06', qty: 10 },
+      { id: uid(), brand: 'calpol-120-mg-5-ml-syrup', dose: 3, who: 'child', name: '', times: ['08:00', '14:00', '20:00'], added: dkey(daysAgo(7)), expiry: '2027-01', qty: 9, opened: dkey(daysAgo(40)) },
+    ];
