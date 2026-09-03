@@ -1038,3 +1038,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
           new Notification(title, { body, icon: '/icon.svg' });
         } catch {}
       }, delay);
+      notifTimersRef.current.push(tid);
+    });
+
+    if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
+      navigator.serviceWorker.controller.postMessage({
+        type: 'SCHEDULE_REMINDERS',
