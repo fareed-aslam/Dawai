@@ -984,3 +984,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     const data: Record<string, unknown> = {};
     store.keys().forEach(k => {
       data[k] = store.get(k, null);
+    });
+    return JSON.stringify(
+      { app: 'dawai', version: 2, exported: new Date().toISOString(), data },
+      null,
+      2
+    );
