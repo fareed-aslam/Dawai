@@ -929,3 +929,10 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
 
     const ex = { abbu: ['antacid'] };
 
+    setCabinetState(allItems);
+    store.set('cabinet', allItems);
+    setExtrasState(ex);
+    store.set('extras', ex);
+    setFamilyState(demoFam);
+    store.set('family', demoFam);
+    setPrescriptionsState(demoRx);
