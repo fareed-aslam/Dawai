@@ -1159,3 +1159,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
     </DawaiContext.Provider>
   );
 }
+
+export function useDawai() {
+  const ctx = useContext(DawaiContext);
+  if (!ctx) throw new Error('useDawai must be used inside DawaiProvider');
+  return ctx;
+}
