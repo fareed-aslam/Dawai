@@ -19,3 +19,14 @@
   --amber: #b87a00;
   --amber-soft: #fcf1d6;
   --red: #c53d3d;
+  --red-soft: #fbe5e5;
+  --blue: #2c6fcf;
+  --blue-soft: #e4edfb;
+  --violet: #6b4fc8;
+  --violet-soft: #ece7fb;
+  --radius: 16px;
+  --shadow: 0 14px 40px -24px rgba(14, 43, 39, 0.32), 0 2px 6px -2px rgba(14, 43, 39, 0.05);
+  --shadow-lg: 0 24px 60px -28px rgba(14, 43, 39, 0.42), 0 4px 12px -4px rgba(14, 43, 39, 0.08);
+  --font: var(--font-public-sans), "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-ur: var(--font-noto-urdu), "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Jameel Noori Nastaleeq", serif;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
