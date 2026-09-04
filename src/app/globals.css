@@ -118,3 +118,14 @@ html[dir="rtl"] .suggest {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--mint-deep);
+}
+
+:focus-visible {
+  outline: 3px solid var(--mint);
+  outline-offset: 2px;
+}
+
+/* ---------- Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
