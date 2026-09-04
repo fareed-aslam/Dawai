@@ -30,3 +30,14 @@
   --font: var(--font-public-sans), "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-ur: var(--font-noto-urdu), "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Jameel Noori Nastaleeq", serif;
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 0.35s;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
