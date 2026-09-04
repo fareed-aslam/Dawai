@@ -63,3 +63,14 @@ textarea {
 h1,
 h2,
 h3,
+h4 {
+  margin: 0;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+}
+
+a {
+  color: var(--mint-deep);
+}
+
+.ur {
