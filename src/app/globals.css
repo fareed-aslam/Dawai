@@ -74,3 +74,14 @@ a {
 }
 
 .ur {
+  font-family: var(--font-ur);
+  direction: rtl;
+  text-align: right;
+  line-height: 2;
+  unicode-bidi: plaintext;
+}
+
+html[lang="ur"] body,
+html[lang="sd"] body,
+html[lang="ps"] body {
+  font-family: var(--font), var(--font-ur);
