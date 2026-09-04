@@ -52,3 +52,14 @@ html[data-text="large"] {
   font-size: 17px;
 }
 
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
