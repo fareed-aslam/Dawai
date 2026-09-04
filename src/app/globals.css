@@ -107,3 +107,14 @@ html[dir="rtl"] .suggest {
 .muted {
   color: var(--muted);
 }
+
+.small {
+  font-size: 0.84rem;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--mint-deep);
