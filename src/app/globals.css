@@ -151,3 +151,14 @@ html[data-motion="reduce"] *::after {
     opacity: 1;
     transform: none;
   }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
