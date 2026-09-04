@@ -85,3 +85,14 @@ html[lang="ur"] body,
 html[lang="sd"] body,
 html[lang="ps"] body {
   font-family: var(--font), var(--font-ur);
+  line-height: 1.85;
+}
+
+html[dir="rtl"] .btable th,
+html[dir="rtl"] .dtable th,
+html[dir="rtl"] .cmp th,
+html[dir="rtl"] .cmp td {
+  text-align: right;
+}
+
+html[dir="rtl"] .btable .num,
