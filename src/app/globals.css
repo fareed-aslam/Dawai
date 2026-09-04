@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+/* ---------- Design tokens: pharmacy mint on white, coral for savings (faithful to index.html + elevated polish) ---------- */
+:root {
+  --bg: #ffffff;
+  --tint: #f3faf8;
+  --tint-2: #e7f4f0;
+  --ink: #0e2b27;
+  --muted: #5f7a75;
