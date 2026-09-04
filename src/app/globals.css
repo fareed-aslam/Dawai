@@ -162,3 +162,14 @@ html[data-motion="reduce"] *::after {
   }
 }
 
+@keyframes pop {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+}
+
+.enter {
+  animation: fadeUp var(--dur) var(--ease) backwards;
+}
+
