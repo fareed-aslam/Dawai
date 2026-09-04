@@ -96,3 +96,14 @@ html[dir="rtl"] .cmp td {
 }
 
 html[dir="rtl"] .btable .num,
+html[dir="rtl"] .dtable .num {
+  text-align: left;
+}
+
+html[dir="rtl"] .suggest {
+  text-align: right;
+}
+
+.muted {
+  color: var(--muted);
+}
