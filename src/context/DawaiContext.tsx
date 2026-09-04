@@ -1153,3 +1153,9 @@ export function DawaiProvider({ children }: { children: React.ReactNode }) {
         canInstallPwa,
         installPwa,
         scheduleBackgroundNotifs,
+      }}
+    >
+      {children}
+    </DawaiContext.Provider>
+  );
+}
