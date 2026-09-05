@@ -173,3 +173,14 @@ html[data-motion="reduce"] *::after {
   animation: fadeUp var(--dur) var(--ease) backwards;
 }
 
+.kpi,
+.stat,
+.todo,
+.item,
+.dose,
+.warn,
+.mcard,
+.rxcard,
+.course,
+.fam {
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), border-color 0.2s, background 0.2s;
