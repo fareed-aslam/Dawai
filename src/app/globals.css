@@ -326,3 +326,14 @@ html[data-motion="reduce"] *::after {
   background: var(--tint);
 }
 
+.ibtn.on {
+  color: var(--mint-deep);
+  border-color: var(--mint);
+  background: var(--mint-soft);
+}
+
+.ibtn .badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 18px;
