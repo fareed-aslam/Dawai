@@ -293,3 +293,14 @@ html[data-motion="reduce"] *::after {
   background: #fff;
   border-radius: 10px;
   padding: 6px 10px;
+  font-weight: 700;
+  cursor: pointer;
+  flex: none;
+  min-height: 40px;
+  font-size: 0.86rem;
+  width: auto !important;
+}
+
+.lang-sel:hover {
+  border-color: var(--mint);
+}
