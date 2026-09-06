@@ -217,3 +217,14 @@ html[data-motion="reduce"] *::after {
   margin: 0 auto;
   padding: 8px 18px;
   display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 62px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
