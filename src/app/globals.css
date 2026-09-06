@@ -447,3 +447,14 @@ html[data-motion="reduce"] *::after {
   width: 100%;
   background: transparent;
   border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  text-align: inherit;
+}
+
+.suggest .it:last-child {
+  border-bottom: 0;
+}
+
+.suggest .it.on,
+.suggest .it:hover {
