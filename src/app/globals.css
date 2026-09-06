@@ -480,3 +480,14 @@ html[data-motion="reduce"] *::after {
 
 .k.molecule {
   background: var(--mint-soft);
+  color: var(--mint-ink);
+}
+
+.k.condition {
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.k.class {
+  background: var(--violet-soft);
+  color: var(--violet);
