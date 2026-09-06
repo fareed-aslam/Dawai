@@ -239,3 +239,14 @@ html[data-motion="reduce"] *::after {
   display: grid;
   place-items: center;
   color: #fff;
+  box-shadow: 0 6px 16px -6px rgba(15, 157, 138, 0.6);
+}
+
+.brand b {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  display: block;
+  line-height: 1;
+}
+
