@@ -414,3 +414,14 @@ html[data-motion="reduce"] *::after {
   gap: 6px;
   align-items: center;
   flex: none;
+  min-height: 42px;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.sbox .scan:hover {
+  background: var(--mint-soft);
+  transform: translateY(-1px);
+}
+
+.suggest {
+  position: absolute;
