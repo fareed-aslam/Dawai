@@ -195,3 +195,14 @@ html[data-motion="reduce"] *::after {
 }
 
 .item:hover,
+.dose:hover,
+.rxcard:hover,
+.course:hover,
+.fam:hover {
+  border-color: var(--mint);
+}
+
+/* ---------- Top bar ---------- */
+.top {
+  position: sticky;
+  top: 0;
