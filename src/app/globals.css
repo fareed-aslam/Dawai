@@ -392,3 +392,14 @@ html[data-motion="reduce"] *::after {
 }
 
 .sbox.hero-s {
+  padding: 5px 6px 5px 20px;
+  box-shadow: 0 22px 52px -28px rgba(14, 43, 39, 0.42), 0 4px 16px -6px rgba(15, 157, 138, 0.14);
+  border-radius: 999px;
+}
+
+.sbox.hero-s input {
+  padding: 15px 0 !important;
+  font-size: 1.08rem;
+}
+
+.sbox .scan {
