@@ -436,3 +436,14 @@ html[data-motion="reduce"] *::after {
   overflow: hidden;
   text-align: left;
 }
+
+.suggest .it {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--tint-2);
+  width: 100%;
+  background: transparent;
+  border-left: 0;
