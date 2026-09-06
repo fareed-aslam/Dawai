@@ -261,3 +261,13 @@ html[data-motion="reduce"] *::after {
   gap: 2px;
 }
 
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 10px 10px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
