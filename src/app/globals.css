@@ -228,3 +228,14 @@ html[data-motion="reduce"] *::after {
   gap: 10px;
   text-decoration: none;
   color: var(--ink);
+  flex: none;
+}
+
+.brand .logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, var(--mint) 0%, var(--mint-deep) 100%);
+  display: grid;
+  place-items: center;
+  color: #fff;
