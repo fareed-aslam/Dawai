@@ -513,3 +513,14 @@ main.app-main {
   font-size: clamp(2rem, 4.8vw, 3.1rem);
   font-weight: 800;
   letter-spacing: -0.035em;
+  margin: 10px 0 12px;
+}
+
+.hero h1 em,
+.hero h2 em {
+  font-style: normal;
+  background: linear-gradient(120deg, var(--mint) 0%, var(--mint-deep) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
