@@ -458,3 +458,14 @@ html[data-motion="reduce"] *::after {
 
 .suggest .it.on,
 .suggest .it:hover {
+  background: var(--tint);
+}
+
+.suggest .k {
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-radius: 6px;
+  padding: 3px 6px;
+  flex: none;
