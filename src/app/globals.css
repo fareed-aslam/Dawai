@@ -348,3 +348,14 @@ html[data-motion="reduce"] *::after {
   padding: 0 5px;
   box-shadow: 0 2px 6px rgba(228, 96, 61, 0.45);
 }
+
+/* ---------- Search box ---------- */
+.sbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 0 8px 0 16px;
