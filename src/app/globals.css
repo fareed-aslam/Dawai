@@ -282,3 +282,14 @@ html[data-motion="reduce"] *::after {
 .nav a.on {
   color: var(--mint-deep);
   border-color: var(--mint);
+}
+
+.nav a .sm {
+  display: none;
+}
+
+.lang-sel {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 10px;
+  padding: 6px 10px;
