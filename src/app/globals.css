@@ -250,3 +250,14 @@ html[data-motion="reduce"] *::after {
   line-height: 1;
 }
 
+.brand small {
+  font-size: 0.7rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  gap: 2px;
+}
+
