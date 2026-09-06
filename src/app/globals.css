@@ -502,3 +502,14 @@ main.app-main {
 
 .hero {
   text-align: center;
+  padding: 46px 0 12px;
+  max-width: 780px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.hero h1,
+.hero h2 {
+  font-size: clamp(2rem, 4.8vw, 3.1rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
