@@ -469,3 +469,14 @@ html[data-motion="reduce"] *::after {
   border-radius: 6px;
   padding: 3px 6px;
   flex: none;
+  width: 78px;
+  text-align: center;
+}
+
+.k.brand {
+  background: var(--coral-soft);
+  color: var(--coral-deep);
+}
+
+.k.molecule {
+  background: var(--mint-soft);
