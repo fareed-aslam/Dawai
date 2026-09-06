@@ -271,3 +271,14 @@ html[data-motion="reduce"] *::after {
   white-space: nowrap;
   display: inline-flex;
   align-items: center;
+  gap: 6px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+.nav a.on {
+  color: var(--mint-deep);
+  border-color: var(--mint);
