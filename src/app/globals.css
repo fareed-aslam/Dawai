@@ -491,3 +491,14 @@ html[data-motion="reduce"] *::after {
 .k.class {
   background: var(--violet-soft);
   color: var(--violet);
+}
+
+/* ---------- Main Layout ---------- */
+main.app-main {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 24px 18px 80px;
+}
+
+.hero {
+  text-align: center;
