@@ -315,3 +315,14 @@ html[data-motion="reduce"] *::after {
   display: grid;
   place-items: center;
   cursor: pointer;
+  flex: none;
+  color: var(--muted);
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.ibtn:hover {
+  border-color: var(--mint);
+  color: var(--mint-deep);
+  background: var(--tint);
+}
+
