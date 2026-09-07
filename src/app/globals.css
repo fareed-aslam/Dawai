@@ -622,3 +622,14 @@ main.app-main {
 }
 
 .stat .v {
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--mint-ink);
+}
+
+.stat .k {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 600;
+}
