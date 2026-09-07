@@ -633,3 +633,14 @@ main.app-main {
   color: var(--muted);
   font-weight: 600;
 }
+
+.stat.coral .v {
+  color: var(--coral-deep);
+}
+
+.how {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px auto 0;
+  max-width: 1020px;
