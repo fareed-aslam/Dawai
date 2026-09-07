@@ -677,3 +677,14 @@ main.app-main {
   border: 1px solid #f0dca6;
   border-radius: 14px;
   padding: 12px 16px;
+  font-size: 0.86rem;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.ribbon b {
+  color: var(--amber);
+}
+
+.welcome {
