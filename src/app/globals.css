@@ -611,3 +611,14 @@ main.app-main {
 
 .stat {
   background: linear-gradient(180deg, #ffffff 0%, var(--tint) 100%);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  text-align: left;
+  box-shadow: var(--shadow);
+}
+
+.stat .v {
