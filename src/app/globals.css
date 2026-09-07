@@ -578,3 +578,14 @@ main.app-main {
   background: var(--red);
   border-color: var(--red);
   color: #fff;
+}
+
+.chip.rec {
+  background: var(--tint);
+}
+
+.hrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
