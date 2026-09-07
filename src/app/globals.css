@@ -556,3 +556,14 @@ main.app-main {
 .chip:hover {
   border-color: var(--mint);
   color: var(--mint-deep);
+}
+
+.chip:active {
+  transform: scale(0.96);
+}
+
+.chip.on {
+  background: var(--mint);
+  border-color: var(--mint);
+  color: #fff;
+}
