@@ -589,3 +589,14 @@ main.app-main {
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
+  margin-top: 22px;
+  justify-content: center;
+}
+
+.hrow .lbl {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
