@@ -666,3 +666,14 @@ main.app-main {
   color: var(--mint-ink);
   display: grid;
   place-items: center;
+  font-weight: 800;
+  font-size: 0.86rem;
+}
+
+.ribbon {
+  margin: 26px auto 0;
+  max-width: 1020px;
+  background: var(--amber-soft);
+  border: 1px solid #f0dca6;
+  border-radius: 14px;
+  padding: 12px 16px;
