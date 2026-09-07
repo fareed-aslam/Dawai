@@ -600,3 +600,14 @@ main.app-main {
   letter-spacing: 0.08em;
   color: var(--muted);
 }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 780px;
+  margin: 36px auto 0;
+}
+
+.stat {
+  background: linear-gradient(180deg, #ffffff 0%, var(--tint) 100%);
