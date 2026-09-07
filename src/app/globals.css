@@ -545,3 +545,14 @@ main.app-main {
   font-size: 0.86rem;
   font-weight: 600;
   cursor: pointer;
+  color: var(--ink);
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s var(--ease);
+}
+
+.chip:hover {
+  border-color: var(--mint);
+  color: var(--mint-deep);
