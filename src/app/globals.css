@@ -524,3 +524,13 @@ main.app-main {
   background-clip: text;
   color: transparent;
 }
+
+.hero p.lead {
+  color: var(--muted);
+  margin: 0 0 28px;
+  font-size: 1.04rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
