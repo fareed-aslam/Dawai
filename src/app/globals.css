@@ -1214,3 +1214,14 @@ kbd {
 .unit {
   font-size: 1.04rem;
   font-weight: 800;
+}
+
+.unit small {
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.save {
+  display: inline-flex;
+  align-items: center;
