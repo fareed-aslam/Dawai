@@ -1192,3 +1192,14 @@ kbd {
 }
 
 .btable .sub {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.btable label.ck {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
