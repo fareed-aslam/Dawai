@@ -907,3 +907,14 @@ main.app-main {
 
 .callout.coral {
   background: var(--coral-soft);
+  border-color: #f6c9b9;
+}
+
+.callout.amber {
+  background: var(--amber-soft);
+  border-color: #f0dca6;
+}
+
+.callout.red {
+  background: var(--red-soft);
+  border-color: #f2c4c4;
