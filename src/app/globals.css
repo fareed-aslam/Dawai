@@ -1115,3 +1115,14 @@ label.f {
   border-color: var(--mint);
 }
 
+.tabs .cnt {
+  background: var(--tint-2);
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+kbd {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
