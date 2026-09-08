@@ -896,3 +896,14 @@ main.app-main {
   border-radius: 14px;
   padding: 13px 16px;
   font-size: 0.9rem;
+  background: var(--tint);
+  border: 1px solid var(--line);
+}
+
+.callout.mint {
+  background: var(--mint-soft);
+  border-color: #bfe6dc;
+}
+
+.callout.coral {
+  background: var(--coral-soft);
