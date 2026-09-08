@@ -1050,3 +1050,13 @@ label.f {
   color: var(--muted);
   margin: 10px 0 5px;
   text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px 14px;
+}
+
+.cols3 {
