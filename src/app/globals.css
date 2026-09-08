@@ -1170,3 +1170,14 @@ kbd {
 
 .btable tr.best td {
   background: #f4fbf9;
+}
+
+.btable tr.best td:first-child {
+  box-shadow: inset 4px 0 0 var(--mint);
+}
+
+.btable tr.ref td {
+  background: var(--tint);
+}
+
+.btable .num {
