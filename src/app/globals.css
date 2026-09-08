@@ -808,3 +808,14 @@ main.app-main {
 .phead p {
   margin: 4px 0 0;
   color: var(--muted);
+}
+
+.phead .acts {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mhead {
+  display: flex;
+  gap: 18px;
