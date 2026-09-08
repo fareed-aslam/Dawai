@@ -1006,3 +1006,14 @@ main.app-main {
 }
 
 .btn.sm {
+  padding: 6px 11px;
+  font-size: 0.82rem;
+  border-radius: 9px;
+  min-height: 33px;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
