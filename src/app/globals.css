@@ -1017,3 +1017,14 @@ main.app-main {
   cursor: not-allowed;
   transform: none;
   box-shadow: none;
+}
+
+select,
+input[type="number"],
+input[type="text"],
+input[type="time"],
+input[type="search"],
+input[type="date"],
+input[type="month"],
+textarea {
+  width: 100%;
