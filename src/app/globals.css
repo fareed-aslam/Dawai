@@ -863,3 +863,14 @@ main.app-main {
 }
 
 .pill.mint {
+  background: var(--mint-soft);
+  color: var(--mint-ink);
+}
+
+.pill.coral {
+  background: var(--coral-soft);
+  color: var(--coral-deep);
+}
+
+.pill.amber {
+  background: var(--amber-soft);
