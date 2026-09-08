@@ -984,3 +984,14 @@ main.app-main {
 }
 
 .btn.ghost {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.btn.ghost:hover {
+  background: var(--tint);
+  border-color: var(--mint);
+  box-shadow: none;
+}
+
