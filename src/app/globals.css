@@ -841,3 +841,14 @@ main.app-main {
   text-align: left;
 }
 
+.mhead .acts {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-left: auto;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
