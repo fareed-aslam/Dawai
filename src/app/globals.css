@@ -797,3 +797,14 @@ main.app-main {
   min-width: 240px;
 }
 
+.phead h2 {
+  font-size: 1.55rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.phead p {
+  margin: 4px 0 0;
+  color: var(--muted);
