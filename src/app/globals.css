@@ -787,3 +787,13 @@ main.app-main {
 .phead {
   display: flex;
   gap: 12px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.phead > div:first-child {
+  flex: 1;
+  min-width: 240px;
+}
+
