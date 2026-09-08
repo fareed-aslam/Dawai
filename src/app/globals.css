@@ -940,3 +940,14 @@ main.app-main {
   flex-wrap: wrap;
 }
 
+.filters .lbl {
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.btn {
+  border: 0;
+  border-radius: 11px;
