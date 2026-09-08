@@ -1039,3 +1039,14 @@ textarea {
 select:focus,
 input:focus,
 textarea:focus {
+  border-color: var(--mint);
+  box-shadow: 0 0 0 3px var(--mint-soft);
+}
+
+label.f {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--muted);
+  margin: 10px 0 5px;
+  text-transform: uppercase;
