@@ -995,3 +995,14 @@ main.app-main {
   box-shadow: none;
 }
 
+.btn.danger {
+  background: var(--red-soft);
+  color: var(--red);
+}
+
+.btn.danger:hover {
+  background: #f6d2d2;
+  box-shadow: none;
+}
+
+.btn.sm {
