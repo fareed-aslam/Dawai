@@ -951,3 +951,14 @@ main.app-main {
 .btn {
   border: 0;
   border-radius: 11px;
+  padding: 9px 15px;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--mint);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  text-decoration: none;
+  font-size: 0.9rem;
