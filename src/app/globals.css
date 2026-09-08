@@ -732,3 +732,14 @@ main.app-main {
 
 .cls b {
   display: block;
+  font-size: 0.92rem;
+}
+
+.cls span {
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
