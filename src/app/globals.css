@@ -1137,3 +1137,14 @@ kbd {
 .btable {
   width: 100%;
   border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.btable th {
+  font-size: 0.69rem;
+  text-transform: uppercase;
