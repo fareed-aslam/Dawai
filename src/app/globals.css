@@ -1082,3 +1082,14 @@ label.f {
 }
 
 .tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tabs button,
+.tabs a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 10px 15px;
+  border: 0;
