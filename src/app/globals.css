@@ -874,3 +874,14 @@ main.app-main {
 
 .pill.amber {
   background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.pill.red {
+  background: var(--red-soft);
+  color: var(--red);
+}
+
+.pill.blue {
+  background: var(--blue-soft);
+  color: var(--blue);
