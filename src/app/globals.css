@@ -830,3 +830,14 @@ main.app-main {
   font-size: clamp(1.55rem, 3vw, 2.2rem);
   font-weight: 800;
   letter-spacing: -0.03em;
+}
+
+.mhead .urname {
+  font-size: 1.2rem;
+  color: var(--mint-deep);
+}
+
+.mhead .ur {
+  text-align: left;
+}
+
