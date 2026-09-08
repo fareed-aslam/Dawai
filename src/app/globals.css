@@ -1181,3 +1181,14 @@ kbd {
 }
 
 .btable .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.btable .name {
+  font-weight: 800;
+  font-size: 0.98rem;
+}
+
+.btable .sub {
