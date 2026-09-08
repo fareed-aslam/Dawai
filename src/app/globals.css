@@ -688,3 +688,14 @@ main.app-main {
 }
 
 .welcome {
+  margin: 26px auto 0;
+  max-width: 1020px;
+  background: linear-gradient(135deg, var(--mint-soft) 0%, #eefaf6 100%);
+  border: 1px solid #bfe6dc;
+  border-radius: 14px;
+  padding: 14px 18px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+}
