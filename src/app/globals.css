@@ -918,3 +918,14 @@ main.app-main {
 .callout.red {
   background: var(--red-soft);
   border-color: #f2c4c4;
+}
+
+.callout.blue {
+  background: var(--blue-soft);
+  border-color: #c9d9f5;
+}
+
+.filters {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
