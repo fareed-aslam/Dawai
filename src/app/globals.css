@@ -1028,3 +1028,14 @@ input[type="date"],
 input[type="month"],
 textarea {
   width: 100%;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 10px;
+  padding: 9px 11px;
+  outline: 0;
+  min-height: 40px;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
