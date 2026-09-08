@@ -1104,3 +1104,14 @@ label.f {
   cursor: pointer;
 }
 
+.tabs button:hover,
+.tabs a:hover {
+  color: var(--ink);
+}
+
+.tabs button.on,
+.tabs a.on {
+  color: var(--mint-deep);
+  border-color: var(--mint);
+}
+
