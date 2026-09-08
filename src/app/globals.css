@@ -973,3 +973,14 @@ main.app-main {
 
 .btn:active {
   transform: translateY(0) scale(0.98);
+}
+
+.btn.coral {
+  background: var(--coral);
+}
+
+.btn.coral:hover {
+  background: var(--coral-deep);
+}
+
+.btn.ghost {
