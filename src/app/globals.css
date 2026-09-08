@@ -1148,3 +1148,14 @@ kbd {
 .btable th {
   font-size: 0.69rem;
   text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  text-align: left;
+  padding: 10px 9px;
+  background: var(--tint);
+  border-bottom: 1px solid var(--line);
+  font-weight: 800;
+}
+
+.btable td {
+  padding: 10px 9px;
