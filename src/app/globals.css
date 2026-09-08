@@ -710,3 +710,14 @@ main.app-main {
 
 .cls {
   border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 14px;
+  padding: 13px;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  min-height: 60px;
+  text-decoration: none;
+  color: var(--ink);
