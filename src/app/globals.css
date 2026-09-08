@@ -699,3 +699,14 @@ main.app-main {
   align-items: center;
   flex-wrap: wrap;
 }
+
+.classes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+  max-width: 1020px;
+  margin: 14px auto 0;
+}
+
+.cls {
+  border: 1px solid var(--line);
