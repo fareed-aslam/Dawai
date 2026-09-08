@@ -776,3 +776,14 @@ main.app-main {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 310px;
   gap: 18px;
+  align-items: start;
+}
+
+.rail {
+  display: grid;
+  gap: 16px;
+}
+
+.phead {
+  display: flex;
+  gap: 12px;
