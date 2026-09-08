@@ -819,3 +819,14 @@ main.app-main {
 .mhead {
   display: flex;
   gap: 18px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 14px 0 16px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+
+.mhead h2 {
+  font-size: clamp(1.55rem, 3vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
