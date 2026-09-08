@@ -962,3 +962,14 @@ main.app-main {
   min-height: 40px;
   text-decoration: none;
   font-size: 0.9rem;
+  transition: transform 0.15s var(--ease), box-shadow 0.15s var(--ease), background 0.15s;
+}
+
+.btn:hover {
+  background: var(--mint-deep);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px -10px rgba(10, 117, 102, 0.7);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.98);
