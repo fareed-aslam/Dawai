@@ -1323,3 +1323,14 @@ kbd {
   color: var(--muted);
   font-weight: 500;
   font-size: 0.74rem;
+  margin-left: 6px;
+}
+
+.hbar .trk {
+  position: relative;
+  height: 16px;
+  background: var(--tint-2);
+  border-radius: 999px;
+  overflow: visible;
+}
+
