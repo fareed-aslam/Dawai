@@ -1400,3 +1400,14 @@ kbd {
 .mcard:hover {
   border-color: var(--mint);
 }
+
+.mcard h3 {
+  font-size: 1.06rem;
+  font-weight: 800;
+}
+
+.mcard .ur {
+  font-size: 0.96rem;
+  color: var(--mint-deep);
+  text-align: left;
+}
