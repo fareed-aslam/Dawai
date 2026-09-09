@@ -1247,3 +1247,14 @@ kbd {
   background: var(--mint-soft);
   color: var(--mint-ink);
 }
+
+.seen {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.seen b {
+  color: var(--ink);
+}
+
+.rowacts {
