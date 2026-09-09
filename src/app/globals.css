@@ -1291,3 +1291,14 @@ kbd {
 .info details[open] summary .chev {
   transform: rotate(180deg);
 }
+
+.info .ibody {
+  padding: 0 0 12px 30px;
+  font-size: 0.92rem;
+}
+
+.hbars {
+  display: grid;
+  gap: 10px;
+  position: relative;
+}
