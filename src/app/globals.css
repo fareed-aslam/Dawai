@@ -1378,3 +1378,14 @@ kbd {
   vertical-align: -2px;
   margin-right: 5px;
 }
+
+/* ---------- Molecule cards ---------- */
+.mgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.mcard {
+  display: block;
+  text-decoration: none;
