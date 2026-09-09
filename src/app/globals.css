@@ -1334,3 +1334,14 @@ kbd {
   overflow: visible;
 }
 
+.hbar .trk i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--mint);
+  transition: width 0.6s var(--ease);
+}
+
+.hbar .trk i.over {
+  background: var(--coral);
+}
