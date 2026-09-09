@@ -1302,3 +1302,14 @@ kbd {
   gap: 10px;
   position: relative;
 }
+
+.hbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 3px 10px;
+  align-items: center;
+  font-size: 0.84rem;
+}
+
+.hbar .lab {
+  grid-column: 1/-1;
