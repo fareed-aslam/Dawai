@@ -1411,3 +1411,14 @@ kbd {
   color: var(--mint-deep);
   text-align: left;
 }
+
+.mcard .meta {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 9px;
+}
+
+/* ---------- KPIs / Cabinet / Family / Stock ---------- */
+.kpis {
+  display: grid;
