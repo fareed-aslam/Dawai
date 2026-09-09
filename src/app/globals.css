@@ -1345,3 +1345,14 @@ kbd {
 .hbar .trk i.over {
   background: var(--coral);
 }
+
+.hbar .trk .mrp {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2.5px;
+  background: var(--ink);
+  border-radius: 2px;
+}
+
+.hbar .val {
