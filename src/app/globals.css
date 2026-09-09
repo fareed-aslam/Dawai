@@ -1258,3 +1258,14 @@ kbd {
 }
 
 .rowacts {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+/* ---------- Drug info accordion & street bars ---------- */
+.info details {
+  border-top: 1px solid var(--tint-2);
+}
+
