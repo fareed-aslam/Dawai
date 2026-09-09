@@ -1389,3 +1389,14 @@ kbd {
 .mcard {
   display: block;
   text-decoration: none;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 15px 17px;
+  box-shadow: var(--shadow);
+}
+
+.mcard:hover {
+  border-color: var(--mint);
+}
