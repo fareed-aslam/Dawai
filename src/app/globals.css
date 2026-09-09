@@ -1269,3 +1269,14 @@ kbd {
   border-top: 1px solid var(--tint-2);
 }
 
+.info details:first-of-type {
+  border-top: 0;
+}
+
+.info summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
