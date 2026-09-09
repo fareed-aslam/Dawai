@@ -1236,3 +1236,14 @@ kbd {
 .save.down {
   background: var(--coral-soft);
   color: var(--coral-deep);
+}
+
+.save.up {
+  background: var(--tint-2);
+  color: var(--muted);
+}
+
+.save.zero {
+  background: var(--mint-soft);
+  color: var(--mint-ink);
+}
