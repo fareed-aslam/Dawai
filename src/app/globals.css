@@ -1433,3 +1433,14 @@ kbd {
 
 .kpi {
   background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 15px 17px;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+
+.kpi .kic {
+  position: absolute;
+  right: 14px;
+  top: 14px;
