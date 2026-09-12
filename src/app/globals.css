@@ -1828,3 +1828,14 @@ kbd {
   border-radius: 13px;
   padding: 13px 15px;
   background: linear-gradient(180deg, #ffffff 0%, var(--tint) 100%);
+}
+
+.tag {
+  font-size: 0.66rem;
+  background: var(--mint-deep);
+  color: #fff;
+  border-radius: 6px;
+  padding: 2px 7px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
