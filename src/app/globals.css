@@ -1630,3 +1630,14 @@ kbd {
   border-bottom: 1px solid var(--tint-2);
   font-size: 0.9rem;
 }
+
+.rxitem:last-child {
+  border-bottom: 0;
+}
+
+.cal {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 8px;
+}
