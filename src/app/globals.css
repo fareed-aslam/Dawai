@@ -1751,3 +1751,14 @@ kbd {
 }
 
 .dose.done {
+  background: var(--mint-soft);
+  border-color: #bfe6dc;
+}
+
+.dose.done .nm {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.chart {
+  background: var(--tint);
