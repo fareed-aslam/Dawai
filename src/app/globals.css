@@ -1904,3 +1904,14 @@ kbd {
   width: 100%;
   max-height: 92vh;
   overflow: auto;
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.55);
+  animation: pop 0.25s var(--ease);
+}
+
+.modal-box.wide {
+  max-width: 880px;
+}
+
+.cmp {
+  width: 100%;
+  border-collapse: collapse;
