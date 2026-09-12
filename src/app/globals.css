@@ -1652,3 +1652,14 @@ kbd {
   padding: 4px 0;
 }
 
+.cal .d {
+  min-height: 46px;
+  border: 1px solid var(--tint-2);
+  border-radius: 8px;
+  padding: 4px 5px;
+  font-size: 0.78rem;
+  background: #fff;
+}
+
+.cal .d.pad {
+  background: transparent;
