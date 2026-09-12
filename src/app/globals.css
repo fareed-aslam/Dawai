@@ -1784,3 +1784,14 @@ kbd {
   align-items: center;
   justify-content: space-between;
   padding: 13px 0;
+  border-bottom: 1px solid var(--tint-2);
+  flex-wrap: wrap;
+}
+
+.setrow:last-child {
+  border-bottom: 0;
+}
+
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--line);
