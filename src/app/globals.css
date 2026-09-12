@@ -1510,3 +1510,14 @@ kbd {
   background: var(--coral);
   border-radius: 999px;
   transition: width 0.6s var(--ease);
+}
+
+.meter i.mint {
+  background: var(--mint);
+}
+
+.meter i.amber {
+  background: var(--amber);
+}
+
+.meter i.red {
