@@ -1466,3 +1466,14 @@ kbd {
   top: 10px;
   width: 54px;
   height: 54px;
+}
+
+.kpi .k {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-weight: 800;
+  padding-right: 54px;
+}
+
