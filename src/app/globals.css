@@ -1554,3 +1554,14 @@ kbd {
 
 .warn.moderate {
   border-color: #f0dca6;
+  background: #fffcf3;
+}
+
+.warn.low {
+  border-color: #cddcf5;
+  background: #f7faff;
+}
+
+.fams {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
