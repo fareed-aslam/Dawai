@@ -1849,3 +1849,14 @@ kbd {
 }
 
 .pcard table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.pcard td,
+.pcard th {
+  padding: 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
