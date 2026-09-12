@@ -1795,3 +1795,14 @@ kbd {
 .seg {
   display: inline-flex;
   border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.seg button {
+  border: 0;
+  background: #fff;
+  padding: 8px 13px;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 40px;
