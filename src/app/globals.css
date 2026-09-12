@@ -1543,3 +1543,14 @@ kbd {
   border: 1px solid var(--line);
   border-radius: 13px;
   padding: 13px 15px;
+  background: #fff;
+  margin-bottom: 8px;
+}
+
+.warn.high {
+  border-color: #f2c4c4;
+  background: #fff8f8;
+}
+
+.warn.moderate {
+  border-color: #f0dca6;
