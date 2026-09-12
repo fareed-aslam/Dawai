@@ -1444,3 +1444,14 @@ kbd {
   position: absolute;
   right: 14px;
   top: 14px;
+  color: var(--mint);
+  opacity: 0.9;
+}
+
+.kpi.coral .kic {
+  color: var(--coral);
+}
+
+.kpi.amber .kic {
+  color: var(--amber);
+}
