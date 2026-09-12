@@ -1696,3 +1696,14 @@ kbd {
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
   gap: 12px;
   align-items: center;
+}
+
+.course.done {
+  border-color: #bfe6dc;
+  background: #f4fbf9;
+}
+
+.course.late {
+  border-color: #f0dca6;
+  background: #fffcf3;
+}
