@@ -1762,3 +1762,14 @@ kbd {
 
 .chart {
   background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 12px;
+}
+
+.out {
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 12px 14px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
