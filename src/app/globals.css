@@ -1532,3 +1532,14 @@ kbd {
   border: 1px solid var(--line);
   border-radius: 13px;
   padding: 13px 15px;
+  background: #fff;
+  margin-bottom: 8px;
+}
+
+.warn {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 13px 15px;
