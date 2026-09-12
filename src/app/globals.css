@@ -1707,3 +1707,14 @@ kbd {
   border-color: #f0dca6;
   background: #fffcf3;
 }
+
+.course.bad {
+  border-color: #f2c4c4;
+  background: #fff8f8;
+}
+
+.aware {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 7px;
