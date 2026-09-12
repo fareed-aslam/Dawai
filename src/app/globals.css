@@ -1641,3 +1641,14 @@ kbd {
   gap: 4px;
   margin-top: 8px;
 }
+
+.cal .dh {
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-weight: 800;
+  text-align: center;
+  padding: 4px 0;
+}
+
