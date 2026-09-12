@@ -1674,3 +1674,14 @@ kbd {
 .cal .dots {
   display: flex;
   gap: 3px;
+  flex-wrap: wrap;
+  margin-top: 3px;
+}
+
+.cal .dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: block;
+}
+
