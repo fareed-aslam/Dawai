@@ -1729,3 +1729,14 @@ kbd {
   background: var(--mint-soft);
   color: var(--mint-ink);
 }
+
+.aware.watch {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.aware.reserve {
+  background: var(--red-soft);
+  color: var(--red);
+}
+
