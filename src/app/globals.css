@@ -1773,3 +1773,14 @@ kbd {
   border-radius: 11px;
   padding: 12px 14px;
   font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  min-height: 120px;
+}
+
+.setrow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 0;
