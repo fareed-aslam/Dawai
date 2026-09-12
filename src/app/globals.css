@@ -1839,3 +1839,13 @@ kbd {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
+}
+
+.pcard {
+  border: 2px solid var(--mint);
+  border-radius: 14px;
+  padding: 18px 20px;
+  background: #fff;
+}
+
+.pcard table {
