@@ -1740,3 +1740,14 @@ kbd {
   color: var(--red);
 }
 
+.dose {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 11px 15px;
+  background: #fff;
+}
+
+.dose.done {
