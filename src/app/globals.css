@@ -1608,3 +1608,14 @@ kbd {
 
 .stock.soon {
   border-color: #f0dca6;
+  background: #fffcf3;
+}
+
+/* ---------- Prescriptions + Calendar ---------- */
+.rxcard {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
