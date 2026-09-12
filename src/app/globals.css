@@ -1806,3 +1806,14 @@ kbd {
   font-weight: 700;
   cursor: pointer;
   min-height: 40px;
+  color: var(--muted);
+}
+
+.seg button.on {
+  background: var(--mint);
+  color: #fff;
+}
+
+.empty {
+  text-align: center;
+  padding: 42px 20px;
