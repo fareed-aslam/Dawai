@@ -1817,3 +1817,14 @@ kbd {
 .empty {
   text-align: center;
   padding: 42px 20px;
+  color: var(--muted);
+  border: 1.5px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+
+.todo {
+  border: 1px solid #bfe6dc;
+  border-radius: 13px;
+  padding: 13px 15px;
+  background: linear-gradient(180deg, #ffffff 0%, var(--tint) 100%);
