@@ -1455,3 +1455,14 @@ kbd {
 .kpi.amber .kic {
   color: var(--amber);
 }
+
+.kpi.red .kic {
+  color: var(--red);
+}
+
+.kpi .ring {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  width: 54px;
+  height: 54px;
