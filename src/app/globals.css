@@ -1619,3 +1619,14 @@ kbd {
   padding: 18px 20px;
   box-shadow: var(--shadow);
   margin-bottom: 14px;
+}
+
+.rxitem {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--tint-2);
+  font-size: 0.9rem;
+}
