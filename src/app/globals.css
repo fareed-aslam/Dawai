@@ -1477,3 +1477,14 @@ kbd {
   padding-right: 54px;
 }
 
+.kpi .v {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-top: 2px;
+}
+
+.kpi.coral .v {
+  color: var(--coral-deep);
+}
+
