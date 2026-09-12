@@ -1488,3 +1488,14 @@ kbd {
   color: var(--coral-deep);
 }
 
+.kpi.red .v {
+  color: var(--red);
+}
+
+.kpi.amber .v {
+  color: var(--amber);
+}
+
+.meter {
+  height: 10px;
+  background: var(--tint-2);
