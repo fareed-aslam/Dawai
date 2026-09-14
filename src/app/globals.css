@@ -2080,3 +2080,14 @@ kbd {
     box-shadow: none;
   }
   .btable tr.best {
+    box-shadow: inset 4px 0 0 var(--mint);
+  }
+  .rowacts {
+    justify-content: flex-start;
+  }
+  .kpis {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .classes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
