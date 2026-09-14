@@ -9,3 +9,8 @@ export function BilingualBlock({
   text,
   className = '',
 }: {
+  text: BilingualText;
+  className?: string;
+}) {
+  const { lang } = useDawai();
+  const { primary, secondary, primaryRtl, secondaryRtl } = bilingualPair(lang, text);
