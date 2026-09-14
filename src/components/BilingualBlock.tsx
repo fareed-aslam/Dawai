@@ -14,3 +14,9 @@ export function BilingualBlock({
 }) {
   const { lang } = useDawai();
   const { primary, secondary, primaryRtl, secondaryRtl } = bilingualPair(lang, text);
+  return (
+    <div className={className}>
+      <div className={primaryRtl ? 'ur' : ''} style={primaryRtl ? { textAlign: 'inherit' } : undefined}>
+        {primary}
+      </div>
+      {secondary && secondary !== primary && (
