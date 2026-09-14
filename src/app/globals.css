@@ -2014,3 +2014,14 @@ kbd {
   .how,
   .stats {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .kpis,
+  .kpis.four {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .item {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .stock {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
