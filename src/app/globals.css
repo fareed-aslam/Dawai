@@ -2003,3 +2003,14 @@ kbd {
   .nav a .sm {
     display: inline;
   }
+  .sbox.mini {
+    order: 4;
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .brand small {
+    display: none;
+  }
+  .how,
+  .stats {
+    grid-template-columns: minmax(0, 1fr);
