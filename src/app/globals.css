@@ -2058,3 +2058,14 @@ kbd {
     display: block;
     padding: 0;
     border: 0;
+    font-size: 0.9rem;
+  }
+  .btable td.num {
+    text-align: left;
+  }
+  .btable td.full {
+    grid-column: 1/-1;
+  }
+  .btable td[data-l]::before {
+    content: attr(data-l);
+    display: block;
