@@ -1915,3 +1915,14 @@ kbd {
 .cmp {
   width: 100%;
   border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.cmp th,
+.cmp td {
+  padding: 9px 7px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
