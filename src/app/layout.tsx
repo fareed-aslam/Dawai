@@ -42,3 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <DawaiProvider>
           <AppShell>{children}</AppShell>
         </DawaiProvider>
+      </body>
+    </html>
+  );
+}
