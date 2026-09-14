@@ -27,3 +27,8 @@ export const metadata: Metadata = {
     icon: '/icon.svg',
     apple: '/icon.svg',
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: '#0f9d8a',
+  width: 'device-width',
