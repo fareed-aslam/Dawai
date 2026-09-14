@@ -25,3 +25,8 @@ export function BilingualBlock({
           style={{ marginTop: 2, textAlign: secondaryRtl ? 'right' : 'left' }}
         >
           {secondary}
+        </div>
+      )}
+    </div>
+  );
+}
