@@ -20,3 +20,8 @@ export function BilingualBlock({
         {primary}
       </div>
       {secondary && secondary !== primary && (
+        <div
+          className={`small muted ${secondaryRtl ? 'ur' : ''}`}
+          style={{ marginTop: 2, textAlign: secondaryRtl ? 'right' : 'left' }}
+        >
+          {secondary}
