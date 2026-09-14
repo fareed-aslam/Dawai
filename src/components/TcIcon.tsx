@@ -33,3 +33,7 @@ export function TcIcon({ tc, size = 20, className = '' }: { tc: TherapeuticClass
       return <Leaf {...props} />;
     case 'neuro':
       return <Brain {...props} />;
+    default:
+      return <Pill {...props} />;
+  }
+}
