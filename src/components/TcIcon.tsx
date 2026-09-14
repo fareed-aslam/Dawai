@@ -28,3 +28,8 @@ export function TcIcon({ tc, size = 20, className = '' }: { tc: TherapeuticClass
     case 'gut':
       return <Activity {...props} />;
     case 'allergy':
+      return <Wind {...props} />;
+    case 'supp':
+      return <Leaf {...props} />;
+    case 'neuro':
+      return <Brain {...props} />;
