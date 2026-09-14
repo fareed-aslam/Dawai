@@ -2036,3 +2036,14 @@ kbd {
   }
 }
 
+@media (max-width: 760px) {
+  .btable,
+  .btable tbody {
+    display: block;
+  }
+  .btable thead {
+    display: none;
+  }
+  .btable tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
