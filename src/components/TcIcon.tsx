@@ -13,3 +13,8 @@ import {
   Wind,
 } from 'lucide-react';
 import type { TherapeuticClass } from '@/types/dawai';
+
+export function TcIcon({ tc, size = 20, className = '' }: { tc: TherapeuticClass; size?: number; className?: string }) {
+  const props = { size, className, style: { flexShrink: 0 } };
+  switch (tc) {
+    case 'pain':
