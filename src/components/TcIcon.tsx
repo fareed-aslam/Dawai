@@ -18,3 +18,8 @@ export function TcIcon({ tc, size = 20, className = '' }: { tc: TherapeuticClass
   const props = { size, className, style: { flexShrink: 0 } };
   switch (tc) {
     case 'pain':
+      return <Thermometer {...props} />;
+    case 'abx':
+      return <Shield {...props} />;
+    case 'diabetes':
+      return <Droplet {...props} />;
