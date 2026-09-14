@@ -22,3 +22,8 @@ export const metadata: Metadata = {
   title: 'Dawai — Generic Medicine Finder | Pakistan',
   description:
     'Same molecule. A fraction of the price. Compare every interchangeable brand in Pakistan sorted by price per unit, manage a family medicine cabinet, prescriptions, antibiotic courses, drug interactions and dose reminders.',
+  manifest: '/manifest.json',
+  icons: {
+    icon: '/icon.svg',
+    apple: '/icon.svg',
+  },
