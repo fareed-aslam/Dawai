@@ -1948,3 +1948,14 @@ kbd {
   gap: 8px;
   z-index: 100;
   width: max-content;
+  max-width: calc(100vw - 24px);
+}
+
+.toast-item {
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 11px;
+  font-weight: 600;
+  animation: pop 0.28s var(--ease);
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.5);
