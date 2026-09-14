@@ -2091,3 +2091,14 @@ kbd {
   .classes {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+@media print {
+  .noprint,
+  header.top,
+  .toast-wrap {
+    display: none !important;
+  }
+  .modal-scrim {
+    position: static;
+    background: none;
