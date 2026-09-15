@@ -82,3 +82,8 @@ export function SearchBox({
           onClick={() => setScannerOpen(true)}
           title={t('sc_title')}
           aria-label={t('sc_title')}
+        >
+          <ScanLine size={18} />
+          <span>{t('scan')}</span>
+        </button>
+      )}
