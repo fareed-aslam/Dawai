@@ -71,3 +71,9 @@ export function SearchBox({
         onFocus={() => setOpen(true)}
         onBlur={() => setTimeout(() => setOpen(false), 140)}
         onKeyDown={onKeyDown}
+        placeholder={t('search_ph')}
+        aria-label={t('nav_search')}
+        autoComplete="off"
+      />
+      {variant === 'hero' && (
+        <button
