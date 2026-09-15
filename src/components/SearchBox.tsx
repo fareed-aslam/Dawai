@@ -19,3 +19,8 @@ export function SearchBox({
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [cur, setCur] = useState(0);
+  const localRef = useRef<HTMLInputElement | null>(null);
+  const ref = inputRef || localRef;
+
+  const items = useMemo(() => suggestItems(query, searchIndex), [query, searchIndex]);
+
