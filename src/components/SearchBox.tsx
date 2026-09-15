@@ -24,3 +24,8 @@ export function SearchBox({
 
   const items = useMemo(() => suggestItems(query, searchIndex), [query, searchIndex]);
 
+  const pick = (it: SearchSuggestion) => {
+    setQuery('');
+    setOpen(false);
+    ref.current?.blur();
+    if (it.type === 'class' && it.tc) {
