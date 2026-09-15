@@ -8,3 +8,8 @@ import { suggestItems } from '@/lib/domain';
 import type { SearchSuggestion } from '@/types/dawai';
 
 export function SearchBox({
+  variant = 'hero',
+  inputRef,
+}: {
+  variant?: 'hero' | 'mini';
+  inputRef?: React.RefObject<HTMLInputElement | null>;
