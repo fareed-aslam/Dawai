@@ -56,3 +56,8 @@ export function SearchBox({
     }
   };
 
+  return (
+    <div className={`sbox ${variant === 'hero' ? 'hero-s' : 'mini'}`} role="search">
+      <Search size={variant === 'hero' ? 21 : 17} style={{ color: 'var(--muted)', flexShrink: 0 }} />
+      <input
+        ref={ref}
