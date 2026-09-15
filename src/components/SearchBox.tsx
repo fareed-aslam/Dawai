@@ -13,3 +13,9 @@ export function SearchBox({
 }: {
   variant?: 'hero' | 'mini';
   inputRef?: React.RefObject<HTMLInputElement | null>;
+}) {
+  const { searchIndex, pushRecent, setScannerOpen, t, toast } = useDawai();
+  const router = useRouter();
+  const [query, setQuery] = useState('');
+  const [open, setOpen] = useState(false);
+  const [cur, setCur] = useState(0);
