@@ -50,3 +50,9 @@ export function SearchBox({
       e.preventDefault();
       if (items.length) pick(items[Math.max(0, Math.min(cur, items.length - 1))]);
       else toast(t('no_rows'));
+    } else if (e.key === 'Escape') {
+      setOpen(false);
+      ref.current?.blur();
+    }
+  };
+
