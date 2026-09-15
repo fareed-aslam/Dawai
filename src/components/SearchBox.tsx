@@ -66,3 +66,8 @@ export function SearchBox({
         onChange={e => {
           setQuery(e.target.value);
           setCur(0);
+          setOpen(true);
+        }}
+        onFocus={() => setOpen(true)}
+        onBlur={() => setTimeout(() => setOpen(false), 140)}
+        onKeyDown={onKeyDown}
