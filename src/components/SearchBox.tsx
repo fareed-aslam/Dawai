@@ -34,3 +34,9 @@ export function SearchBox({
     }
     if (it.mol) {
       pushRecent(it.label, it.mol, it.brand);
+      const q = it.brand ? `?ref=${encodeURIComponent(it.brand)}` : '';
+      router.push(`/molecule/${it.mol}${q}`);
+    }
+  };
+
+  const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
