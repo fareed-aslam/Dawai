@@ -77,3 +77,8 @@ export function SearchBox({
       />
       {variant === 'hero' && (
         <button
+          type="button"
+          className="scan"
+          onClick={() => setScannerOpen(true)}
+          title={t('sc_title')}
+          aria-label={t('sc_title')}
