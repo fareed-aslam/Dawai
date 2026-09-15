@@ -29,3 +29,8 @@ export function SearchBox({
     setOpen(false);
     ref.current?.blur();
     if (it.type === 'class' && it.tc) {
+      router.push(`/class/${it.tc}`);
+      return;
+    }
+    if (it.mol) {
+      pushRecent(it.label, it.mol, it.brand);
