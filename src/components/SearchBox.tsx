@@ -45,3 +45,8 @@ export function SearchBox({
       setCur(c => Math.min(items.length - 1, c + 1));
     } else if (e.key === 'ArrowUp') {
       e.preventDefault();
+      setCur(c => Math.max(0, c - 1));
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      if (items.length) pick(items[Math.max(0, Math.min(cur, items.length - 1))]);
+      else toast(t('no_rows'));
