@@ -61,3 +61,8 @@ export function SearchBox({
       <Search size={variant === 'hero' ? 21 : 17} style={{ color: 'var(--muted)', flexShrink: 0 }} />
       <input
         ref={ref}
+        type="search"
+        value={query}
+        onChange={e => {
+          setQuery(e.target.value);
+          setCur(0);
