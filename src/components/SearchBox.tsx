@@ -40,3 +40,8 @@ export function SearchBox({
   };
 
   const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      setCur(c => Math.min(items.length - 1, c + 1));
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
