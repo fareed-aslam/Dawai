@@ -8,3 +8,8 @@ import {
   Check,
   CheckCircle2,
   ClipboardList,
+  Info,
+  Keyboard,
+  Pill,
+  Plus,
+  Search,
