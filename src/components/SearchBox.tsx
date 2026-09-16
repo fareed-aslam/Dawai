@@ -87,3 +87,8 @@ export function SearchBox({
           <span>{t('scan')}</span>
         </button>
       )}
+      {open && items.length > 0 && (
+        <div className="suggest" role="listbox">
+          {items.map((it, i) => (
+            <button
+              key={`${it.type}-${it.label}-${i}`}
