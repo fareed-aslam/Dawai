@@ -45,3 +45,8 @@ export function AddCabinetModal() {
   const [dose, setDose] = useState(1);
   const [who, setWho] = useState<WhoKey>('me');
   const [name, setName] = useState('');
+  const [times, setTimes] = useState<string[]>(['08:00']);
+  const [customTime, setCustomTime] = useState('');
+  const [expiry, setExpiry] = useState('');
+  const [qty, setQty] = useState('');
+
