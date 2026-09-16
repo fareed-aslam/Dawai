@@ -40,3 +40,8 @@ export function AddCabinetModal() {
   } = useDawai();
 
   const b = addModalBrandId ? brMap[addModalBrandId] : null;
+  const m = b ? molMap[b.mol] : null;
+
+  const [dose, setDose] = useState(1);
+  const [who, setWho] = useState<WhoKey>('me');
+  const [name, setName] = useState('');
