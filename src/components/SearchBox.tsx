@@ -98,3 +98,8 @@ export function SearchBox({
               className={`it ${i === cur ? 'on' : ''}`}
               onMouseDown={e => {
                 e.preventDefault();
+                pick(it);
+              }}
+            >
+              <span className={`k ${it.type}`}>{it.type}</span>
+              <div>
