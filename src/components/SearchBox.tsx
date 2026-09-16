@@ -108,3 +108,8 @@ export function SearchBox({
               </div>
             </button>
           ))}
+        </div>
+      )}
+    </div>
+  );
+}
