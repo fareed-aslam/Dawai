@@ -24,3 +24,8 @@ import { profileAlerts } from '@/lib/domain';
 import { rs2, unitLabel, WHO_LIST } from '@/lib/utils';
 import type { WhoKey } from '@/types/dawai';
 
+const TIME_PRESETS = ['08:00', '14:00', '20:00', '22:00'];
+
+export function AddCabinetModal() {
+  const {
+    addModalBrandId,
