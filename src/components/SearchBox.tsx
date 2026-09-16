@@ -103,3 +103,8 @@ export function SearchBox({
             >
               <span className={`k ${it.type}`}>{it.type}</span>
               <div>
+                <b style={{ display: 'block' }}>{it.label}</b>
+                <span className="small muted">{it.sub}</span>
+              </div>
+            </button>
+          ))}
