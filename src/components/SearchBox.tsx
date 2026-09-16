@@ -92,3 +92,9 @@ export function SearchBox({
           {items.map((it, i) => (
             <button
               key={`${it.type}-${it.label}-${i}`}
+              type="button"
+              role="option"
+              aria-selected={i === cur}
+              className={`it ${i === cur ? 'on' : ''}`}
+              onMouseDown={e => {
+                e.preventDefault();
