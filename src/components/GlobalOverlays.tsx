@@ -13,3 +13,9 @@ import {
   Pill,
   Plus,
   Search,
+  Shield,
+  ShieldCheck,
+  Sparkles,
+  Trash2,
+  X,
+} from 'lucide-react';
