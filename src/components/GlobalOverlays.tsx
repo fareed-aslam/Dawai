@@ -34,3 +34,9 @@ export function AddCabinetModal() {
     molMap,
     family,
     addCabinetItem,
+    lang,
+    t,
+    toast,
+  } = useDawai();
+
+  const b = addModalBrandId ? brMap[addModalBrandId] : null;
