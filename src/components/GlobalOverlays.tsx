@@ -103,3 +103,8 @@ export function AddCabinetModal() {
             <Pill size={20} style={{ color: 'var(--mint)' }} /> {t('a_title')}
           </h2>
           <button
+            className="btn ghost sm"
+            style={{ marginLeft: 'auto', padding: 6 }}
+            onClick={() => setAddModalBrandId(null)}
+            aria-label={t('close')}
+          >
