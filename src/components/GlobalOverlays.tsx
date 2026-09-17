@@ -55,3 +55,9 @@ export function AddCabinetModal() {
     const prof = family.find(p => p.who === who);
     return profileAlerts(prof, m.id, molMap, lang);
   }, [family, lang, m, molMap, who]);
+
+  if (!b || !m) return null;
+
+  const toggleTime = (tm: string) => {
+    setTimes(prev => (prev.includes(tm) ? prev.filter(x => x !== tm) : [...prev, tm].sort()));
+  };
