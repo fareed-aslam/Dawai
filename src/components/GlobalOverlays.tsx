@@ -92,3 +92,9 @@ export function AddCabinetModal() {
             borderBottom: '1px solid var(--line)',
             display: 'flex',
             alignItems: 'center',
+            gap: 10,
+            position: 'sticky',
+            top: 0,
+            background: '#fff',
+            zIndex: 1,
+          }}
