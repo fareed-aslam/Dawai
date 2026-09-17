@@ -66,3 +66,8 @@ export function AddCabinetModal() {
     if (customTime && !times.includes(customTime)) {
       setTimes(prev => [...prev, customTime].sort());
       setCustomTime('');
+    }
+  };
+
+  const handleSave = () => {
+    addCabinetItem({
