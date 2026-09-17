@@ -124,3 +124,8 @@ export function AddCabinetModal() {
                 {t('a_dose')} ({unitLabel(b, lang)})
               </label>
               <input
+                type="number"
+                min={1}
+                max={24}
+                value={dose}
+                onChange={e => setDose(Number(e.target.value))}
