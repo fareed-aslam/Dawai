@@ -108,3 +108,8 @@ export function AddCabinetModal() {
             onClick={() => setAddModalBrandId(null)}
             aria-label={t('close')}
           >
+            <X size={18} />
+          </button>
+        </div>
+
+        <div style={{ padding: '16px 22px 24px' }}>
