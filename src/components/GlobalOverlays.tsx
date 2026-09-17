@@ -113,3 +113,9 @@ export function AddCabinetModal() {
         </div>
 
         <div style={{ padding: '16px 22px 24px' }}>
+          <div style={{ marginBottom: 8 }}>
+            <b style={{ fontSize: '1.05rem' }}>{b.name}</b> {b.strength} {t('f_' + b.form)} · {b.mfr} ·{' '}
+            <b>{rs2(b.unit)}</b> / {unitLabel(b, lang)}
+          </div>
+
+          <div className="cols">
