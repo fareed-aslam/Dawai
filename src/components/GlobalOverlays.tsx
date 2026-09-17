@@ -61,3 +61,8 @@ export function AddCabinetModal() {
   const toggleTime = (tm: string) => {
     setTimes(prev => (prev.includes(tm) ? prev.filter(x => x !== tm) : [...prev, tm].sort()));
   };
+
+  const addCustom = () => {
+    if (customTime && !times.includes(customTime)) {
+      setTimes(prev => [...prev, customTime].sort());
+      setCustomTime('');
