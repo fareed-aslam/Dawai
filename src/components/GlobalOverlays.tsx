@@ -82,3 +82,8 @@ export function AddCabinetModal() {
     toast(t('added'), 'ok');
     setAddModalBrandId(null);
   };
+
+  return (
+    <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setAddModalBrandId(null)}>
+      <div className="modal-box" role="dialog" aria-modal="true">
+        <div
