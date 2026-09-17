@@ -50,3 +50,8 @@ export function AddCabinetModal() {
   const [expiry, setExpiry] = useState('');
   const [qty, setQty] = useState('');
 
+  const alerts = useMemo(() => {
+    if (!m) return [];
+    const prof = family.find(p => p.who === who);
+    return profileAlerts(prof, m.id, molMap, lang);
+  }, [family, lang, m, molMap, who]);
