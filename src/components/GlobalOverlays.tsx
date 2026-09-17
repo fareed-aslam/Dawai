@@ -119,3 +119,8 @@ export function AddCabinetModal() {
           </div>
 
           <div className="cols">
+            <div>
+              <label className="f">
+                {t('a_dose')} ({unitLabel(b, lang)})
+              </label>
+              <input
