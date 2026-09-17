@@ -71,3 +71,8 @@ export function AddCabinetModal() {
 
   const handleSave = () => {
     addCabinetItem({
+      brand: b.id,
+      dose: Math.max(1, Number(dose) || 1),
+      who,
+      name: who === 'other' ? name.trim() : '',
+      times,
