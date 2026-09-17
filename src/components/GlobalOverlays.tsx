@@ -76,3 +76,9 @@ export function AddCabinetModal() {
       who,
       name: who === 'other' ? name.trim() : '',
       times,
+      expiry: expiry || undefined,
+      qty: qty !== '' ? Math.max(0, Number(qty)) : null,
+    });
+    toast(t('added'), 'ok');
+    setAddModalBrandId(null);
+  };
