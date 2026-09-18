@@ -176,3 +176,9 @@ export function AddCabinetModal() {
               </button>
             ))}
             <input
+              type="time"
+              value={customTime}
+              onChange={e => setCustomTime(e.target.value)}
+              style={{ width: 125, minHeight: 36, padding: '5px 8px' }}
+            />
+            <button type="button" className="btn ghost sm" onClick={addCustom}>
