@@ -166,3 +166,8 @@ export function AddCabinetModal() {
           <label className="f">{t('a_times')}</label>
           <div className="row" style={{ marginBottom: 6 }}>
             {[...new Set([...TIME_PRESETS, ...times])].sort().map(tm => (
+              <button
+                key={tm}
+                type="button"
+                className={`chip ${times.includes(tm) ? 'on' : ''}`}
+                onClick={() => toggleTime(tm)}
