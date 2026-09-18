@@ -192,3 +192,9 @@ export function AddCabinetModal() {
               <input type="month" value={expiry} onChange={e => setExpiry(e.target.value)} />
             </div>
             <div>
+              <label className="f">{t('a_qty')}</label>
+              <input type="number" min={0} value={qty} onChange={e => setQty(e.target.value)} />
+            </div>
+          </div>
+
+          {m.nti && (
