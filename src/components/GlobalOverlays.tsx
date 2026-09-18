@@ -324,3 +324,8 @@ export function TourModal() {
     dismissTour();
     setTourOpen(false);
     setStep(0);
+  };
+
+  return (
+    <div className="modal-scrim" onClick={e => e.target === e.currentTarget && finish()}>
+      <div className="modal-box" role="dialog" aria-modal="true">
