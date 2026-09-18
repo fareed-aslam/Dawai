@@ -355,3 +355,9 @@ export function TourModal() {
                 borderRadius: 14,
                 background: 'var(--mint-soft)',
                 color: 'var(--mint-deep)',
+                display: 'grid',
+                placeItems: 'center',
+                flexShrink: 0,
+              }}
+            >
+              <Icon size={24} />
