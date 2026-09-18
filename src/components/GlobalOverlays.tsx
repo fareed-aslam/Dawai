@@ -350,3 +350,8 @@ export function TourModal() {
           <div style={{ display: 'flex', gap: 16, alignItems: 'flex-start' }}>
             <div
               style={{
+                width: 48,
+                height: 48,
+                borderRadius: 14,
+                background: 'var(--mint-soft)',
+                color: 'var(--mint-deep)',
