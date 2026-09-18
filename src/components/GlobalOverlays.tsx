@@ -255,3 +255,9 @@ export function InboxModal() {
               </button>
               <button className="btn danger sm" onClick={clearInbox}>
                 <Trash2 size={14} /> {t('in_clear')}
+              </button>
+            </div>
+          )}
+
+          {inbox.length === 0 ? (
+            <div className="empty">{t('in_none')}</div>
