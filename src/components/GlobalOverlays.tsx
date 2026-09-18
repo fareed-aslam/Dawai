@@ -240,3 +240,8 @@ export function InboxModal() {
           </h2>
           <button
             className="btn ghost sm"
+            style={{ marginLeft: 'auto', padding: 6 }}
+            onClick={() => setInboxOpen(false)}
+          >
+            <X size={18} />
+          </button>
