@@ -298,3 +298,8 @@ export function InboxModal() {
               ))}
             </div>
           )}
+        </div>
+      </div>
+    </div>
+  );
+}
