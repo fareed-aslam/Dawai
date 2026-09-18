@@ -171,3 +171,8 @@ export function AddCabinetModal() {
                 type="button"
                 className={`chip ${times.includes(tm) ? 'on' : ''}`}
                 onClick={() => toggleTime(tm)}
+              >
+                {tm}
+              </button>
+            ))}
+            <input
