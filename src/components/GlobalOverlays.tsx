@@ -292,3 +292,9 @@ export function InboxModal() {
                   <div>
                     <b style={{ display: 'block', color: n.read ? 'var(--muted)' : 'var(--ink)' }}>{n.title}</b>
                     <div className="small muted">{n.body}</div>
+                    <div style={{ fontSize: '0.73rem', color: 'var(--muted)', marginTop: 2 }}>{n.when}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
