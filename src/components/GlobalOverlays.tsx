@@ -319,3 +319,8 @@ export function TourModal() {
   ];
   const cur = steps[step];
   const Icon = cur.icon;
+
+  const finish = () => {
+    dismissTour();
+    setTourOpen(false);
+    setStep(0);
