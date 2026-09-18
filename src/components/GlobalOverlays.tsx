@@ -150,3 +150,8 @@ export function AddCabinetModal() {
             </div>
           )}
 
+          {alerts.length > 0 && (
+            <div style={{ marginTop: 12 }}>
+              <div className="eyebrow" style={{ color: 'var(--red)', marginBottom: 6 }}>
+                {t('a_alerts')}
+              </div>
