@@ -134,3 +134,9 @@ export function AddCabinetModal() {
             <div>
               <label className="f">{t('a_who')}</label>
               <select value={who} onChange={e => setWho(e.target.value as WhoKey)}>
+                {WHO_LIST.map(w => (
+                  <option key={w} value={w}>
+                    {t('who_' + w)}
+                  </option>
+                ))}
+              </select>
