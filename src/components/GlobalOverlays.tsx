@@ -282,3 +282,8 @@ export function InboxModal() {
                 >
                   <span
                     style={{
+                      width: 10,
+                      height: 10,
+                      borderRadius: '50%',
+                      marginTop: 6,
+                      background: n.read ? 'var(--line)' : n.type === 'alert' ? 'var(--red)' : 'var(--coral)',
