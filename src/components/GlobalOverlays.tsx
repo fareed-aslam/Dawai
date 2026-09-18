@@ -287,3 +287,8 @@ export function InboxModal() {
                       borderRadius: '50%',
                       marginTop: 6,
                       background: n.read ? 'var(--line)' : n.type === 'alert' ? 'var(--red)' : 'var(--coral)',
+                    }}
+                  />
+                  <div>
+                    <b style={{ display: 'block', color: n.read ? 'var(--muted)' : 'var(--ink)' }}>{n.title}</b>
+                    <div className="small muted">{n.body}</div>
