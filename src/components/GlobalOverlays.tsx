@@ -345,3 +345,8 @@ export function TourModal() {
             <X size={18} />
           </button>
         </div>
+
+        <div style={{ padding: '20px 22px 24px' }}>
+          <div style={{ display: 'flex', gap: 16, alignItems: 'flex-start' }}>
+            <div
+              style={{
