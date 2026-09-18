@@ -276,3 +276,9 @@ export function InboxModal() {
                     gridTemplateColumns: 'auto minmax(0,1fr)',
                     gap: 12,
                     padding: '12px 6px',
+                    borderBottom: '1px solid var(--tint-2)',
+                    cursor: 'pointer',
+                  }}
+                >
+                  <span
+                    style={{
