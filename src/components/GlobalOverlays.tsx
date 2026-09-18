@@ -313,3 +313,9 @@ export function TourModal() {
   const steps = [
     { icon: Search, h: t('tour1_h'), p: t('tour1_p'), href: '/' },
     { icon: Pill, h: t('tour2_h'), p: t('tour2_p'), href: '/cabinet' },
+    { icon: ClipboardList, h: t('tour3_h'), p: t('tour3_p'), href: '/prescriptions' },
+    { icon: Shield, h: t('tour4_h'), p: t('tour4_p'), href: '/prescriptions?tab=abx' },
+    { icon: ShieldCheck, h: t('tour5_h'), p: t('tour5_p'), href: '/safety' },
+  ];
+  const cur = steps[step];
+  const Icon = cur.icon;
