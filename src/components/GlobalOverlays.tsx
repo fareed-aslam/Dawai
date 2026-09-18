@@ -361,3 +361,8 @@ export function TourModal() {
               }}
             >
               <Icon size={24} />
+            </div>
+            <div>
+              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, marginBottom: 6 }}>{cur.h}</h3>
+              <p className="muted" style={{ margin: 0 }}>
+                {cur.p}
