@@ -245,3 +245,8 @@ export function InboxModal() {
           >
             <X size={18} />
           </button>
+        </div>
+
+        <div style={{ padding: '14px 22px 22px' }}>
+          {inbox.length > 0 && (
+            <div className="row" style={{ marginBottom: 12, justifyContent: 'flex-end' }}>
