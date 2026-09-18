@@ -213,3 +213,9 @@ export function AddCabinetModal() {
             </button>
           </div>
         </div>
+      </div>
+    </div>
+  );
+}
+
+export function InboxModal() {
