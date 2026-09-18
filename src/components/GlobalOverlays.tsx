@@ -224,3 +224,8 @@ export function InboxModal() {
   if (!inboxOpen) return null;
 
   return (
+    <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setInboxOpen(false)}>
+      <div className="modal-box" role="dialog" aria-modal="true">
+        <div
+          style={{
+            padding: '18px 22px 12px',
