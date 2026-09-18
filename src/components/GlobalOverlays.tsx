@@ -271,3 +271,8 @@ export function InboxModal() {
                     setInboxOpen(false);
                     if (n.href) router.push(n.href);
                   }}
+                  style={{
+                    display: 'grid',
+                    gridTemplateColumns: 'auto minmax(0,1fr)',
+                    gap: 12,
+                    padding: '12px 6px',
