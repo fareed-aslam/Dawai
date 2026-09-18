@@ -340,3 +340,8 @@ export function TourModal() {
         >
           <h2 style={{ fontSize: '1.2rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8 }}>
             <Sparkles size={20} style={{ color: 'var(--mint)' }} /> {t('tour_title')}
+          </h2>
+          <button className="btn ghost sm" style={{ marginLeft: 'auto', padding: 6 }} onClick={finish}>
+            <X size={18} />
+          </button>
+        </div>
