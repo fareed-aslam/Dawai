@@ -266,3 +266,8 @@ export function InboxModal() {
               {inbox.map(n => (
                 <div
                   key={n.id}
+                  onClick={() => {
+                    markInboxRead(n.id);
+                    setInboxOpen(false);
+                    if (n.href) router.push(n.href);
+                  }}
