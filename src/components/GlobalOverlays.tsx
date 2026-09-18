@@ -161,3 +161,8 @@ export function AddCabinetModal() {
                 </div>
               ))}
             </div>
+          )}
+
+          <label className="f">{t('a_times')}</label>
+          <div className="row" style={{ marginBottom: 6 }}>
+            {[...new Set([...TIME_PRESETS, ...times])].sort().map(tm => (
