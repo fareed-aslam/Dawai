@@ -208,3 +208,8 @@ export function AddCabinetModal() {
             <button className="btn" onClick={handleSave}>
               <Check size={16} /> {t('save')}
             </button>
+            <button className="btn ghost" onClick={() => setAddModalBrandId(null)}>
+              {t('cancel')}
+            </button>
+          </div>
+        </div>
