@@ -182,3 +182,8 @@ export function AddCabinetModal() {
               style={{ width: 125, minHeight: 36, padding: '5px 8px' }}
             />
             <button type="button" className="btn ghost sm" onClick={addCustom}>
+              <Plus size={14} /> {t('r_add_time')}
+            </button>
+          </div>
+
+          <div className="cols">
