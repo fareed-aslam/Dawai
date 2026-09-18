@@ -250,3 +250,8 @@ export function InboxModal() {
         <div style={{ padding: '14px 22px 22px' }}>
           {inbox.length > 0 && (
             <div className="row" style={{ marginBottom: 12, justifyContent: 'flex-end' }}>
+              <button className="btn ghost sm" onClick={() => markInboxRead()}>
+                <Check size={14} /> {t('in_read_all')}
+              </button>
+              <button className="btn danger sm" onClick={clearInbox}>
+                <Trash2 size={14} /> {t('in_clear')}
