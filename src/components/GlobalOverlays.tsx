@@ -203,3 +203,8 @@ export function AddCabinetModal() {
               {t('m_nti')}
             </div>
           )}
+
+          <div className="row" style={{ marginTop: 18 }}>
+            <button className="btn" onClick={handleSave}>
+              <Check size={16} /> {t('save')}
+            </button>
