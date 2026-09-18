@@ -219,3 +219,8 @@ export function AddCabinetModal() {
 }
 
 export function InboxModal() {
+  const { inboxOpen, setInboxOpen, inbox, markInboxRead, clearInbox, t } = useDawai();
+  const router = useRouter();
+  if (!inboxOpen) return null;
+
+  return (
