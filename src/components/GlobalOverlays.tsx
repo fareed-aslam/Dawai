@@ -303,3 +303,8 @@ export function InboxModal() {
     </div>
   );
 }
+
+export function TourModal() {
+  const { tourOpen, setTourOpen, dismissTour, t } = useDawai();
+  const [step, setStep] = useState(0);
+  const router = useRouter();
