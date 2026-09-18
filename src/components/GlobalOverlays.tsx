@@ -155,3 +155,9 @@ export function AddCabinetModal() {
               <div className="eyebrow" style={{ color: 'var(--red)', marginBottom: 6 }}>
                 {t('a_alerts')}
               </div>
+              {alerts.map((a, idx) => (
+                <div key={idx} className={`callout ${a.sev === 'high' ? 'red' : 'amber'} small`} style={{ marginBottom: 6 }}>
+                  <b style={{ textTransform: 'uppercase', marginRight: 6 }}>{t('sev_' + a.sev)}:</b> {a.msg}
+                </div>
+              ))}
+            </div>
