@@ -145,3 +145,8 @@ export function AddCabinetModal() {
 
           {who === 'other' && (
             <div>
+              <label className="f">{t('a_name')}</label>
+              <input type="text" maxLength={30} value={name} onChange={e => setName(e.target.value)} />
+            </div>
+          )}
+
