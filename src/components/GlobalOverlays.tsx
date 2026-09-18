@@ -129,3 +129,8 @@ export function AddCabinetModal() {
                 max={24}
                 value={dose}
                 onChange={e => setDose(Number(e.target.value))}
+              />
+            </div>
+            <div>
+              <label className="f">{t('a_who')}</label>
+              <select value={who} onChange={e => setWho(e.target.value as WhoKey)}>
