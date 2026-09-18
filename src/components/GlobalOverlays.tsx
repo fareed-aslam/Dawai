@@ -140,3 +140,8 @@ export function AddCabinetModal() {
                   </option>
                 ))}
               </select>
+            </div>
+          </div>
+
+          {who === 'other' && (
+            <div>
