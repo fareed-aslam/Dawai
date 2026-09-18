@@ -334,3 +334,9 @@ export function TourModal() {
             padding: '18px 22px 12px',
             borderBottom: '1px solid var(--line)',
             display: 'flex',
+            alignItems: 'center',
+            gap: 10,
+          }}
+        >
+          <h2 style={{ fontSize: '1.2rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Sparkles size={20} style={{ color: 'var(--mint)' }} /> {t('tour_title')}
