@@ -261,3 +261,8 @@ export function InboxModal() {
 
           {inbox.length === 0 ? (
             <div className="empty">{t('in_none')}</div>
+          ) : (
+            <div>
+              {inbox.map(n => (
+                <div
+                  key={n.id}
