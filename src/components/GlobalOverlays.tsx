@@ -308,3 +308,8 @@ export function TourModal() {
   const { tourOpen, setTourOpen, dismissTour, t } = useDawai();
   const [step, setStep] = useState(0);
   const router = useRouter();
+  if (!tourOpen) return null;
+
+  const steps = [
+    { icon: Search, h: t('tour1_h'), p: t('tour1_p'), href: '/' },
+    { icon: Pill, h: t('tour2_h'), p: t('tour2_p'), href: '/cabinet' },
