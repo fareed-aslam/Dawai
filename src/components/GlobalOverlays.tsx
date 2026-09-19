@@ -476,3 +476,9 @@ export function ShortcutsModal() {
     </div>
   );
 }
+
+export function ToastStack() {
+  const { toasts } = useDawai();
+  if (!toasts.length) return null;
+  return (
+    <div className="toast-wrap" role="status" aria-live="polite">
