@@ -450,3 +450,8 @@ export function ShortcutsModal() {
             className="btn ghost sm"
             style={{ marginLeft: 'auto', padding: 6 }}
             onClick={() => setShortcutsOpen(false)}
+          >
+            <X size={18} />
+          </button>
+        </div>
+
