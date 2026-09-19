@@ -392,3 +392,9 @@ export function TourModal() {
             >
               {t('tour_back')}
             </button>
+            <div className="row">
+              <button
+                className="btn ghost sm"
+                onClick={() => {
+                  finish();
+                  router.push(cur.href);
