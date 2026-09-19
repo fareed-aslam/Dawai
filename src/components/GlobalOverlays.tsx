@@ -424,3 +424,8 @@ export function ShortcutsModal() {
   if (!shortcutsOpen) return null;
 
   const kb = [
+    ['/', t('sh_search')],
+    ['?', t('sh_help')],
+    ['Esc', t('sh_esc')],
+    ['g + …', t('sh_go')],
+    ['Alt + L', t('sh_lang')],
