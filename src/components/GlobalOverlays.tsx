@@ -371,3 +371,8 @@ export function TourModal() {
           </div>
 
           <div style={{ display: 'flex', gap: 7, justifyContent: 'center', margin: '20px 0 18px' }}>
+            {steps.map((_, i) => (
+              <span
+                key={i}
+                style={{
+                  width: 9,
