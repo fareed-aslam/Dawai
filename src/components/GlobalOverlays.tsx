@@ -398,3 +398,8 @@ export function TourModal() {
                 onClick={() => {
                   finish();
                   router.push(cur.href);
+                }}
+              >
+                {t('tour_go')}
+              </button>
+              {step < steps.length - 1 ? (
