@@ -413,3 +413,9 @@ export function TourModal() {
               )}
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
