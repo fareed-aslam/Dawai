@@ -1,0 +1,5 @@
+'use client';
+
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { AlertTriangle, Camera, CheckCircle2, Info, Save, ScanLine, Search, X } from 'lucide-react';
