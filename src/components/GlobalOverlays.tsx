@@ -482,3 +482,8 @@ export function ToastStack() {
   if (!toasts.length) return null;
   return (
     <div className="toast-wrap" role="status" aria-live="polite">
+      {toasts.map(item => (
+        <div key={item.id} className={`toast-item ${item.type}`}>
+          {item.type === 'ok' ? (
+            <CheckCircle2 size={17} />
+          ) : item.type === 'bad' ? (
