@@ -455,3 +455,9 @@ export function ShortcutsModal() {
           </button>
         </div>
 
+        <div style={{ padding: '16px 22px 22px' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+            <tbody>
+              {kb.map(([k, desc]) => (
+                <tr key={k}>
+                  <td style={{ width: 96, padding: '8px 6px', borderBottom: '1px solid var(--tint-2)' }}>
