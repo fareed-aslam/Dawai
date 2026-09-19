@@ -24,3 +24,8 @@ export function BarcodeScannerModal() {
   const cleanupRef = useRef<(() => void) | null>(null);
 
   const [manual, setManual] = useState('');
+  const [status, setStatus] = useState<'idle' | 'native' | 'zxing' | 'nocam'>('idle');
+  const [camError, setCamError] = useState('');
+  const [foundBrandId, setFoundBrandId] = useState<string | null>(null);
+  const [unknownCode, setUnknownCode] = useState<string | null>(null);
+  const [invalidMsg, setInvalidMsg] = useState('');
