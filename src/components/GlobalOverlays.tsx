@@ -492,3 +492,8 @@ export function ToastStack() {
             <Info size={17} />
           )}
           <span>{item.msg}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
