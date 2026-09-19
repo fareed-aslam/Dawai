@@ -13,3 +13,8 @@ export function BarcodeScannerModal() {
     brMap,
     molMap,
     brands,
+    linkGtin,
+    pushRecent,
+    t,
+    toast,
+  } = useDawai();
