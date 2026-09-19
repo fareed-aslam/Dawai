@@ -8,3 +8,8 @@ import { useDawai } from '@/context/DawaiContext';
 export function BarcodeScannerModal() {
   const {
     scannerOpen,
+    setScannerOpen,
+    gtinMap,
+    brMap,
+    molMap,
+    brands,
