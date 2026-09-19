@@ -487,3 +487,8 @@ export function ToastStack() {
           {item.type === 'ok' ? (
             <CheckCircle2 size={17} />
           ) : item.type === 'bad' ? (
+            <AlertTriangle size={17} />
+          ) : (
+            <Info size={17} />
+          )}
+          <span>{item.msg}</span>
