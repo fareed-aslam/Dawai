@@ -366,3 +366,8 @@ export function TourModal() {
               <h3 style={{ fontSize: '1.1rem', fontWeight: 800, marginBottom: 6 }}>{cur.h}</h3>
               <p className="muted" style={{ margin: 0 }}>
                 {cur.p}
+              </p>
+            </div>
+          </div>
+
+          <div style={{ display: 'flex', gap: 7, justifyContent: 'center', margin: '20px 0 18px' }}>
