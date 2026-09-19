@@ -34,3 +34,8 @@ export function BarcodeScannerModal() {
   const stopCamera = useCallback(() => {
     if (cleanupRef.current) {
       cleanupRef.current();
+      cleanupRef.current = null;
+    }
+  }, []);
+
+  const handleCode = useCallback(
