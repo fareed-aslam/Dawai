@@ -382,3 +382,8 @@ export function TourModal() {
                 }}
               />
             ))}
+          </div>
+
+          <div className="row" style={{ justifyContent: 'space-between' }}>
+            <button
+              className="btn ghost sm"
