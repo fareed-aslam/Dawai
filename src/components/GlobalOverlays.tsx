@@ -408,3 +408,8 @@ export function TourModal() {
                 </button>
               ) : (
                 <button className="btn sm" onClick={finish}>
+                  {t('tour_done')}
+                </button>
+              )}
+            </div>
+          </div>
