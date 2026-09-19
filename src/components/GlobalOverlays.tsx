@@ -429,3 +429,8 @@ export function ShortcutsModal() {
     ['Esc', t('sh_esc')],
     ['g + …', t('sh_go')],
     ['Alt + L', t('sh_lang')],
+  ];
+
+  return (
+    <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setShortcutsOpen(false)}>
+      <div className="modal-box" role="dialog" aria-modal="true">
