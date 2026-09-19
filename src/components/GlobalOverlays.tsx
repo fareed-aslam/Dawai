@@ -376,3 +376,9 @@ export function TourModal() {
                 key={i}
                 style={{
                   width: 9,
+                  height: 9,
+                  borderRadius: '50%',
+                  background: i === step ? 'var(--mint)' : 'var(--line)',
+                }}
+              />
+            ))}
