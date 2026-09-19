@@ -387,3 +387,8 @@ export function TourModal() {
           <div className="row" style={{ justifyContent: 'space-between' }}>
             <button
               className="btn ghost sm"
+              disabled={step === 0}
+              onClick={() => setStep(s => Math.max(0, s - 1))}
+            >
+              {t('tour_back')}
+            </button>
