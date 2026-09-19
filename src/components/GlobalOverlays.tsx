@@ -403,3 +403,8 @@ export function TourModal() {
                 {t('tour_go')}
               </button>
               {step < steps.length - 1 ? (
+                <button className="btn sm" onClick={() => setStep(s => s + 1)}>
+                  {t('tour_next')}
+                </button>
+              ) : (
+                <button className="btn sm" onClick={finish}>
