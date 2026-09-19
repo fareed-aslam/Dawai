@@ -18,3 +18,9 @@ export function BarcodeScannerModal() {
     t,
     toast,
   } = useDawai();
+
+  const router = useRouter();
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const cleanupRef = useRef<(() => void) | null>(null);
+
+  const [manual, setManual] = useState('');
