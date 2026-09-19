@@ -461,3 +461,8 @@ export function ShortcutsModal() {
               {kb.map(([k, desc]) => (
                 <tr key={k}>
                   <td style={{ width: 96, padding: '8px 6px', borderBottom: '1px solid var(--tint-2)' }}>
+                    <kbd>{k}</kbd>
+                  </td>
+                  <td style={{ padding: '8px 6px', borderBottom: '1px solid var(--tint-2)' }}>{desc}</td>
+                </tr>
+              ))}
