@@ -471,3 +471,8 @@ export function ShortcutsModal() {
           <p className="small muted" style={{ margin: '12px 0 0' }}>
             {t('sh_go_keys')}
           </p>
+        </div>
+      </div>
+    </div>
+  );
+}
