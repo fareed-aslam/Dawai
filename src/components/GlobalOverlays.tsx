@@ -419,3 +419,8 @@ export function TourModal() {
   );
 }
 
+export function ShortcutsModal() {
+  const { shortcutsOpen, setShortcutsOpen, t } = useDawai();
+  if (!shortcutsOpen) return null;
+
+  const kb = [
