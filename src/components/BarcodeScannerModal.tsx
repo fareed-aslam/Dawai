@@ -29,3 +29,8 @@ export function BarcodeScannerModal() {
   const [foundBrandId, setFoundBrandId] = useState<string | null>(null);
   const [unknownCode, setUnknownCode] = useState<string | null>(null);
   const [invalidMsg, setInvalidMsg] = useState('');
+  const [linkBrand, setLinkBrand] = useState('');
+
+  const stopCamera = useCallback(() => {
+    if (cleanupRef.current) {
+      cleanupRef.current();
