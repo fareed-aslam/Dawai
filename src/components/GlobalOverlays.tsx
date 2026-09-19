@@ -434,3 +434,9 @@ export function ShortcutsModal() {
   return (
     <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setShortcutsOpen(false)}>
       <div className="modal-box" role="dialog" aria-modal="true">
+        <div
+          style={{
+            padding: '18px 22px 12px',
+            borderBottom: '1px solid var(--line)',
+            display: 'flex',
+            alignItems: 'center',
