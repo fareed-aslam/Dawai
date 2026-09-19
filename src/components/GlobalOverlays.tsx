@@ -466,3 +466,8 @@ export function ShortcutsModal() {
                   <td style={{ padding: '8px 6px', borderBottom: '1px solid var(--tint-2)' }}>{desc}</td>
                 </tr>
               ))}
+            </tbody>
+          </table>
+          <p className="small muted" style={{ margin: '12px 0 0' }}>
+            {t('sh_go_keys')}
+          </p>
