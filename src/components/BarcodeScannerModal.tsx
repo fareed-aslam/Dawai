@@ -97,3 +97,8 @@ export function BarcodeScannerModal() {
           });
           if (cancelled) {
             stream.getTracks().forEach(tr => tr.stop());
+            return;
+          }
+          const video = videoRef.current;
+          if (!video) return;
+          video.srcObject = stream;
