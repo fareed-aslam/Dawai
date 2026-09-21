@@ -160,3 +160,8 @@ export function BarcodeScannerModal() {
     return () => {
       cancelled = true;
       stopCamera();
+    };
+  }, [scannerOpen, handleCode, stopCamera, t]);
+
+  if (!scannerOpen) return null;
+
