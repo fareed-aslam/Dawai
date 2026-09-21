@@ -39,3 +39,9 @@ export function BarcodeScannerModal() {
   }, []);
 
   const handleCode = useCallback(
+    (raw: string) => {
+      const digits = String(raw || '').replace(/\D/g, '');
+      setInvalidMsg('');
+      setFoundBrandId(null);
+      setUnknownCode(null);
+
