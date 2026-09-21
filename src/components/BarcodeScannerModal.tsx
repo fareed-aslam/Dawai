@@ -171,3 +171,8 @@ export function BarcodeScannerModal() {
     { code: '8964000310013', label: 'Augmentin 625 mg' },
     { code: '8964000410017', label: 'Glucophage 500 mg' },
     { code: '8964000710019', label: 'Risek 20 mg' },
+  ];
+
+  return (
+    <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setScannerOpen(false)}>
+      <div className="modal-box" role="dialog" aria-modal="true">
