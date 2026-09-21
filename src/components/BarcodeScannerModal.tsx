@@ -113,3 +113,8 @@ export function BarcodeScannerModal() {
             try {
               const codes = await detector.detect(video);
               if (codes?.length && codes[0].rawValue) {
+                handleCode(codes[0].rawValue);
+              }
+            } catch {}
+          }, 350);
+
