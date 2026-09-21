@@ -60,3 +60,9 @@ export function BarcodeScannerModal() {
           pushRecent(b.name, b.mol, b.id);
           router.push(`/molecule/${b.mol}?ref=${encodeURIComponent(b.id)}`);
         }, 700);
+        return;
+      }
+
+      setUnknownCode(digits);
+      if (!linkBrand && brands[0]) setLinkBrand(brands[0].id);
+    },
