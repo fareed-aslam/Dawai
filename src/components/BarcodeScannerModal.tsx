@@ -155,3 +155,8 @@ export function BarcodeScannerModal() {
         }
       }
     }
+
+    initCamera();
+    return () => {
+      cancelled = true;
+      stopCamera();
