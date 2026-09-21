@@ -50,3 +50,8 @@ export function BarcodeScannerModal() {
         return;
       }
 
+      const brandId = gtinMap[digits];
+      if (brandId && brMap[brandId]) {
+        const b = brMap[brandId];
+        setFoundBrandId(brandId);
+        stopCamera();
