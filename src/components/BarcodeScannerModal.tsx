@@ -129,3 +129,8 @@ export function BarcodeScannerModal() {
       }
 
       // 2. Fallback: lazy-load @zxing/browser (works in Firefox, Safari, Chrome)
+      try {
+        const { BrowserMultiFormatReader } = await import('@zxing/browser');
+        if (cancelled || !videoRef.current) return;
+        const reader = new BrowserMultiFormatReader();
+        setStatus('zxing');
