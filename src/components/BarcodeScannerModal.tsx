@@ -186,3 +186,9 @@ export function BarcodeScannerModal() {
           }}
         >
           <h2 style={{ fontSize: '1.2rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <ScanLine size={20} style={{ color: 'var(--mint)' }} /> {t('sc_title')}
+          </h2>
+          <button
+            className="btn ghost sm"
+            style={{ marginLeft: 'auto', padding: 6 }}
+            onClick={() => setScannerOpen(false)}
