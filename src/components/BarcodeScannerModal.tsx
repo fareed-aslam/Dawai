@@ -165,3 +165,9 @@ export function BarcodeScannerModal() {
 
   if (!scannerOpen) return null;
 
+  const foundBrand = foundBrandId ? brMap[foundBrandId] : null;
+  const sampleCodes = [
+    { code: '8964000110015', label: 'Panadol 500 mg' },
+    { code: '8964000310013', label: 'Augmentin 625 mg' },
+    { code: '8964000410017', label: 'Glucophage 500 mg' },
+    { code: '8964000710019', label: 'Risek 20 mg' },
