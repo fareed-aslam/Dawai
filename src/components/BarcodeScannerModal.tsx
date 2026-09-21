@@ -45,3 +45,8 @@ export function BarcodeScannerModal() {
       setFoundBrandId(null);
       setUnknownCode(null);
 
+      if (digits.length < 8 || digits.length > 14) {
+        setInvalidMsg(t('sc_invalid'));
+        return;
+      }
+
