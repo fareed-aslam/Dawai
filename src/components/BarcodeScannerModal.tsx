@@ -92,3 +92,8 @@ export function BarcodeScannerModal() {
       const hasNative = 'BarcodeDetector' in window;
       if (hasNative) {
         try {
+          const stream = await navigator.mediaDevices.getUserMedia({
+            video: { facingMode: 'environment' },
+          });
+          if (cancelled) {
+            stream.getTracks().forEach(tr => tr.stop());
