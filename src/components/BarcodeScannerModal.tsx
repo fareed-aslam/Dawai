@@ -144,3 +144,9 @@ export function BarcodeScannerModal() {
           }
         );
         cleanupRef.current = () => {
+          try {
+            controls.stop();
+          } catch {}
+        };
+      } catch {
+        if (!cancelled) {
