@@ -76,3 +76,8 @@ export function BarcodeScannerModal() {
       setFoundBrandId(null);
       setUnknownCode(null);
       setInvalidMsg('');
+      setCamError('');
+      return;
+    }
+
+    let cancelled = false;
