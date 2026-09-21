@@ -81,3 +81,9 @@ export function BarcodeScannerModal() {
     }
 
     let cancelled = false;
+
+    async function initCamera() {
+      if (typeof window === 'undefined' || !navigator.mediaDevices?.getUserMedia) {
+        setStatus('nocam');
+        return;
+      }
