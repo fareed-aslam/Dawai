@@ -108,3 +108,8 @@ export function BarcodeScannerModal() {
           // @ts-expect-error BarcodeDetector is experimental in TS lib
           const detector = new window.BarcodeDetector({
             formats: ['ean_13', 'ean_8', 'upc_a', 'qr_code'],
+          });
+          const timer = window.setInterval(async () => {
+            try {
+              const codes = await detector.detect(video);
+              if (codes?.length && codes[0].rawValue) {
