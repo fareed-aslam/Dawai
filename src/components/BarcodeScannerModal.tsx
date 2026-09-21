@@ -102,3 +102,9 @@ export function BarcodeScannerModal() {
           const video = videoRef.current;
           if (!video) return;
           video.srcObject = stream;
+          await video.play();
+          setStatus('native');
+
+          // @ts-expect-error BarcodeDetector is experimental in TS lib
+          const detector = new window.BarcodeDetector({
+            formats: ['ean_13', 'ean_8', 'upc_a', 'qr_code'],
