@@ -66,3 +66,8 @@ export function BarcodeScannerModal() {
       setUnknownCode(digits);
       if (!linkBrand && brands[0]) setLinkBrand(brands[0].id);
     },
+    [brMap, brands, gtinMap, linkBrand, pushRecent, router, setScannerOpen, stopCamera, t]
+  );
+
+  // Start camera with native BarcodeDetector OR lazy-loaded @zxing/browser fallback
+  useEffect(() => {
