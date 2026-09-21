@@ -134,3 +134,8 @@ export function BarcodeScannerModal() {
         if (cancelled || !videoRef.current) return;
         const reader = new BrowserMultiFormatReader();
         setStatus('zxing');
+        const controls = await reader.decodeFromConstraints(
+          { video: { facingMode: 'environment' } },
+          videoRef.current,
+          (result) => {
+            if (result && !cancelled) {
