@@ -139,3 +139,8 @@ export function BarcodeScannerModal() {
           videoRef.current,
           (result) => {
             if (result && !cancelled) {
+              handleCode(result.getText());
+            }
+          }
+        );
+        cleanupRef.current = () => {
