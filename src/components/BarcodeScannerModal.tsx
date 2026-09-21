@@ -123,3 +123,9 @@ export function BarcodeScannerModal() {
             stream.getTracks().forEach(tr => tr.stop());
           };
           return;
+        } catch {
+          // Fall through to ZXing fallback or show camera unavailable
+        }
+      }
+
+      // 2. Fallback: lazy-load @zxing/browser (works in Firefox, Safari, Chrome)
