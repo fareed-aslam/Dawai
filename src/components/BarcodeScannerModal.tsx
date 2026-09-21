@@ -71,3 +71,8 @@ export function BarcodeScannerModal() {
 
   // Start camera with native BarcodeDetector OR lazy-loaded @zxing/browser fallback
   useEffect(() => {
+    if (!scannerOpen) {
+      stopCamera();
+      setFoundBrandId(null);
+      setUnknownCode(null);
+      setInvalidMsg('');
