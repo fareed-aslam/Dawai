@@ -55,3 +55,8 @@ export function BarcodeScannerModal() {
         const b = brMap[brandId];
         setFoundBrandId(brandId);
         stopCamera();
+        setTimeout(() => {
+          setScannerOpen(false);
+          pushRecent(b.name, b.mol, b.id);
+          router.push(`/molecule/${b.mol}?ref=${encodeURIComponent(b.id)}`);
+        }, 700);
