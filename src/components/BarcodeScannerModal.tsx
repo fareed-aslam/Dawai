@@ -87,3 +87,8 @@ export function BarcodeScannerModal() {
         setStatus('nocam');
         return;
       }
+
+      // 1. Try native BarcodeDetector first
+      const hasNative = 'BarcodeDetector' in window;
+      if (hasNative) {
+        try {
