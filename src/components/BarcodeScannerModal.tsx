@@ -118,3 +118,8 @@ export function BarcodeScannerModal() {
             } catch {}
           }, 350);
 
+          cleanupRef.current = () => {
+            clearInterval(timer);
+            stream.getTracks().forEach(tr => tr.stop());
+          };
+          return;
