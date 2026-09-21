@@ -150,3 +150,8 @@ export function BarcodeScannerModal() {
         };
       } catch {
         if (!cancelled) {
+          setStatus('nocam');
+          setCamError(t('sc_cam_fail'));
+        }
+      }
+    }
