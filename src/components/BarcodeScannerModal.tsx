@@ -270,3 +270,9 @@ export function BarcodeScannerModal() {
                 key={s.code}
                 type="button"
                 className="chip"
+                style={{ fontSize: '0.76rem', padding: '4px 10px', minHeight: 28 }}
+                onClick={() => {
+                  setManual(s.code);
+                  handleCode(s.code);
+                }}
+              >
