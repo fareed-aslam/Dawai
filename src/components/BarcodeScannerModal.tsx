@@ -291,3 +291,9 @@ export function BarcodeScannerModal() {
           {foundBrand && (
             <div className="callout mint small" style={{ marginTop: 12 }}>
               <CheckCircle2 size={15} style={{ display: 'inline', marginRight: 6 }} />
+              <b>{t('sc_found')}:</b> {foundBrand.name} {foundBrand.strength} · {molMap[foundBrand.mol]?.en}
+            </div>
+          )}
+
+          {unknownCode && (
+            <div style={{ marginTop: 12 }}>
