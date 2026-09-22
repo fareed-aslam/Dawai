@@ -223,3 +223,8 @@ export function BarcodeScannerModal() {
                   borderRadius: 12,
                   pointerEvents: 'none',
                   boxShadow: '0 0 0 999px rgba(14,43,39,0.28)',
+                }}
+              />
+            )}
+          </div>
+
