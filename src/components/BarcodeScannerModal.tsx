@@ -265,3 +265,8 @@ export function BarcodeScannerModal() {
 
           <div className="row" style={{ marginTop: 8 }}>
             <span className="small muted">Sample GTINs:</span>
+            {sampleCodes.map(s => (
+              <button
+                key={s.code}
+                type="button"
+                className="chip"
