@@ -239,3 +239,8 @@ export function BarcodeScannerModal() {
               {t('sc_zxing')}
             </div>
           )}
+          {status === 'nocam' && (
+            <div className="callout small" style={{ marginBottom: 10 }}>
+              <Info size={15} style={{ display: 'inline', marginRight: 6 }} />
+              {camError || t('sc_unsupported')}
+            </div>
