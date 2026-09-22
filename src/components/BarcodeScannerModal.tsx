@@ -297,3 +297,8 @@ export function BarcodeScannerModal() {
 
           {unknownCode && (
             <div style={{ marginTop: 12 }}>
+              <div className="callout amber small">
+                <Info size={15} style={{ display: 'inline', marginRight: 6 }} />
+                <b>{unknownCode}</b> — {t('sc_unknown')}
+              </div>
+              <div className="row" style={{ marginTop: 8 }}>
