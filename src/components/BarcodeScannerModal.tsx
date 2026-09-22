@@ -207,3 +207,9 @@ export function BarcodeScannerModal() {
               ref={videoRef}
               playsInline
               muted
+              style={{
+                width: '100%',
+                maxHeight: 260,
+                display: status === 'nocam' ? 'none' : 'block',
+                objectFit: 'cover',
+              }}
