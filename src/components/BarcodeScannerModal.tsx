@@ -281,3 +281,8 @@ export function BarcodeScannerModal() {
             ))}
           </div>
 
+          {invalidMsg && (
+            <div className="callout red small" style={{ marginTop: 12 }}>
+              <AlertTriangle size={15} style={{ display: 'inline', marginRight: 6 }} />
+              {invalidMsg}
+            </div>
