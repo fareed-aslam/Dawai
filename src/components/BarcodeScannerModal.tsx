@@ -286,3 +286,8 @@ export function BarcodeScannerModal() {
               <AlertTriangle size={15} style={{ display: 'inline', marginRight: 6 }} />
               {invalidMsg}
             </div>
+          )}
+
+          {foundBrand && (
+            <div className="callout mint small" style={{ marginTop: 12 }}>
+              <CheckCircle2 size={15} style={{ display: 'inline', marginRight: 6 }} />
