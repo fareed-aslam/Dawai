@@ -276,3 +276,8 @@ export function BarcodeScannerModal() {
                   handleCode(s.code);
                 }}
               >
+                {s.label}
+              </button>
+            ))}
+          </div>
+
