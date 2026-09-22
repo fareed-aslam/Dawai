@@ -202,3 +202,8 @@ export function BarcodeScannerModal() {
             {t('sc_lead')}
           </p>
 
+          <div style={{ position: 'relative', borderRadius: 12, overflow: 'hidden', background: '#0e2b27', marginBottom: 8 }}>
+            <video
+              ref={videoRef}
+              playsInline
+              muted
