@@ -255,3 +255,8 @@ export function BarcodeScannerModal() {
               value={manual}
               onChange={e => setManual(e.target.value)}
               onKeyDown={e => e.key === 'Enter' && handleCode(manual)}
+              placeholder="8964000110015"
+              style={{ flex: 1, minWidth: 160 }}
+            />
+            <button className="btn" onClick={() => handleCode(manual)}>
+              <Search size={16} /> {t('sc_lookup')}
