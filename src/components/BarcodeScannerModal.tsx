@@ -249,3 +249,9 @@ export function BarcodeScannerModal() {
           <label className="f">{t('sc_manual')}</label>
           <div className="row">
             <input
+              type="text"
+              inputMode="numeric"
+              maxLength={14}
+              value={manual}
+              onChange={e => setManual(e.target.value)}
+              onKeyDown={e => e.key === 'Enter' && handleCode(manual)}
