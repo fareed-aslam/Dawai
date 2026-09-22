@@ -192,3 +192,8 @@ export function BarcodeScannerModal() {
             className="btn ghost sm"
             style={{ marginLeft: 'auto', padding: 6 }}
             onClick={() => setScannerOpen(false)}
+          >
+            <X size={18} />
+          </button>
+        </div>
+
