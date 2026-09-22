@@ -197,3 +197,8 @@ export function BarcodeScannerModal() {
           </button>
         </div>
 
+        <div style={{ padding: '16px 22px 24px' }}>
+          <p className="small muted" style={{ margin: '0 0 12px' }}>
+            {t('sc_lead')}
+          </p>
+
