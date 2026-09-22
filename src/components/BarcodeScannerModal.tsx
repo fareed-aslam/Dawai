@@ -234,3 +234,8 @@ export function BarcodeScannerModal() {
             </div>
           )}
           {status === 'zxing' && (
+            <div className="callout mint small" style={{ marginBottom: 10 }}>
+              <Camera size={15} style={{ display: 'inline', marginRight: 6 }} />
+              {t('sc_zxing')}
+            </div>
+          )}
