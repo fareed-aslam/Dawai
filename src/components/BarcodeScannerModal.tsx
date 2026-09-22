@@ -260,3 +260,8 @@ export function BarcodeScannerModal() {
             />
             <button className="btn" onClick={() => handleCode(manual)}>
               <Search size={16} /> {t('sc_lookup')}
+            </button>
+          </div>
+
+          <div className="row" style={{ marginTop: 8 }}>
+            <span className="small muted">Sample GTINs:</span>
