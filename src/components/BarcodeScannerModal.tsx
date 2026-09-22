@@ -213,3 +213,8 @@ export function BarcodeScannerModal() {
                 display: status === 'nocam' ? 'none' : 'block',
                 objectFit: 'cover',
               }}
+            />
+            {status !== 'nocam' && (
+              <div
+                style={{
+                  position: 'absolute',
