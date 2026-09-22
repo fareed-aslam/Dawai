@@ -218,3 +218,8 @@ export function BarcodeScannerModal() {
               <div
                 style={{
                   position: 'absolute',
+                  inset: '18% 12%',
+                  border: '2px solid var(--mint)',
+                  borderRadius: 12,
+                  pointerEvents: 'none',
+                  boxShadow: '0 0 0 999px rgba(14,43,39,0.28)',
