@@ -244,3 +244,8 @@ export function BarcodeScannerModal() {
               <Info size={15} style={{ display: 'inline', marginRight: 6 }} />
               {camError || t('sc_unsupported')}
             </div>
+          )}
+
+          <label className="f">{t('sc_manual')}</label>
+          <div className="row">
+            <input
