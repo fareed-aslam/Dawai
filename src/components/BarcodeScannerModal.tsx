@@ -228,3 +228,9 @@ export function BarcodeScannerModal() {
             )}
           </div>
 
+          {status === 'native' && (
+            <div className="small muted" style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 10 }}>
+              <Camera size={15} style={{ color: 'var(--mint)' }} /> {t('sc_scanning')} (Native BarcodeDetector)
+            </div>
+          )}
+          {status === 'zxing' && (
