@@ -34,3 +34,9 @@ export function OcrPrescriptionModal() {
 
   const runParse = (text: string) => {
     setRawText(text);
+    const result = parseOcrPrescriptionText(text, brands, molecules);
+    setParsed(result);
+  };
+
+  const handleFile = async (file: File | undefined) => {
+    if (!file) return;
