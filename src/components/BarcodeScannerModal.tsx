@@ -328,3 +328,8 @@ export function BarcodeScannerModal() {
             </div>
           )}
 
+          <div className="row" style={{ marginTop: 16 }}>
+            <button className="btn ghost" onClick={() => setScannerOpen(false)}>
+              <X size={16} /> {t('close')}
+            </button>
+          </div>
