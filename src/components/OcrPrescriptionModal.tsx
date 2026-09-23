@@ -77,3 +77,8 @@ export function OcrPrescriptionModal() {
       dx: parsed.dx || '',
       items: parsed.items.map(it => ({
         brand: it.brand,
+        dose: it.dose,
+        freq: it.freq,
+        days: it.days,
+        start: it.start,
+      })),
