@@ -307,3 +307,8 @@ export function BarcodeScannerModal() {
                   onChange={e => setLinkBrand(e.target.value)}
                   style={{ flex: 1, minWidth: 200 }}
                 >
+                  {brands.map(b => (
+                    <option key={b.id} value={b.id}>
+                      {b.name} {b.strength} ({t('f_' + b.form)})
+                    </option>
+                  ))}
