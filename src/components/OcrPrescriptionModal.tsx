@@ -29,3 +29,8 @@ export function OcrPrescriptionModal() {
   const [rawText, setRawText] = useState('');
   const [parsed, setParsed] = useState<OcrParseResult | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
+
+  if (!ocrModalOpen) return null;
+
+  const runParse = (text: string) => {
+    setRawText(text);
