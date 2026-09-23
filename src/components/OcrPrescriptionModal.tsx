@@ -19,3 +19,8 @@ export function OcrPrescriptionModal() {
     brands,
     molecules,
     t,
+    toast,
+  } = useDawai();
+
+  const router = useRouter();
+  const [ocrLang, setOcrLang] = useState<'eng' | 'eng+urd'>('eng');
