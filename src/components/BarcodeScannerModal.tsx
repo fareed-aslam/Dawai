@@ -312,3 +312,9 @@ export function BarcodeScannerModal() {
                       {b.name} {b.strength} ({t('f_' + b.form)})
                     </option>
                   ))}
+                </select>
+                <button
+                  className="btn sm"
+                  onClick={() => {
+                    if (!linkBrand) return;
+                    linkGtin(unknownCode, linkBrand);
