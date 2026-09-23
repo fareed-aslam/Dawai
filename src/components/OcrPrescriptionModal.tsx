@@ -108,3 +108,9 @@ export function OcrPrescriptionModal() {
             <Camera size={20} style={{ color: 'var(--mint)' }} /> {t('ocr_title')}
           </h2>
           <button
+            className="btn ghost sm"
+            style={{ marginLeft: 'auto', padding: 6 }}
+            onClick={() => setOcrModalOpen(false)}
+          >
+            <X size={18} />
+          </button>
