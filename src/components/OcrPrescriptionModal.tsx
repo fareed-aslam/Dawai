@@ -119,3 +119,8 @@ export function OcrPrescriptionModal() {
         <div style={{ padding: '16px 22px 24px' }}>
           <p className="small muted" style={{ margin: '0 0 12px' }}>
             {t('ocr_lead')}
+          </p>
+
+          <div className="row" style={{ marginBottom: 12, justifyContent: 'space-between' }}>
+            <div className="row">
+              <label className="btn" style={{ cursor: 'pointer' }}>
