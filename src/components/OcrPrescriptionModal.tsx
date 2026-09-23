@@ -24,3 +24,8 @@ export function OcrPrescriptionModal() {
 
   const router = useRouter();
   const [ocrLang, setOcrLang] = useState<'eng' | 'eng+urd'>('eng');
+  const [running, setRunning] = useState(false);
+  const [progress, setProgress] = useState(0);
+  const [rawText, setRawText] = useState('');
+  const [parsed, setParsed] = useState<OcrParseResult | null>(null);
+  const [previewUrl, setPreviewUrl] = useState<string | null>(null);
