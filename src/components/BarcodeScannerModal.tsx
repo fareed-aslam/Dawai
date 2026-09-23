@@ -302,3 +302,8 @@ export function BarcodeScannerModal() {
                 <b>{unknownCode}</b> — {t('sc_unknown')}
               </div>
               <div className="row" style={{ marginTop: 8 }}>
+                <select
+                  value={linkBrand}
+                  onChange={e => setLinkBrand(e.target.value)}
+                  style={{ flex: 1, minWidth: 200 }}
+                >
