@@ -82,3 +82,8 @@ export function OcrPrescriptionModal() {
         days: it.days,
         start: it.start,
       })),
+    });
+    setOcrModalOpen(false);
+    toast(`${parsed.items.length} medicines pre-filled in prescription form`, 'ok');
+    router.push('/prescriptions?new=1');
+  };
