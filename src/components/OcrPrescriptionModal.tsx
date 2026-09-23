@@ -98,3 +98,8 @@ export function OcrPrescriptionModal() {
             display: 'flex',
             alignItems: 'center',
             gap: 10,
+            position: 'sticky',
+            top: 0,
+            background: '#fff',
+            zIndex: 1,
+          }}
