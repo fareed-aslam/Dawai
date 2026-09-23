@@ -71,3 +71,9 @@ export function OcrPrescriptionModal() {
     }
     setOcrDraftRx({
       who: 'me',
+      name: '',
+      doctor: parsed.doctor || '',
+      date: dkey(todayDate()),
+      dx: parsed.dx || '',
+      items: parsed.items.map(it => ({
+        brand: it.brand,
