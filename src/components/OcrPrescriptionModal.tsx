@@ -8,3 +8,8 @@ import {
   parseOcrPrescriptionText,
   SAMPLE_OCR_PRESCRIPTIONS,
   type OcrParseResult,
+} from '@/lib/ocrParser';
+import { dkey, todayDate } from '@/lib/utils';
+
+export function OcrPrescriptionModal() {
+  const {
