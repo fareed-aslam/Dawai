@@ -114,3 +114,8 @@ export function OcrPrescriptionModal() {
           >
             <X size={18} />
           </button>
+        </div>
+
+        <div style={{ padding: '16px 22px 24px' }}>
+          <p className="small muted" style={{ margin: '0 0 12px' }}>
+            {t('ocr_lead')}
