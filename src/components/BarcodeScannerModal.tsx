@@ -323,3 +323,8 @@ export function BarcodeScannerModal() {
                   }}
                 >
                   <Save size={14} /> {t('sc_link')}
+                </button>
+              </div>
+            </div>
+          )}
+
