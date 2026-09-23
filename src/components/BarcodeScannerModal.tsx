@@ -333,3 +333,8 @@ export function BarcodeScannerModal() {
               <X size={16} /> {t('close')}
             </button>
           </div>
+        </div>
+      </div>
+    </div>
+  );
+}
