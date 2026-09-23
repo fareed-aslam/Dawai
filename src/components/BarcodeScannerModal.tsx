@@ -318,3 +318,8 @@ export function BarcodeScannerModal() {
                   onClick={() => {
                     if (!linkBrand) return;
                     linkGtin(unknownCode, linkBrand);
+                    toast(`${t('sc_linked')} ${brMap[linkBrand]?.name}`, 'ok');
+                    handleCode(unknownCode);
+                  }}
+                >
+                  <Save size={14} /> {t('sc_link')}
