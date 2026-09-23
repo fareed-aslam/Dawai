@@ -40,3 +40,8 @@ export function OcrPrescriptionModal() {
 
   const handleFile = async (file: File | undefined) => {
     if (!file) return;
+    setPreviewUrl(URL.createObjectURL(file));
+    setRunning(true);
+    setProgress(5);
+    setParsed(null);
+
