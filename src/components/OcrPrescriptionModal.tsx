@@ -13,3 +13,9 @@ import { dkey, todayDate } from '@/lib/utils';
 
 export function OcrPrescriptionModal() {
   const {
+    ocrModalOpen,
+    setOcrModalOpen,
+    setOcrDraftRx,
+    brands,
+    molecules,
+    t,
