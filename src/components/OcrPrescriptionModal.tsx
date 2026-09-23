@@ -87,3 +87,8 @@ export function OcrPrescriptionModal() {
     toast(`${parsed.items.length} medicines pre-filled in prescription form`, 'ok');
     router.push('/prescriptions?new=1');
   };
+
+  return (
+    <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setOcrModalOpen(false)}>
+      <div className="modal-box wide" role="dialog" aria-modal="true">
+        <div
