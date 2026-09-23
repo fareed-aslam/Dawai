@@ -61,3 +61,8 @@ export function OcrPrescriptionModal() {
     } finally {
       setRunning(false);
       setProgress(100);
+    }
+  };
+
+  const applyToRxForm = () => {
+    if (!parsed || !parsed.items.length) {
