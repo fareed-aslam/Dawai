@@ -66,3 +66,8 @@ export function OcrPrescriptionModal() {
 
   const applyToRxForm = () => {
     if (!parsed || !parsed.items.length) {
+      toast('No medicines matched yet — edit the text or pick a sample.', 'bad');
+      return;
+    }
+    setOcrDraftRx({
+      who: 'me',
