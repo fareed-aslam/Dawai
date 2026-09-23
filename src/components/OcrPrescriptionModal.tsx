@@ -56,3 +56,8 @@ export function OcrPrescriptionModal() {
       });
       runParse(data.text || '');
       toast('Prescription text extracted!', 'ok');
+    } catch {
+      toast('OCR failed — try a clearer photo or paste/edit text below.', 'bad');
+    } finally {
+      setRunning(false);
+      setProgress(100);
