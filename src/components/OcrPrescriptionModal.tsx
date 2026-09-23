@@ -103,3 +103,8 @@ export function OcrPrescriptionModal() {
             background: '#fff',
             zIndex: 1,
           }}
+        >
+          <h2 style={{ fontSize: '1.2rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Camera size={20} style={{ color: 'var(--mint)' }} /> {t('ocr_title')}
+          </h2>
+          <button
