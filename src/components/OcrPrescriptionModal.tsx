@@ -50,3 +50,9 @@ export function OcrPrescriptionModal() {
       const { data } = await Tesseract.recognize(file, ocrLang, {
         logger: m => {
           if (m.status === 'recognizing text' && typeof m.progress === 'number') {
+            setProgress(Math.round(m.progress * 100));
+          }
+        },
+      });
+      runParse(data.text || '');
+      toast('Prescription text extracted!', 'ok');
