@@ -182,3 +182,8 @@ export function OcrPrescriptionModal() {
                 alt="Prescription preview"
                 style={{ maxHeight: 180, borderRadius: 10, border: '1px solid var(--line)' }}
               />
+            </div>
+          )}
+
+          <div className="two">
+            <div>
