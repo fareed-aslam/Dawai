@@ -256,3 +256,8 @@ export function OcrPrescriptionModal() {
           <div className="row" style={{ marginTop: 18, justifyContent: 'flex-end' }}>
             <button className="btn ghost" onClick={() => setOcrModalOpen(false)}>
               {t('cancel')}
+            </button>
+            <button className="btn" disabled={!parsed?.items.length} onClick={applyToRxForm}>
+              <CheckCircle2 size={16} /> {t('ocr_apply')}
+            </button>
+          </div>
