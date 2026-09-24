@@ -172,3 +172,8 @@ export function OcrPrescriptionModal() {
                 <i className="mint" style={{ width: `${progress}%` }} />
               </div>
             </div>
+          )}
+
+          {previewUrl && (
+            <div style={{ marginBottom: 12 }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
