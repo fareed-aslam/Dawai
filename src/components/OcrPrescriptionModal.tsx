@@ -198,3 +198,8 @@ export function OcrPrescriptionModal() {
                 style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: '0.82rem' }}
               />
             </div>
+
+            <div>
+              <label className="f" style={{ marginTop: 0 }}>
+                {t('ocr_detected')} ({parsed?.items.length || 0})
+              </label>
