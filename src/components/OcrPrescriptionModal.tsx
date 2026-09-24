@@ -177,3 +177,8 @@ export function OcrPrescriptionModal() {
           {previewUrl && (
             <div style={{ marginBottom: 12 }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={previewUrl}
+                alt="Prescription preview"
+                style={{ maxHeight: 180, borderRadius: 10, border: '1px solid var(--line)' }}
+              />
