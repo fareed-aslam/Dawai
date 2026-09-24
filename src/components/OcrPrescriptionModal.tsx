@@ -224,3 +224,9 @@ export function OcrPrescriptionModal() {
                     </div>
                   )}
                   {parsed.items.map((it, idx) => (
+                    <div
+                      key={idx}
+                      style={{
+                        border: '1px solid var(--line)',
+                        borderRadius: 11,
+                        padding: '9px 12px',
