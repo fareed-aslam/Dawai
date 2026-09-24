@@ -150,3 +150,9 @@ export function OcrPrescriptionModal() {
                   type="button"
                   className="btn ghost sm"
                   onClick={() => {
+                    setPreviewUrl(null);
+                    runParse(s.text);
+                  }}
+                >
+                  <Sparkles size={14} /> {t('ocr_sample')} #{idx + 1}
+                </button>
