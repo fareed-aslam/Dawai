@@ -13,3 +13,9 @@ interface EnrichedPharmacy {
   avgPrice?: number;
   mrp?: number;
   distKm?: number;
+}
+
+export function PharmacyMapModal({
+  open,
+  onClose,
+  molecule,
