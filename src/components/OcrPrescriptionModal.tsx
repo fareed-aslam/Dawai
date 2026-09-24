@@ -135,3 +135,8 @@ export function OcrPrescriptionModal() {
               </label>
               <select
                 value={ocrLang}
+                onChange={e => setOcrLang(e.target.value as 'eng' | 'eng+urd')}
+                style={{ width: 'auto', minHeight: 40 }}
+                aria-label={t('ocr_lang_mode')}
+              >
+                <option value="eng">English (fast)</option>
