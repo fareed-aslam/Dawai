@@ -166,3 +166,9 @@ export function OcrPrescriptionModal() {
                 <Loader2 size={18} className="animate-spin" style={{ color: 'var(--mint-deep)' }} />
                 <b>
                   {t('ocr_running')} ({progress}%)
+                </b>
+              </div>
+              <div className="meter" style={{ marginTop: 8 }}>
+                <i className="mint" style={{ width: `${progress}%` }} />
+              </div>
+            </div>
