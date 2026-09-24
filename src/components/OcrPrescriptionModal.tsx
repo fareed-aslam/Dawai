@@ -140,3 +140,8 @@ export function OcrPrescriptionModal() {
                 aria-label={t('ocr_lang_mode')}
               >
                 <option value="eng">English (fast)</option>
+                <option value="eng+urd">English + Urdu (eng+urd)</option>
+              </select>
+            </div>
+            <div className="row">
+              {SAMPLE_OCR_PRESCRIPTIONS.map((s, idx) => (
