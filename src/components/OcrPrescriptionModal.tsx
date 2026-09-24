@@ -145,3 +145,8 @@ export function OcrPrescriptionModal() {
             </div>
             <div className="row">
               {SAMPLE_OCR_PRESCRIPTIONS.map((s, idx) => (
+                <button
+                  key={idx}
+                  type="button"
+                  className="btn ghost sm"
+                  onClick={() => {
