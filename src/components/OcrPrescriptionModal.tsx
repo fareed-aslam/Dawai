@@ -230,3 +230,8 @@ export function OcrPrescriptionModal() {
                         border: '1px solid var(--line)',
                         borderRadius: 11,
                         padding: '9px 12px',
+                        background: 'var(--tint)',
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        gap: 8,
