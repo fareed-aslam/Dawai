@@ -187,3 +187,9 @@ export function OcrPrescriptionModal() {
 
           <div className="two">
             <div>
+              <label className="f" style={{ marginTop: 0 }}>
+                <FileText size={13} style={{ display: 'inline', marginRight: 4 }} /> {t('ocr_raw')} (editable)
+              </label>
+              <textarea
+                rows={7}
+                value={rawText}
