@@ -193,3 +193,8 @@ export function OcrPrescriptionModal() {
               <textarea
                 rows={7}
                 value={rawText}
+                onChange={e => runParse(e.target.value)}
+                placeholder="OCR text appears here — or type/paste prescription lines like: Tab Augmentin 625mg BD x 7 days"
+                style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: '0.82rem' }}
+              />
+            </div>
