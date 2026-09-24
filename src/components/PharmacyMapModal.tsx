@@ -8,3 +8,8 @@ import { rs } from '@/lib/utils';
 import type { Molecule, PharmacyLocation, PriceObservation } from '@/types/dawai';
 
 interface EnrichedPharmacy {
+  loc: PharmacyLocation;
+  obs: PriceObservation[];
+  avgPrice?: number;
+  mrp?: number;
+  distKm?: number;
