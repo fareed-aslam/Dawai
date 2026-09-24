@@ -203,3 +203,8 @@ export function OcrPrescriptionModal() {
               <label className="f" style={{ marginTop: 0 }}>
                 {t('ocr_detected')} ({parsed?.items.length || 0})
               </label>
+              {!parsed || parsed.items.length === 0 ? (
+                <div className="empty" style={{ padding: '24px 14px' }}>
+                  Upload a prescription photo or click <b>{t('ocr_sample')}</b> to test fuzzy brand/molecule matching.
+                </div>
+              ) : (
