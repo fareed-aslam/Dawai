@@ -156,3 +156,8 @@ export function OcrPrescriptionModal() {
                 >
                   <Sparkles size={14} /> {t('ocr_sample')} #{idx + 1}
                 </button>
+              ))}
+            </div>
+          </div>
+
+          {running && (
