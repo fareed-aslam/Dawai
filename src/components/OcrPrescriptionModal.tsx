@@ -240,3 +240,8 @@ export function OcrPrescriptionModal() {
                       <div>
                         <b>
                           {it.brandName} {it.strength}
+                        </b>
+                        <div className="small muted">
+                          {it.dose} unit · {it.freq}×/day · {it.days} days (from &ldquo;{it.matchedText}&rdquo;)
+                        </div>
+                      </div>
