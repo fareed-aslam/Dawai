@@ -235,3 +235,8 @@ export function OcrPrescriptionModal() {
                         justifyContent: 'space-between',
                         alignItems: 'center',
                         gap: 8,
+                      }}
+                    >
+                      <div>
+                        <b>
+                          {it.brandName} {it.strength}
