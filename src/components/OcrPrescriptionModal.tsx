@@ -129,3 +129,9 @@ export function OcrPrescriptionModal() {
                   type="file"
                   accept="image/*"
                   capture="environment"
+                  style={{ display: 'none' }}
+                  onChange={e => handleFile(e.target.files?.[0])}
+                />
+              </label>
+              <select
+                value={ocrLang}
