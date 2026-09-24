@@ -245,3 +245,9 @@ export function OcrPrescriptionModal() {
                           {it.dose} unit · {it.freq}×/day · {it.days} days (from &ldquo;{it.matchedText}&rdquo;)
                         </div>
                       </div>
+                      <span className="pill mint">{it.confidence}% match</span>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
