@@ -124,3 +124,8 @@ export function OcrPrescriptionModal() {
           <div className="row" style={{ marginBottom: 12, justifyContent: 'space-between' }}>
             <div className="row">
               <label className="btn" style={{ cursor: 'pointer' }}>
+                <Upload size={16} /> {t('ocr_upload')}
+                <input
+                  type="file"
+                  accept="image/*"
+                  capture="environment"
