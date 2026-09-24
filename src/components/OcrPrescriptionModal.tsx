@@ -208,3 +208,9 @@ export function OcrPrescriptionModal() {
                   Upload a prescription photo or click <b>{t('ocr_sample')}</b> to test fuzzy brand/molecule matching.
                 </div>
               ) : (
+                <div style={{ display: 'grid', gap: 8 }}>
+                  {(parsed.doctor || parsed.dx) && (
+                    <div className="callout small">
+                      {parsed.doctor && (
+                        <div>
+                          <b>Doctor:</b> {parsed.doctor}
