@@ -261,3 +261,8 @@ export function OcrPrescriptionModal() {
               <CheckCircle2 size={16} /> {t('ocr_apply')}
             </button>
           </div>
+        </div>
+      </div>
+    </div>
+  );
+}
