@@ -219,3 +219,8 @@ export function OcrPrescriptionModal() {
                       {parsed.dx && (
                         <div>
                           <b>Dx:</b> {parsed.dx}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                  {parsed.items.map((it, idx) => (
