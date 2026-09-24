@@ -251,3 +251,8 @@ export function OcrPrescriptionModal() {
                 </div>
               )}
             </div>
+          </div>
+
+          <div className="row" style={{ marginTop: 18, justifyContent: 'flex-end' }}>
+            <button className="btn ghost" onClick={() => setOcrModalOpen(false)}>
+              {t('cancel')}
