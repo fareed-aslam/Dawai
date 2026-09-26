@@ -35,3 +35,8 @@ export function PharmacyMapModal({
 
   const molObs = useMemo(
     () =>
+      allPrices.filter(
+        r => brMap[r.brand]?.mol === molecule.id && r.status !== 'rejected'
+      ),
+    [allPrices, brMap, molecule.id]
+  );
