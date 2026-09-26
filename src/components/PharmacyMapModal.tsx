@@ -29,3 +29,9 @@ export function PharmacyMapModal({
   const mapInstanceRef = useRef<import('leaflet').Map | null>(null);
 
   const [city, setCity] = useState<string>('Pakistan');
+  const [obsOnly, setObsOnly] = useState(true);
+  const [userPos, setUserPos] = useState<{ lat: number; lng: number } | null>(null);
+  const [locating, setLocating] = useState(false);
+
+  const molObs = useMemo(
+    () =>
