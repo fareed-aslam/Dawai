@@ -40,3 +40,8 @@ export function PharmacyMapModal({
       ),
     [allPrices, brMap, molecule.id]
   );
+
+  const items: EnrichedPharmacy[] = useMemo(() => {
+    const map = new Map<string, EnrichedPharmacy>();
+
+    // Start with pharmacies from observations for this molecule
