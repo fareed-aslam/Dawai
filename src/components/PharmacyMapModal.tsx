@@ -45,3 +45,8 @@ export function PharmacyMapModal({
     const map = new Map<string, EnrichedPharmacy>();
 
     // Start with pharmacies from observations for this molecule
+    molObs.forEach(obs => {
+      const loc = matchPharmacyLocation(obs.pharmacy, obs.city);
+      if (!loc) return;
+      const existing = map.get(loc.id);
+      if (existing) {
