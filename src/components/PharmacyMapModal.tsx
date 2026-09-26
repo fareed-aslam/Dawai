@@ -24,3 +24,8 @@ export function PharmacyMapModal({
   onClose: () => void;
   molecule: Molecule;
 }) {
+  const { allPrices, brMap, t, toast } = useDawai();
+  const mapContainerRef = useRef<HTMLDivElement | null>(null);
+  const mapInstanceRef = useRef<import('leaflet').Map | null>(null);
+
+  const [city, setCity] = useState<string>('Pakistan');
