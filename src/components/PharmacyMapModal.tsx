@@ -19,3 +19,8 @@ export function PharmacyMapModal({
   open,
   onClose,
   molecule,
+}: {
+  open: boolean;
+  onClose: () => void;
+  molecule: Molecule;
+}) {
