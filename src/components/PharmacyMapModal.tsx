@@ -188,3 +188,8 @@ export function PharmacyMapModal({
       setTimeout(() => map.invalidateSize(), 120);
     }
 
+    renderMap();
+
+    return () => {
+      active = false;
+      if (mapInstanceRef.current) {
