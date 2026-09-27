@@ -262,3 +262,8 @@ export function PharmacyMapModal({
           </div>
 
           <div
+            ref={mapContainerRef}
+            style={{
+              height: 340,
+              width: '100%',
+              borderRadius: 14,
