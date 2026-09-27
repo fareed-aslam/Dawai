@@ -119,3 +119,8 @@ export function PharmacyMapModal({
 
       if (mapInstanceRef.current) {
         mapInstanceRef.current.remove();
+        mapInstanceRef.current = null;
+      }
+
+      const center = userPos
+        ? { lat: userPos.lat, lng: userPos.lng, zoom: 11 }
