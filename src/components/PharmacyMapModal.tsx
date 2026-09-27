@@ -167,3 +167,8 @@ export function PharmacyMapModal({
           .map(o => {
             const b = brMap[o.brand];
             return `<div style="margin-top:4px;font-size:12px"><b>${b?.name || o.brand}</b>: Rs ${o.price} <span style="color:#5f7a75">(${o.date})</span></div>`;
+          })
+          .join('');
+
+        marker.bindPopup(
+          `<div style="min-width:180px">
