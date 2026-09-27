@@ -214,3 +214,9 @@ export function PharmacyMapModal({
             position: 'sticky',
             top: 0,
             background: '#fff',
+            zIndex: 10,
+          }}
+        >
+          <h2 style={{ fontSize: '1.2rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <MapPin size={20} style={{ color: 'var(--mint)' }} /> {t('map_title')} · {molecule.en}
+          </h2>
