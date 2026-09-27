@@ -299,3 +299,8 @@ export function PharmacyMapModal({
                   alignItems: 'center',
                   gap: 10,
                   flexWrap: 'wrap',
+                  background: '#fff',
+                }}
+              >
+                <div>
+                  <div className="row" style={{ gap: 6 }}>
