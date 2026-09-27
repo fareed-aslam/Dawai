@@ -241,3 +241,8 @@ export function PharmacyMapModal({
                   setUserPos(null);
                   setCity(e.target.value);
                 }}
+                style={{ width: 'auto', minHeight: 36, padding: '6px 10px' }}
+                aria-label={t('map_city')}
+              >
+                {Object.keys(CITY_CENTERS).map(c => (
+                  <option key={c} value={c}>
