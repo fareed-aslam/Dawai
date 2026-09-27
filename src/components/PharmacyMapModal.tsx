@@ -198,3 +198,9 @@ export function PharmacyMapModal({
       }
     };
   }, [open, items, city, userPos, brMap]);
+
+  if (!open) return null;
+
+  return (
+    <div className="modal-scrim" onClick={e => e.target === e.currentTarget && onClose()}>
+      <div className="modal-box wide" role="dialog" aria-modal="true">
