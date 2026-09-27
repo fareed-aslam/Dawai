@@ -288,3 +288,9 @@ export function PharmacyMapModal({
 
           <div style={{ display: 'grid', gap: 8, maxHeight: 220, overflowY: 'auto' }}>
             {items.map(({ loc, obs, avgPrice, mrp, distKm }) => (
+              <div
+                key={loc.id}
+                style={{
+                  border: '1px solid var(--line)',
+                  borderRadius: 12,
+                  padding: '10px 14px',
