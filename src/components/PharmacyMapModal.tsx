@@ -124,3 +124,9 @@ export function PharmacyMapModal({
 
       const center = userPos
         ? { lat: userPos.lat, lng: userPos.lng, zoom: 11 }
+        : CITY_CENTERS[city] || CITY_CENTERS.Pakistan;
+
+      const map = L.map(mapContainerRef.current, {
+        center: [center.lat, center.lng],
+        zoom: center.zoom,
+        scrollWheelZoom: true,
