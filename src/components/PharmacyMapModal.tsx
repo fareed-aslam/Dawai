@@ -172,3 +172,8 @@ export function PharmacyMapModal({
 
         marker.bindPopup(
           `<div style="min-width:180px">
+            <div style="font-weight:800;font-size:14px;color:#0e2b27">${loc.name}</div>
+            <div style="font-size:12px;color:#5f7a75">${loc.address}</div>
+            <div style="font-size:11px;margin-top:3px">${loc.hours} · ${loc.phone}</div>
+            ${obsLines || '<div style="margin-top:4px;font-size:12px;color:#5f7a75">No price log for this molecule yet</div>'}
+          </div>`
