@@ -82,3 +82,8 @@ export function PharmacyMapModal({
     }
 
     return list.sort((a, b) => {
+      if (a.distKm != null && b.distKm != null) return a.distKm - b.distKm;
+      return b.obs.length - a.obs.length;
+    });
+  }, [brMap, city, molObs, obsOnly, userPos]);
+
