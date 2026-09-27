@@ -304,3 +304,8 @@ export function PharmacyMapModal({
               >
                 <div>
                   <div className="row" style={{ gap: 6 }}>
+                    <b>{loc.name}</b>
+                    <span className="pill">{loc.city}</span>
+                    {loc.verified24h && <span className="pill mint">24h</span>}
+                    {distKm != null && (
+                      <span className="pill blue">
