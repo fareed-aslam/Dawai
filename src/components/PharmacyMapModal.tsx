@@ -251,3 +251,9 @@ export function PharmacyMapModal({
                 ))}
               </select>
             </div>
+
+            <button
+              type="button"
+              className={`chip ${obsOnly ? 'on' : ''}`}
+              onClick={() => setObsOnly(v => !v)}
+            >
