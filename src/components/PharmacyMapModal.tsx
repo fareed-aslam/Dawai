@@ -109,3 +109,8 @@ export function PharmacyMapModal({
   };
 
   // Mount & update Leaflet map dynamically on the client
+  useEffect(() => {
+    if (!open || !mapContainerRef.current) return;
+    let active = true;
+
+    async function renderMap() {
