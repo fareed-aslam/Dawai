@@ -267,3 +267,8 @@ export function PharmacyMapModal({
               height: 340,
               width: '100%',
               borderRadius: 14,
+              border: '1px solid var(--line)',
+              overflow: 'hidden',
+              marginBottom: 14,
+              zIndex: 1,
+            }}
