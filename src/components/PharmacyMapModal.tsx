@@ -87,3 +87,9 @@ export function PharmacyMapModal({
     });
   }, [brMap, city, molObs, obsOnly, userPos]);
 
+  const handleLocate = () => {
+    if (!navigator.geolocation) {
+      toast(t('map_no_geo'), 'bad');
+      return;
+    }
+    setLocating(true);
