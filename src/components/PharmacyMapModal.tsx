@@ -235,3 +235,9 @@ export function PharmacyMapModal({
               <button className="btn sm" onClick={handleLocate} disabled={locating}>
                 <LocateFixed size={15} /> {locating ? 'Locating…' : t('map_locate')}
               </button>
+              <select
+                value={city}
+                onChange={e => {
+                  setUserPos(null);
+                  setCity(e.target.value);
+                }}
