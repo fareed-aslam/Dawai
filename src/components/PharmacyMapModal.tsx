@@ -225,3 +225,8 @@ export function PharmacyMapModal({
           </button>
         </div>
 
+        <div style={{ padding: '14px 22px 22px' }}>
+          <p className="small muted" style={{ margin: '0 0 12px' }}>
+            {t('map_lead')}
+          </p>
+
