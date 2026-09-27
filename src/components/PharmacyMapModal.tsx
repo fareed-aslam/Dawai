@@ -93,3 +93,8 @@ export function PharmacyMapModal({
       return;
     }
     setLocating(true);
+    navigator.geolocation.getCurrentPosition(
+      pos => {
+        setUserPos({ lat: pos.coords.latitude, lng: pos.coords.longitude });
+        setCity('Pakistan');
+        setLocating(false);
