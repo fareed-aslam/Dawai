@@ -177,3 +177,9 @@ export function PharmacyMapModal({
             <div style="font-size:11px;margin-top:3px">${loc.hours} · ${loc.phone}</div>
             ${obsLines || '<div style="margin-top:4px;font-size:12px;color:#5f7a75">No price log for this molecule yet</div>'}
           </div>`
+        );
+      });
+
+      if (!userPos && city === 'Pakistan' && bounds.length > 1) {
+        map.fitBounds(bounds, { padding: [30, 30], maxZoom: 12 });
+      }
