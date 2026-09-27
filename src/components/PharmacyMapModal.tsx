@@ -77,3 +77,8 @@ export function PharmacyMapModal({
       return entry;
     });
 
+    if (city !== 'Pakistan') {
+      list = list.filter(x => x.loc.city.toLowerCase() === city.toLowerCase());
+    }
+
+    return list.sort((a, b) => {
