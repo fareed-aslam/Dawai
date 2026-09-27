@@ -278,3 +278,8 @@ export function PharmacyMapModal({
             <span>
               <i style={{ background: 'var(--mint)' }} /> {t('sp_below')}
             </span>
+            <span>
+              <i style={{ background: 'var(--coral)' }} /> {t('sp_above')}
+            </span>
+            <span>
+              <i style={{ background: 'var(--muted)' }} /> Directory pharmacy
