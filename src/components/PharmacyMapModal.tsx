@@ -272,3 +272,9 @@ export function PharmacyMapModal({
               marginBottom: 14,
               zIndex: 1,
             }}
+          />
+
+          <div className="legend" style={{ marginBottom: 12 }}>
+            <span>
+              <i style={{ background: 'var(--mint)' }} /> {t('sp_below')}
+            </span>
