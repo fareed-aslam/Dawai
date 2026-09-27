@@ -98,3 +98,8 @@ export function PharmacyMapModal({
         setUserPos({ lat: pos.coords.latitude, lng: pos.coords.longitude });
         setCity('Pakistan');
         setLocating(false);
+        toast('Location detected — sorted pharmacies by distance', 'ok');
+      },
+      () => {
+        setLocating(false);
+        toast(t('map_no_geo'));
