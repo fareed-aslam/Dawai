@@ -103,3 +103,9 @@ export function PharmacyMapModal({
       () => {
         setLocating(false);
         toast(t('map_no_geo'));
+      },
+      { timeout: 8000 }
+    );
+  };
+
+  // Mount & update Leaflet map dynamically on the client
