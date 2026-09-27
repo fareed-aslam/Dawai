@@ -246,3 +246,8 @@ export function PharmacyMapModal({
               >
                 {Object.keys(CITY_CENTERS).map(c => (
                   <option key={c} value={c}>
+                    {c === 'Pakistan' ? t('map_all_pk') : c}
+                  </option>
+                ))}
+              </select>
+            </div>
