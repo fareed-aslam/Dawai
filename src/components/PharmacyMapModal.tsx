@@ -230,3 +230,8 @@ export function PharmacyMapModal({
             {t('map_lead')}
           </p>
 
+          <div className="row" style={{ marginBottom: 12, justifyContent: 'space-between' }}>
+            <div className="row">
+              <button className="btn sm" onClick={handleLocate} disabled={locating}>
+                <LocateFixed size={15} /> {locating ? 'Locating…' : t('map_locate')}
+              </button>
