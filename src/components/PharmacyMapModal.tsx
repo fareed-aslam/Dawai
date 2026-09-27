@@ -135,3 +135,8 @@ export function PharmacyMapModal({
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap contributors',
         maxZoom: 19,
+      }).addTo(map);
+
+      if (userPos) {
+        L.circleMarker([userPos.lat, userPos.lng], {
+          radius: 9,
