@@ -114,3 +114,8 @@ export function PharmacyMapModal({
     let active = true;
 
     async function renderMap() {
+      const L = (await import('leaflet')).default;
+      if (!active || !mapContainerRef.current) return;
+
+      if (mapInstanceRef.current) {
+        mapInstanceRef.current.remove();
