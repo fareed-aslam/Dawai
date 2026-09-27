@@ -257,3 +257,8 @@ export function PharmacyMapModal({
               className={`chip ${obsOnly ? 'on' : ''}`}
               onClick={() => setObsOnly(v => !v)}
             >
+              {t('map_obs_only')} ({molObs.length})
+            </button>
+          </div>
+
+          <div
