@@ -161,3 +161,9 @@ export function PharmacyMapModal({
           weight: 2.5,
           fillOpacity: 0.95,
         }).addTo(map);
+
+        const obsLines = obs
+          .slice(0, 3)
+          .map(o => {
+            const b = brMap[o.brand];
+            return `<div style="margin-top:4px;font-size:12px"><b>${b?.name || o.brand}</b>: Rs ${o.price} <span style="color:#5f7a75">(${o.date})</span></div>`;
