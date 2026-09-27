@@ -61,3 +61,8 @@ export function PharmacyMapModal({
       PHARMACIES.forEach(loc => {
         if (!map.has(loc.id)) {
           map.set(loc.id, { loc, obs: [] });
+        }
+      });
+    }
+
+    let list = [...map.values()].map(entry => {
