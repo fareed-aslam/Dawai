@@ -309,3 +309,9 @@ export function PharmacyMapModal({
                     {loc.verified24h && <span className="pill mint">24h</span>}
                     {distKm != null && (
                       <span className="pill blue">
+                        <Navigation size={11} /> {distKm.toFixed(1)} km {t('map_dist')}
+                      </span>
+                    )}
+                  </div>
+                  <div className="small muted">{loc.address}</div>
+                  <div className="small muted" style={{ display: 'flex', gap: 12, marginTop: 2 }}>
