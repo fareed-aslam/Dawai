@@ -130,3 +130,8 @@ export function PharmacyMapModal({
         center: [center.lat, center.lng],
         zoom: center.zoom,
         scrollWheelZoom: true,
+      });
+
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 19,
