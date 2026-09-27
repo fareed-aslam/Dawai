@@ -294,3 +294,8 @@ export function PharmacyMapModal({
                   border: '1px solid var(--line)',
                   borderRadius: 12,
                   padding: '10px 14px',
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  gap: 10,
+                  flexWrap: 'wrap',
