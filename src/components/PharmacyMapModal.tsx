@@ -66,3 +66,9 @@ export function PharmacyMapModal({
     }
 
     let list = [...map.values()].map(entry => {
+      if (entry.obs.length) {
+        const sum = entry.obs.reduce((s, r) => s + r.price, 0);
+        entry.avgPrice = sum / entry.obs.length;
+        entry.mrp = brMap[entry.obs[0].brand]?.mrp;
+      }
+      if (userPos) {
