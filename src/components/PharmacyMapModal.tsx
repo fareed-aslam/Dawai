@@ -146,3 +146,8 @@ export function PharmacyMapModal({
           fillOpacity: 1,
         })
           .addTo(map)
+          .bindPopup('<b>Your location</b>');
+      }
+
+      const bounds: [number, number][] = [];
+      items.forEach(({ loc, obs, avgPrice, mrp }) => {
