@@ -140,3 +140,9 @@ export function PharmacyMapModal({
       if (userPos) {
         L.circleMarker([userPos.lat, userPos.lng], {
           radius: 9,
+          fillColor: '#2c6fcf',
+          color: '#ffffff',
+          weight: 3,
+          fillOpacity: 1,
+        })
+          .addTo(map)
