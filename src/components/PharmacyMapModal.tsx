@@ -50,3 +50,9 @@ export function PharmacyMapModal({
       if (!loc) return;
       const existing = map.get(loc.id);
       if (existing) {
+        existing.obs.push(obs);
+      } else {
+        map.set(loc.id, { loc, obs: [obs] });
+      }
+    });
+
