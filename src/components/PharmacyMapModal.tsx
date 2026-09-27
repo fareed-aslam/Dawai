@@ -151,3 +151,8 @@ export function PharmacyMapModal({
 
       const bounds: [number, number][] = [];
       items.forEach(({ loc, obs, avgPrice, mrp }) => {
+        bounds.push([loc.lat, loc.lng]);
+        const hasPrice = obs.length > 0 && avgPrice != null;
+        const overMrp = hasPrice && mrp != null && avgPrice > mrp;
+        const marker = L.circleMarker([loc.lat, loc.lng], {
+          radius: hasPrice ? 10 : 7,
