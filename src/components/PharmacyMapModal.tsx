@@ -56,3 +56,8 @@ export function PharmacyMapModal({
       }
     });
 
+    // If not obsOnly (or no observations exist), include all Pakistani pharmacies in directory
+    if (!obsOnly || map.size === 0) {
+      PHARMACIES.forEach(loc => {
+        if (!map.has(loc.id)) {
+          map.set(loc.id, { loc, obs: [] });
