@@ -156,3 +156,8 @@ export function PharmacyMapModal({
         const overMrp = hasPrice && mrp != null && avgPrice > mrp;
         const marker = L.circleMarker([loc.lat, loc.lng], {
           radius: hasPrice ? 10 : 7,
+          fillColor: !hasPrice ? '#5f7a75' : overMrp ? '#e4603d' : '#0f9d8a',
+          color: '#ffffff',
+          weight: 2.5,
+          fillOpacity: 0.95,
+        }).addTo(map);
