@@ -72,3 +72,8 @@ export function PharmacyMapModal({
         entry.mrp = brMap[entry.obs[0].brand]?.mrp;
       }
       if (userPos) {
+        entry.distKm = distanceKm(userPos.lat, userPos.lng, entry.loc.lat, entry.loc.lng);
+      }
+      return entry;
+    });
+
