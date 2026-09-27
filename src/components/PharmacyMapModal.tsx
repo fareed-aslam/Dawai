@@ -183,3 +183,8 @@ export function PharmacyMapModal({
       if (!userPos && city === 'Pakistan' && bounds.length > 1) {
         map.fitBounds(bounds, { padding: [30, 30], maxZoom: 12 });
       }
+
+      mapInstanceRef.current = map;
+      setTimeout(() => map.invalidateSize(), 120);
+    }
+
