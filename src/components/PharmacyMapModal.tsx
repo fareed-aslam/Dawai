@@ -193,3 +193,8 @@ export function PharmacyMapModal({
     return () => {
       active = false;
       if (mapInstanceRef.current) {
+        mapInstanceRef.current.remove();
+        mapInstanceRef.current = null;
+      }
+    };
+  }, [open, items, city, userPos, brMap]);
