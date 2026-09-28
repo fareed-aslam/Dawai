@@ -143,3 +143,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <Icon size={16} />
                 <span className="lg">{t('nav_' + key)}</span>
                 <span className="sm">{shortKey ? t(shortKey) : t('nav_' + key)}</span>
+              </Link>
+            ))}
+          </nav>
+
+          <div style={{ flex: 1 }} />
