@@ -117,3 +117,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           goPendingRef.current = false;
         }, 1200);
       }
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lang, router, setAddModalBrandId, setInboxOpen, setLang, setOcrModalOpen, setScannerOpen, setShortcutsOpen, setTourOpen]);
