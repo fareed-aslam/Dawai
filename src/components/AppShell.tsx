@@ -65,3 +65,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   // Global keyboard shortcuts identical to index.html
+  useEffect(() => {
+    const GO_MAP: Record<string, string> = {
+      s: '/',
+      m: '/cabinet',
+      p: '/prescriptions',
