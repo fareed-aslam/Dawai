@@ -137,3 +137,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </span>
           </Link>
 
+          <nav className="nav" aria-label="Main">
+            {NAV_ITEMS.map(({ href, key, shortKey, icon: Icon }) => (
+              <Link key={href} href={href} className={isActive(href) ? 'on' : ''}>
+                <Icon size={16} />
+                <span className="lg">{t('nav_' + key)}</span>
+                <span className="sm">{shortKey ? t(shortKey) : t('nav_' + key)}</span>
