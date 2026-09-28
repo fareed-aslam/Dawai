@@ -96,3 +96,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         setLang(next);
         return;
       }
+
+      if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
+
+      if (e.key === '/') {
+        e.preventDefault();
