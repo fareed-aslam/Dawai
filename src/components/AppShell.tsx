@@ -18,3 +18,8 @@ import type { Lang } from '@/types/dawai';
 import { SearchBox } from './SearchBox';
 import {
   AddCabinetModal,
+  InboxModal,
+  ShortcutsModal,
+  ToastStack,
+  TourModal,
+} from './GlobalOverlays';
