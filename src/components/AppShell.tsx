@@ -194,3 +194,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <OcrPrescriptionModal />
       <InboxModal />
       <TourModal />
+      <ShortcutsModal />
+      <ToastStack />
+    </>
+  );
+}
