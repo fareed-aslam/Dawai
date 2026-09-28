@@ -13,3 +13,8 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { useDawai } from '@/context/DawaiContext';
+import { LANGS } from '@/i18n';
+import type { Lang } from '@/types/dawai';
+import { SearchBox } from './SearchBox';
+import {
+  AddCabinetModal,
