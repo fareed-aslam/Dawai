@@ -148,3 +148,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </nav>
 
           <div style={{ flex: 1 }} />
+
+          {!isHome && <SearchBox variant="mini" inputRef={miniSearchRef} />}
+
+          <button
+            type="button"
