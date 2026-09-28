@@ -341,3 +341,8 @@ export function PharmacyMapModal({
               </div>
             ))}
           </div>
+        </div>
+      </div>
+    </div>
+  );
+}
