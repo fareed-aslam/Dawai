@@ -127,3 +127,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <>
       <header className="top noprint">
         <div className="in">
+          <Link className="brand" href="/" aria-label="Dawai home">
+            <span className="logo" aria-hidden="true">
+              <Pill size={20} strokeWidth={2.3} />
+            </span>
+            <span>
