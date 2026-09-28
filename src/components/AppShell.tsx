@@ -54,3 +54,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const miniSearchRef = useRef<HTMLInputElement | null>(null);
   const goPendingRef = useRef(false);
   const goTimerRef = useRef<number | null>(null);
+
+  const isHome = pathname === '/';
+
+  const isActive = (href: string) => {
+    if (href === '/') {
+      return pathname === '/' || pathname.startsWith('/molecule/') || pathname.startsWith('/class/');
