@@ -189,3 +189,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       <main className="app-main enter">{children}</main>
 
+      <AddCabinetModal />
+      <BarcodeScannerModal />
+      <OcrPrescriptionModal />
+      <InboxModal />
+      <TourModal />
