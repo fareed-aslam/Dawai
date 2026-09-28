@@ -163,3 +163,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </button>
 
           <Link
+            href="/settings"
+            className={`ibtn ${pathname === '/settings' ? 'on' : ''}`}
+            aria-label={t('nav_settings')}
+            title={t('nav_settings')}
+          >
