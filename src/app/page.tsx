@@ -13,3 +13,8 @@ import {
   Upload,
 } from 'lucide-react';
 import { useDawai } from '@/context/DawaiContext';
+import { localizedName } from '@/i18n';
+import { biggestPriceGap } from '@/lib/domain';
+import { POPULAR, TC_LIST } from '@/lib/utils';
+import { SearchBox } from '@/components/SearchBox';
+import { TcIcon } from '@/components/TcIcon';
