@@ -106,3 +106,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         else miniSearchRef.current?.focus();
       } else if (e.key === '?') {
         e.preventDefault();
+        setShortcutsOpen(true);
+      } else if (goPendingRef.current && GO_MAP[e.key]) {
+        goPendingRef.current = false;
+        router.push(GO_MAP[e.key]);
+      } else if (e.key === 'g') {
