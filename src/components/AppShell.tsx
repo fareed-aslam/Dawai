@@ -39,3 +39,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const {
     lang,
     setLang,
+    t,
+    unreadCount,
+    setInboxOpen,
+    setShortcutsOpen,
+    setScannerOpen,
