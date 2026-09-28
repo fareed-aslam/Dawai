@@ -34,3 +34,8 @@ const NAV_ITEMS = [
   { href: '/safety', key: 'safety', icon: ShieldCheck },
   { href: '/about', key: 'about', icon: Info },
 ];
+
+export function AppShell({ children }: { children: React.ReactNode }) {
+  const {
+    lang,
+    setLang,
