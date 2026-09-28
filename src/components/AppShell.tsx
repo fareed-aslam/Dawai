@@ -168,3 +168,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             aria-label={t('nav_settings')}
             title={t('nav_settings')}
           >
+            <Settings size={18} />
+          </Link>
+
+          <select
+            className="lang-sel"
+            value={lang}
