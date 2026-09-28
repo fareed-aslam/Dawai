@@ -86,3 +86,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         setTourOpen(false);
         setAddModalBrandId(null);
         setOcrModalOpen(false);
+        return;
+      }
+
+      if (e.altKey && e.key.toLowerCase() === 'l') {
+        e.preventDefault();
