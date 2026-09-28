@@ -23,3 +23,9 @@ import {
   ToastStack,
   TourModal,
 } from './GlobalOverlays';
+import { BarcodeScannerModal } from './BarcodeScannerModal';
+import { OcrPrescriptionModal } from './OcrPrescriptionModal';
+
+const NAV_ITEMS = [
+  { href: '/', key: 'search', icon: Search },
+  { href: '/cabinet', key: 'cabinet', shortKey: 'nav_cabinet_s', icon: Pill },
