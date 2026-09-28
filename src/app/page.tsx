@@ -8,3 +8,8 @@ import {
   Layers,
   Play,
   Sparkles,
+  Tag,
+  TrendingDown,
+  Upload,
+} from 'lucide-react';
+import { useDawai } from '@/context/DawaiContext';
