@@ -122,3 +122,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [lang, router, setAddModalBrandId, setInboxOpen, setLang, setOcrModalOpen, setScannerOpen, setShortcutsOpen, setTourOpen]);
+
+  return (
+    <>
+      <header className="top noprint">
+        <div className="in">
