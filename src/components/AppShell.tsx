@@ -49,3 +49,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     setOcrModalOpen,
   } = useDawai();
 
+  const pathname = usePathname();
+  const router = useRouter();
+  const miniSearchRef = useRef<HTMLInputElement | null>(null);
+  const goPendingRef = useRef(false);
+  const goTimerRef = useRef<number | null>(null);
