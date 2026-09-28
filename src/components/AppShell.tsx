@@ -111,3 +111,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         goPendingRef.current = false;
         router.push(GO_MAP[e.key]);
       } else if (e.key === 'g') {
+        goPendingRef.current = true;
+        if (goTimerRef.current) clearTimeout(goTimerRef.current);
+        goTimerRef.current = window.setTimeout(() => {
+          goPendingRef.current = false;
+        }, 1200);
+      }
