@@ -132,3 +132,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Pill size={20} strokeWidth={2.3} />
             </span>
             <span>
+              <b>Dawai</b>
+              <small>{t('tagline')}</small>
+            </span>
+          </Link>
+
