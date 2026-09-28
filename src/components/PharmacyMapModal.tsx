@@ -336,3 +336,8 @@ export function PharmacyMapModal({
                     </>
                   ) : (
                     <span className="small muted">No log yet</span>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
