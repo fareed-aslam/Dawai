@@ -75,3 +75,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       t: '/settings',
     };
 
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const typing = target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName);
+
+      if (e.key === 'Escape') {
