@@ -153,3 +153,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
           <button
             type="button"
+            className="ibtn"
+            onClick={() => setInboxOpen(true)}
+            aria-label={t('inbox')}
+            title={t('inbox')}
+          >
