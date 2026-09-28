@@ -331,3 +331,8 @@ export function PharmacyMapModal({
                     <>
                       <div style={{ fontWeight: 800, color: mrp && avgPrice > mrp ? 'var(--coral-deep)' : 'var(--mint-ink)' }}>
                         {rs(avgPrice)} avg
+                      </div>
+                      <div className="small muted">{obs.length} log(s)</div>
+                    </>
+                  ) : (
+                    <span className="small muted">No log yet</span>
