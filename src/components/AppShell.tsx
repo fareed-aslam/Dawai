@@ -60,3 +60,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const isActive = (href: string) => {
     if (href === '/') {
       return pathname === '/' || pathname.startsWith('/molecule/') || pathname.startsWith('/class/');
+    }
+    return pathname === href || pathname.startsWith(href + '/');
+  };
+
+  // Global keyboard shortcuts identical to index.html
