@@ -91,3 +91,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       if (e.altKey && e.key.toLowerCase() === 'l') {
         e.preventDefault();
+        const idx = LANGS.findIndex(x => x.code === lang);
+        const next = LANGS[(idx + 1) % LANGS.length].code;
+        setLang(next);
+        return;
+      }
