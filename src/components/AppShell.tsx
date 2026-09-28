@@ -8,3 +8,8 @@ import {
   ClipboardList,
   Info,
   Pill,
+  Search,
+  Settings,
+  ShieldCheck,
+} from 'lucide-react';
+import { useDawai } from '@/context/DawaiContext';
