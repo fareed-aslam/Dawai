@@ -179,3 +179,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             title="Switch language (Alt+L)"
           >
             {LANGS.map(l => (
+              <option key={l.code} value={l.code}>
+                {l.native}
+              </option>
+            ))}
+          </select>
