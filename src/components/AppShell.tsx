@@ -80,3 +80,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       const typing = target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName);
 
       if (e.key === 'Escape') {
+        setInboxOpen(false);
+        setShortcutsOpen(false);
+        setScannerOpen(false);
+        setTourOpen(false);
+        setAddModalBrandId(null);
+        setOcrModalOpen(false);
