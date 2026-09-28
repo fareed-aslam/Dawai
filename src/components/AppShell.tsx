@@ -184,3 +184,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </option>
             ))}
           </select>
+        </div>
+      </header>
+
+      <main className="app-main enter">{children}</main>
+
