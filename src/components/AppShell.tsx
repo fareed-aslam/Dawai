@@ -70,3 +70,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       s: '/',
       m: '/cabinet',
       p: '/prescriptions',
+      r: '/reminders',
+      f: '/safety',
+      t: '/settings',
+    };
+
