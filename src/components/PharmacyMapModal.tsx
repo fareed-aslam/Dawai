@@ -320,3 +320,8 @@ export function PharmacyMapModal({
                       {loc.hours}
                     </span>
                     <span>
+                      <Phone size={12} style={{ display: 'inline', marginRight: 4 }} />
+                      {loc.phone}
+                    </span>
+                  </div>
+                </div>
