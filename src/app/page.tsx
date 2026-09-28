@@ -18,3 +18,9 @@ import { biggestPriceGap } from '@/lib/domain';
 import { POPULAR, TC_LIST } from '@/lib/utils';
 import { SearchBox } from '@/components/SearchBox';
 import { TcIcon } from '@/components/TcIcon';
+
+export default function HomePage() {
+  const {
+    lang,
+    t,
+    molecules,
