@@ -174,3 +174,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <select
             className="lang-sel"
             value={lang}
+            onChange={e => setLang(e.target.value as Lang)}
+            aria-label={t('set_lang')}
+            title="Switch language (Alt+L)"
+          >
+            {LANGS.map(l => (
