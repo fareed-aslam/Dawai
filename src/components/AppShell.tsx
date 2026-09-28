@@ -44,3 +44,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     setInboxOpen,
     setShortcutsOpen,
     setScannerOpen,
+    setTourOpen,
+    setAddModalBrandId,
+    setOcrModalOpen,
+  } = useDawai();
+
