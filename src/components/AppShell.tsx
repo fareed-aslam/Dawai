@@ -29,3 +29,8 @@ import { OcrPrescriptionModal } from './OcrPrescriptionModal';
 const NAV_ITEMS = [
   { href: '/', key: 'search', icon: Search },
   { href: '/cabinet', key: 'cabinet', shortKey: 'nav_cabinet_s', icon: Pill },
+  { href: '/prescriptions', key: 'rx', shortKey: 'nav_rx_s', icon: ClipboardList },
+  { href: '/reminders', key: 'reminders', shortKey: 'nav_reminders_s', icon: Bell },
+  { href: '/safety', key: 'safety', icon: ShieldCheck },
+  { href: '/about', key: 'about', icon: Info },
+];
