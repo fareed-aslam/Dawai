@@ -101,3 +101,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       if (e.key === '/') {
         e.preventDefault();
+        const heroInput = document.querySelector<HTMLInputElement>('.sbox.hero-s input');
+        if (heroInput) heroInput.focus();
+        else miniSearchRef.current?.focus();
+      } else if (e.key === '?') {
+        e.preventDefault();
