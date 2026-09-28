@@ -158,3 +158,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             aria-label={t('inbox')}
             title={t('inbox')}
           >
+            <Bell size={18} />
+            {unreadCount > 0 && <span className="badge">{unreadCount}</span>}
+          </button>
+
+          <Link
