@@ -315,3 +315,8 @@ export function PharmacyMapModal({
                   </div>
                   <div className="small muted">{loc.address}</div>
                   <div className="small muted" style={{ display: 'flex', gap: 12, marginTop: 2 }}>
+                    <span>
+                      <Clock size={12} style={{ display: 'inline', marginRight: 4 }} />
+                      {loc.hours}
+                    </span>
+                    <span>
