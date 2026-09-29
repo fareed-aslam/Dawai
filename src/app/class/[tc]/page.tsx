@@ -19,3 +19,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
       <div className="empty">
         <p>Therapeutic class not found.</p>
         <Link href="/" className="btn ghost" style={{ marginTop: 12 }}>
+          <ArrowLeft size={16} /> {t('back')}
+        </Link>
+      </div>
+    );
+  }
