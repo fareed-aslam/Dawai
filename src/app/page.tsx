@@ -71,3 +71,8 @@ export default function HomePage() {
             </div>
             <button type="button" className="btn ghost sm" onClick={clearRecent}>
               {t('clear')}
+            </button>
+          </div>
+        )}
+
+        <div className="hrow">
