@@ -76,3 +76,8 @@ export default function HomePage() {
         )}
 
         <div className="hrow">
+          <span className="lbl">{t('popular')}</span>
+          <div className="chips">
+            {POPULAR.filter(id => molMap[id]).map(id => (
+              <button
+                key={id}
