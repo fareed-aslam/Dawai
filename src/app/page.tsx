@@ -60,3 +60,9 @@ export default function HomePage() {
                   className="chip rec"
                   onClick={() => {
                     pushRecent(r.label, r.mol, r.brand);
+                    router.push(
+                      `/molecule/${r.mol}${r.brand ? `?ref=${encodeURIComponent(r.brand)}` : ''}`
+                    );
+                  }}
+                >
+                  {r.label}
