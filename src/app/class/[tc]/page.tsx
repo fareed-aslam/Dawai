@@ -24,3 +24,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
       </div>
     );
   }
+
+  const mols = molecules.filter(m => m.tc === validTc);
+
+  return (
+    <div>
