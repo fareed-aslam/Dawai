@@ -61,3 +61,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
               </div>
               <div className="meta">
                 <span className="pill">
+                  {bs.length} {t('m_brands')}
+                </span>
+                {cheapest && (
+                  <span className="pill mint">
+                    {t('cls_from')} {rs2(cheapest.unit)} / {unitLabel(cheapest, lang)}
