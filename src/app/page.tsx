@@ -144,3 +144,9 @@ export default function HomePage() {
       {/* Browse by therapeutic class */}
       <h3 className="h4" style={{ maxWidth: 1020, margin: '32px auto 0' }}>
         {t('browse_cls')}
+      </h3>
+      <div className="classes">
+        {TC_LIST.map(tc => {
+          const count = molecules.filter(m => m.tc === tc).length;
+          return (
+            <Link key={tc} href={`/class/${tc}`} className="cls">
