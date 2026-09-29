@@ -13,3 +13,9 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
   const { tc } = use(params);
   const { molecules, brands, lang, t } = useDawai();
 
+  const validTc = TC_LIST.includes(tc as TherapeuticClass) ? (tc as TherapeuticClass) : null;
+  if (!validTc) {
+    return (
+      <div className="empty">
+        <p>Therapeutic class not found.</p>
+        <Link href="/" className="btn ghost" style={{ marginTop: 12 }}>
