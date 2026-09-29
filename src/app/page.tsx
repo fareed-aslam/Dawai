@@ -176,3 +176,8 @@ export default function HomePage() {
       </div>
 
       {/* Illustrative dataset ribbon */}
+      <div className="ribbon">
+        <AlertTriangle size={20} style={{ color: 'var(--amber)', flexShrink: 0, marginTop: 2 }} />
+        <div>
+          <b>{t('ribbon_h')}</b> <span>{t('ribbon')}</span>{' '}
+          {drap && drap.rows?.length > 0 && (
