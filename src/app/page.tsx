@@ -181,3 +181,8 @@ export default function HomePage() {
         <div>
           <b>{t('ribbon_h')}</b> <span>{t('ribbon')}</span>{' '}
           {drap && drap.rows?.length > 0 && (
+            <span className="pill blue" style={{ marginLeft: 6 }}>
+              <Upload size={12} /> {t('data_badge')} {drap.asOf} · {drap.rows.length} {t('imported_rows')}
+              {drap.molecules?.length ? ` · +${drap.molecules.length} ${t('csv_new_mols')}` : ''}
+            </span>
+          )}
