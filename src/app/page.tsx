@@ -129,3 +129,8 @@ export default function HomePage() {
           <div style={{ flex: 1, minWidth: 200 }}>
             <b>{t('welcome_h')}</b>
             <p className="small muted" style={{ margin: 0 }}>
+              {t('welcome_p')}
+            </p>
+          </div>
+          <button type="button" className="btn" onClick={() => setTourOpen(true)}>
+            <Play size={16} /> {t('tour_start')}
