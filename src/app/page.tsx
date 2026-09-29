@@ -92,3 +92,8 @@ export default function HomePage() {
               </button>
             ))}
           </div>
+        </div>
+      </div>
+
+      {/* Dataset KPIs */}
+      <div className="stats">
