@@ -150,3 +150,8 @@ export default function HomePage() {
           const count = molecules.filter(m => m.tc === tc).length;
           return (
             <Link key={tc} href={`/class/${tc}`} className="cls">
+              <span style={{ color: 'var(--mint)' }}>
+                <TcIcon tc={tc} size={22} />
+              </span>
+              <span>
+                <b>{t('tc_' + tc)}</b>
