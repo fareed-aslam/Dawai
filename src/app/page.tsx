@@ -81,3 +81,9 @@ export default function HomePage() {
             {POPULAR.filter(id => molMap[id]).map(id => (
               <button
                 key={id}
+                type="button"
+                className="chip"
+                onClick={() => {
+                  pushRecent(molMap[id].en, id);
+                  router.push(`/molecule/${id}`);
+                }}
