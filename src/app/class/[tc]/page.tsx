@@ -8,3 +8,8 @@ import { localizedName } from '@/i18n';
 import { rs2, TC_LIST, unitLabel } from '@/lib/utils';
 import { TcIcon } from '@/components/TcIcon';
 import type { TherapeuticClass } from '@/types/dawai';
+
+export default function ClassPage({ params }: { params: Promise<{ tc: string }> }) {
+  const { tc } = use(params);
+  const { molecules, brands, lang, t } = useDawai();
+
