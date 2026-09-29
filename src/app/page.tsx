@@ -118,3 +118,8 @@ export default function HomePage() {
             <div className="k">
               {t('stat_gap')} · {gap.m ? localizedName(lang, gap.m) : ''}
             </div>
+          </div>
+        </div>
+      </div>
+
+      {/* First-visit onboarding tour banner */}
