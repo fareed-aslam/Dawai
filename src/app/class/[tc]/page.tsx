@@ -29,3 +29,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
 
   return (
     <div>
+      <div className="phead">
+        <div>
+          <div className="eyebrow">{t('cls_title')}</div>
+          <h2>
+            <span style={{ color: 'var(--mint)' }}>
