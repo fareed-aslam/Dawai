@@ -102,3 +102,9 @@ export default function HomePage() {
           <div>
             <div className="v">{molecules.length}</div>
             <div className="k">{t('stat_mol')}</div>
+          </div>
+        </div>
+        <div className="stat">
+          <Tag size={28} style={{ color: 'var(--mint)', flexShrink: 0 }} />
+          <div>
+            <div className="v">{brands.length}</div>
