@@ -108,3 +108,8 @@ export default function HomePage() {
           <Tag size={28} style={{ color: 'var(--mint)', flexShrink: 0 }} />
           <div>
             <div className="v">{brands.length}</div>
+            <div className="k">{t('stat_brands')}</div>
+          </div>
+        </div>
+        <div className="stat coral">
+          <TrendingDown size={28} style={{ color: 'var(--coral)', flexShrink: 0 }} />
