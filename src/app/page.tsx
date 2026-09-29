@@ -171,3 +171,8 @@ export default function HomePage() {
             <div className="n">{i}</div>
             <h3>{t('how' + i)}</h3>
             <p>{t('how' + i + 't')}</p>
+          </div>
+        ))}
+      </div>
+
+      {/* Illustrative dataset ribbon */}
