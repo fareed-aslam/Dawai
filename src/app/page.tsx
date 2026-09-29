@@ -139,3 +139,8 @@ export default function HomePage() {
             {t('tour_skip')}
           </button>
         </div>
+      )}
+
+      {/* Browse by therapeutic class */}
+      <h3 className="h4" style={{ maxWidth: 1020, margin: '32px auto 0' }}>
+        {t('browse_cls')}
