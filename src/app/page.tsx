@@ -39,3 +39,9 @@ export default function HomePage() {
   const gap = useMemo(() => biggestPriceGap(molecules, brands), [molecules, brands]);
 
   return (
+    <div>
+      <div className="hero">
+        <div className="eyebrow">{t('hero_eyebrow')}</div>
+        <h1>
+          {t('hero_a')} <em>{t('hero_b')}</em>
+        </h1>
