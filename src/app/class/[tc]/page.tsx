@@ -45,3 +45,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
             <ArrowLeft size={16} /> {t('back')}
           </Link>
         </div>
+      </div>
+
+      <div className="mgrid">
+        {mols.map(m => {
+          const bs = brands.filter(b => b.mol === m.id);
