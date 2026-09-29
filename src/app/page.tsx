@@ -155,3 +155,8 @@ export default function HomePage() {
               </span>
               <span>
                 <b>{t('tc_' + tc)}</b>
+                <span>
+                  {count} {t('cls_molecules')}
+                </span>
+              </span>
+            </Link>
