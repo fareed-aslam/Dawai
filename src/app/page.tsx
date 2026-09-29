@@ -55,3 +55,8 @@ export default function HomePage() {
             <div className="chips">
               {recent.map((r, i) => (
                 <button
+                  key={`${r.label}-${i}`}
+                  type="button"
+                  className="chip rec"
+                  onClick={() => {
+                    pushRecent(r.label, r.mol, r.brand);
