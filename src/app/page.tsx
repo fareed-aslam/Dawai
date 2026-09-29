@@ -113,3 +113,8 @@ export default function HomePage() {
         </div>
         <div className="stat coral">
           <TrendingDown size={28} style={{ color: 'var(--coral)', flexShrink: 0 }} />
+          <div>
+            <div className="v">{gap.r.toFixed(1)}×</div>
+            <div className="k">
+              {t('stat_gap')} · {gap.m ? localizedName(lang, gap.m) : ''}
+            </div>
