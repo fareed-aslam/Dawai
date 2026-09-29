@@ -50,3 +50,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
       <div className="mgrid">
         {mols.map(m => {
           const bs = brands.filter(b => b.mol === m.id);
+          const cheapest = [...bs].sort((a, b) => a.unit - b.unit)[0];
+          return (
+            <Link key={m.id} href={`/molecule/${m.id}`} className="mcard">
+              <h3>{m.en}</h3>
+              <div className="ur">{m.ur}</div>
