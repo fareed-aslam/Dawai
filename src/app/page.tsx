@@ -123,3 +123,9 @@ export default function HomePage() {
       </div>
 
       {/* First-visit onboarding tour banner */}
+      {!tourDone && (
+        <div className="welcome">
+          <Sparkles size={24} style={{ color: 'var(--mint-deep)', flexShrink: 0 }} />
+          <div style={{ flex: 1, minWidth: 200 }}>
+            <b>{t('welcome_h')}</b>
+            <p className="small muted" style={{ margin: 0 }}>
