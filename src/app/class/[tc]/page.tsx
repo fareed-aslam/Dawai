@@ -55,3 +55,9 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
             <Link key={m.id} href={`/molecule/${m.id}`} className="mcard">
               <h3>{m.en}</h3>
               <div className="ur">{m.ur}</div>
+              <div className="small muted">{m.cls}</div>
+              <div className="small" style={{ marginTop: 6 }}>
+                {localizedName(lang, m.uses)}
+              </div>
+              <div className="meta">
+                <span className="pill">
