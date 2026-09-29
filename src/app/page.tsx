@@ -134,3 +134,8 @@ export default function HomePage() {
           </div>
           <button type="button" className="btn" onClick={() => setTourOpen(true)}>
             <Play size={16} /> {t('tour_start')}
+          </button>
+          <button type="button" className="btn ghost" onClick={dismissTour}>
+            {t('tour_skip')}
+          </button>
+        </div>
