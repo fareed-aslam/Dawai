@@ -34,3 +34,8 @@ export default function HomePage() {
     setTourOpen,
     drap,
   } = useDawai();
+  const router = useRouter();
+
+  const gap = useMemo(() => biggestPriceGap(molecules, brands), [molecules, brands]);
+
+  return (
