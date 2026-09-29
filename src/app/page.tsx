@@ -24,3 +24,8 @@ export default function HomePage() {
     lang,
     t,
     molecules,
+    molMap,
+    brands,
+    recent,
+    pushRecent,
+    clearRecent,
