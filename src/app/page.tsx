@@ -186,3 +186,8 @@ export default function HomePage() {
               {drap.molecules?.length ? ` · +${drap.molecules.length} ${t('csv_new_mols')}` : ''}
             </span>
           )}
+        </div>
+      </div>
+    </div>
+  );
+}
