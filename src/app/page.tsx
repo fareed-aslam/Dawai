@@ -87,3 +87,8 @@ export default function HomePage() {
                   pushRecent(molMap[id].en, id);
                   router.push(`/molecule/${id}`);
                 }}
+              >
+                {localizedName(lang, molMap[id])}
+              </button>
+            ))}
+          </div>
