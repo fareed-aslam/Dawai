@@ -29,3 +29,8 @@ export default function HomePage() {
     recent,
     pushRecent,
     clearRecent,
+    tourDone,
+    dismissTour,
+    setTourOpen,
+    drap,
+  } = useDawai();
