@@ -160,3 +160,8 @@ export default function HomePage() {
                 </span>
               </span>
             </Link>
+          );
+        })}
+      </div>
+
+      {/* How it works */}
