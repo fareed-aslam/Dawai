@@ -45,3 +45,8 @@ export default function HomePage() {
         <h1>
           {t('hero_a')} <em>{t('hero_b')}</em>
         </h1>
+        <p className="lead">{t('hero_sub')}</p>
+
+        <SearchBox variant="hero" />
+
+        {recent.length > 0 && (
