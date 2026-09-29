@@ -165,3 +165,9 @@ export default function HomePage() {
       </div>
 
       {/* How it works */}
+      <div className="how">
+        {[1, 2, 3].map(i => (
+          <div key={i} className="card">
+            <div className="n">{i}</div>
+            <h3>{t('how' + i)}</h3>
+            <p>{t('how' + i + 't')}</p>
