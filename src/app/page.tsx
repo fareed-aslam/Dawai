@@ -66,3 +66,8 @@ export default function HomePage() {
                   }}
                 >
                   {r.label}
+                </button>
+              ))}
+            </div>
+            <button type="button" className="btn ghost sm" onClick={clearRecent}>
+              {t('clear')}
