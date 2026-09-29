@@ -97,3 +97,8 @@ export default function HomePage() {
 
       {/* Dataset KPIs */}
       <div className="stats">
+        <div className="stat">
+          <Layers size={28} style={{ color: 'var(--mint)', flexShrink: 0 }} />
+          <div>
+            <div className="v">{molecules.length}</div>
+            <div className="k">{t('stat_mol')}</div>
