@@ -50,3 +50,8 @@ export default function HomePage() {
         <SearchBox variant="hero" />
 
         {recent.length > 0 && (
+          <div className="hrow">
+            <span className="lbl">{t('recent')}</span>
+            <div className="chips">
+              {recent.map((r, i) => (
+                <button
