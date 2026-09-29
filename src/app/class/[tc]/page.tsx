@@ -34,3 +34,9 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
           <div className="eyebrow">{t('cls_title')}</div>
           <h2>
             <span style={{ color: 'var(--mint)' }}>
+              <TcIcon tc={validTc} size={24} />
+            </span>
+            {t('tc_' + validTc)}
+          </h2>
+          <p>{t('cls_lead')}</p>
+        </div>
