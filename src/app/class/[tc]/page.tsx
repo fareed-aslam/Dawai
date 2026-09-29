@@ -40,3 +40,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
           </h2>
           <p>{t('cls_lead')}</p>
         </div>
+        <div className="acts">
+          <Link className="btn ghost" href="/">
+            <ArrowLeft size={16} /> {t('back')}
+          </Link>
+        </div>
