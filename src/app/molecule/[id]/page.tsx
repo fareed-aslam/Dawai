@@ -130,3 +130,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   }, [all, molLogs]);
 
   const activeSpBrand = spBrandId && brMap[spBrandId]?.mol === id ? spBrandId : orderedByLogs[0]?.id || '';
+  const activeLogBrand = logBrand && brMap[logBrand]?.mol === id ? logBrand : all[0]?.id || '';
+
+  const spChartData = useMemo(() => {
+    const b = brMap[activeSpBrand];
+    if (!b) return null;
