@@ -56,3 +56,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
     allPrices,
     addPriceObservation,
     setAddModalBrandId,
+    lang,
+    t,
+    toast,
+  } = useDawai();
+
