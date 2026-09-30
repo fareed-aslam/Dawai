@@ -98,3 +98,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   }, [all, strengthFilter, formFilter, beOnly]);
 
   const activeRefId = rows.some(b => b.id === refId) ? refId : defaultRef(rows);
+  const refBrand = brMap[activeRefId];
+
+  // Cheapest unit price per strength|form group
+  const { minBy, cntBy } = useMemo(() => {
+    const minB: Record<string, number> = {};
