@@ -40,3 +40,8 @@ import type { Brand } from '@/types/dawai';
 function defaultRef(rows: Brand[]): string {
   const orig =
     rows.find(b => b.orig && (b.form === 'tablet' || b.form === 'capsule')) ||
+    rows.find(b => b.orig);
+  return (orig || [...rows].sort((a, b) => b.unit - a.unit)[0])?.id || '';
+}
+
+export default function MoleculePage({ params }: { params: Promise<{ id: string }> }) {
