@@ -82,3 +82,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const [spBrandId, setSpBrandId] = useState<string>('');
   const [logBrand, setLogBrand] = useState<string>('');
   const [logPrice, setLogPrice] = useState<string>('');
+  const [logPharmacy, setLogPharmacy] = useState<string>('');
+  const [logCity, setLogCity] = useState<string>('');
+  const [savingLog, setSavingLog] = useState(false);
+
+  const rows = useMemo(() => {
