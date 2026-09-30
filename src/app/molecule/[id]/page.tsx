@@ -108,3 +108,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
       const k = `${b.strength}|${b.form}`;
       minB[k] = minB[k] != null ? Math.min(minB[k], b.unit) : b.unit;
       cntB[k] = (cntB[k] || 0) + 1;
+    });
+    return { minBy: minB, cntBy: cntB };
+  }, [rows]);
+
+  // Street price observations for this molecule (approved only for charts/stats)
+  const molLogs = useMemo(
