@@ -93,3 +93,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
         if (formFilter !== 'all' && b.form !== formFilter) return false;
         if (beOnly && !getBrandQuality(b).beProven) return false;
         return true;
+      })
+      .sort((a, b) => a.unit - b.unit);
+  }, [all, strengthFilter, formFilter, beOnly]);
+
+  const activeRefId = rows.some(b => b.id === refId) ? refId : defaultRef(rows);
