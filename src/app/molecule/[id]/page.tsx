@@ -61,3 +61,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
     toast,
   } = useDawai();
 
+  const m = molMap[id];
+  const all = useMemo(() => brands.filter(b => b.mol === id), [brands, id]);
+
+  const strengths = useMemo(() => [...new Set(all.map(b => b.strength))], [all]);
+  const forms = useMemo(() => [...new Set(all.map(b => b.form))], [all]);
