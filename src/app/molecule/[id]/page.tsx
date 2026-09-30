@@ -87,3 +87,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const [savingLog, setSavingLog] = useState(false);
 
   const rows = useMemo(() => {
+    return all
+      .filter(b => {
+        if (strengthFilter !== 'all' && b.strength !== strengthFilter) return false;
+        if (formFilter !== 'all' && b.form !== formFilter) return false;
+        if (beOnly && !getBrandQuality(b).beProven) return false;
+        return true;
