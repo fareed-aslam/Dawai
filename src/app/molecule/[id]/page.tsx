@@ -66,3 +66,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
 
   const strengths = useMemo(() => [...new Set(all.map(b => b.strength))], [all]);
   const forms = useMemo(() => [...new Set(all.map(b => b.form))], [all]);
+
+  const [strengthFilter, setStrengthFilter] = useState<string>('all');
+  const [formFilter, setFormFilter] = useState<string>('all');
+  const [beOnly, setBeOnly] = useState<boolean>(false);
+  const [refId, setRefId] = useState<string>(() =>
