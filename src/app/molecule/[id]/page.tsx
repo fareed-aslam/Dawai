@@ -119,3 +119,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
         .filter(r => brMap[r.brand]?.mol === id && r.status !== 'rejected')
         .sort((a, b) => b.date.localeCompare(a.date)),
     [allPrices, brMap, id]
+  );
+
+  const orderedByLogs = useMemo(() => {
+    const counts: Record<string, number> = {};
+    all.forEach(b => {
