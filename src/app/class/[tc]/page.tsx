@@ -71,3 +71,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
                 {m.abx && m.aware && (
                   <span className={`aware ${m.aware}`}>{t('aware_' + m.aware)}</span>
                 )}
+                {m.nti && <span className="pill red">NTI</span>}
+                {m.imported && <span className="pill blue">{t('m_imported')}</span>}
+              </div>
+            </Link>
+          );
