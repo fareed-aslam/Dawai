@@ -34,3 +34,9 @@ import { localizedName } from '@/i18n';
 import { rs, rs2, sameSF, savePct, unitLabel } from '@/lib/utils';
 import { BilingualBlock } from '@/components/BilingualBlock';
 import { TcIcon } from '@/components/TcIcon';
+import { PharmacyMapModal } from '@/components/PharmacyMapModal';
+import type { Brand } from '@/types/dawai';
+
+function defaultRef(rows: Brand[]): string {
+  const orig =
+    rows.find(b => b.orig && (b.form === 'tablet' || b.form === 'capsule')) ||
