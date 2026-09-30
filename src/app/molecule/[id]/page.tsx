@@ -45,3 +45,8 @@ function defaultRef(rows: Brand[]): string {
 }
 
 export default function MoleculePage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = use(params);
+  const searchParams = useSearchParams();
+  const initialRef = searchParams.get('ref');
+
+  const {
