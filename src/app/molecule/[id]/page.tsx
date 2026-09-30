@@ -145,3 +145,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
       (byCity[r.city] ||= { sum: 0, n: 0 }).sum += r.price;
       byCity[r.city].n++;
     });
+    const bars = Object.entries(byPh)
+      .map(([ph, v]) => ({ ph, city: v.city, avg: v.sum / v.n, n: v.n }))
+      .sort((x, y) => y.avg - x.avg);
+    const cities = Object.entries(byCity).map(([c, v]) => ({ city: c, avg: v.sum / v.n }));
+    const max = Math.max(b.mrp, ...bars.map(x => x.avg)) * 1.1;
+    return { b, bars, cities, max };
