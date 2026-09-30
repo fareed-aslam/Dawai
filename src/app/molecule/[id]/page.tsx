@@ -103,3 +103,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   // Cheapest unit price per strength|form group
   const { minBy, cntBy } = useMemo(() => {
     const minB: Record<string, number> = {};
+    const cntB: Record<string, number> = {};
+    rows.forEach(b => {
+      const k = `${b.strength}|${b.form}`;
+      minB[k] = minB[k] != null ? Math.min(minB[k], b.unit) : b.unit;
+      cntB[k] = (cntB[k] || 0) + 1;
