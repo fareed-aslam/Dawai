@@ -140,3 +140,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
     const byPh: Record<string, { sum: number; n: number; city: string }> = {};
     const byCity: Record<string, { sum: number; n: number }> = {};
     brandLogs.forEach(r => {
+      (byPh[r.pharmacy] ||= { sum: 0, n: 0, city: r.city }).sum += r.price;
+      byPh[r.pharmacy].n++;
+      (byCity[r.city] ||= { sum: 0, n: 0 }).sum += r.price;
+      byCity[r.city].n++;
+    });
