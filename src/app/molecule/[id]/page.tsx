@@ -29,3 +29,8 @@ import {
 import { useDawai } from '@/context/DawaiContext';
 import { getBrandQuality, qualityRating } from '@/data/qualityData';
 import { infoOf } from '@/lib/domain';
+import { computeSeenStats } from '@/lib/madOutliers';
+import { localizedName } from '@/i18n';
+import { rs, rs2, sameSF, savePct, unitLabel } from '@/lib/utils';
+import { BilingualBlock } from '@/components/BilingualBlock';
+import { TcIcon } from '@/components/TcIcon';
