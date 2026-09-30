@@ -50,3 +50,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const initialRef = searchParams.get('ref');
 
   const {
+    molMap,
+    brands,
+    brMap,
+    allPrices,
+    addPriceObservation,
+    setAddModalBrandId,
