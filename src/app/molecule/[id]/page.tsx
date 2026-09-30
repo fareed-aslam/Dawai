@@ -135,3 +135,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const spChartData = useMemo(() => {
     const b = brMap[activeSpBrand];
     if (!b) return null;
+    const brandLogs = molLogs.filter(r => r.brand === activeSpBrand && r.status !== 'pending');
+    if (!brandLogs.length) return { b, bars: [], cities: [], max: b.mrp };
+    const byPh: Record<string, { sum: number; n: number; city: string }> = {};
+    const byCity: Record<string, { sum: number; n: number }> = {};
+    brandLogs.forEach(r => {
