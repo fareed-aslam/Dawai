@@ -76,3 +76,8 @@ export default function ClassPage({ params }: { params: Promise<{ tc: string }> 
               </div>
             </Link>
           );
+        })}
+      </div>
+    </div>
+  );
+}
