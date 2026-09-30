@@ -77,3 +77,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [cardOpen, setCardOpen] = useState(false);
   const [mapOpen, setMapOpen] = useState(false);
+
+  // Street price chart selection & form
+  const [spBrandId, setSpBrandId] = useState<string>('');
+  const [logBrand, setLogBrand] = useState<string>('');
+  const [logPrice, setLogPrice] = useState<string>('');
