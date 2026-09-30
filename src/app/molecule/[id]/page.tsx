@@ -24,3 +24,8 @@ import {
   Printer,
   ShieldCheck,
   Star,
+  X,
+} from 'lucide-react';
+import { useDawai } from '@/context/DawaiContext';
+import { getBrandQuality, qualityRating } from '@/data/qualityData';
+import { infoOf } from '@/lib/domain';
