@@ -71,3 +71,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const [formFilter, setFormFilter] = useState<string>('all');
   const [beOnly, setBeOnly] = useState<boolean>(false);
   const [refId, setRefId] = useState<string>(() =>
+    initialRef && brMap[initialRef]?.mol === id ? initialRef : defaultRef(all)
+  );
+  const [cmpIds, setCmpIds] = useState<string[]>([]);
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [cardOpen, setCardOpen] = useState(false);
+  const [mapOpen, setMapOpen] = useState(false);
