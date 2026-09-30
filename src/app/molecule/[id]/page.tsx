@@ -114,3 +114,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
 
   // Street price observations for this molecule (approved only for charts/stats)
   const molLogs = useMemo(
+    () =>
+      allPrices
+        .filter(r => brMap[r.brand]?.mol === id && r.status !== 'rejected')
+        .sort((a, b) => b.date.localeCompare(a.date)),
+    [allPrices, brMap, id]
