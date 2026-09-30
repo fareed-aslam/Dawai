@@ -19,3 +19,8 @@ import {
   FileText,
   Flag,
   Heart,
+  MapPin,
+  Plus,
+  Printer,
+  ShieldCheck,
+  Star,
