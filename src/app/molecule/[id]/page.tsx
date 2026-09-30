@@ -124,3 +124,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const orderedByLogs = useMemo(() => {
     const counts: Record<string, number> = {};
     all.forEach(b => {
+      counts[b.id] = molLogs.filter(r => r.brand === b.id && r.status !== 'pending').length;
+    });
+    return [...all].sort((a, b) => (counts[b.id] || 0) - (counts[a.id] || 0));
+  }, [all, molLogs]);
+
+  const activeSpBrand = spBrandId && brMap[spBrandId]?.mol === id ? spBrandId : orderedByLogs[0]?.id || '';
