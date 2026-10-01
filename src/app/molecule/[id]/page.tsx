@@ -198,3 +198,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
         toast(`Saved & flagged for MAD moderation review: ${res.reason || 'outlier'}`, 'bad');
       } else {
         toast(t('log_saved'), 'ok');
+      }
+    } finally {
+      setSavingLog(false);
+    }
+  };
+
