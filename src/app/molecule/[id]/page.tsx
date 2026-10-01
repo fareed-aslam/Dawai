@@ -204,3 +204,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
     }
   };
 
+  const cmpBrands = cmpIds.map(cid => brMap[cid]).filter(Boolean);
+  const minCmpUnit = cmpBrands.length ? Math.min(...cmpBrands.map(b => b.unit)) : 0;
+
+  return (
+    <div>
