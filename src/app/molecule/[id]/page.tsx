@@ -172,3 +172,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
       if (prev.includes(brandId)) return prev.filter(x => x !== brandId);
       if (prev.length >= 3) {
         toast(t('m_cmp_hint'));
+        return prev;
+      }
+      return [...prev, brandId];
+    });
+  };
