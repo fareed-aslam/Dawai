@@ -188,3 +188,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
     try {
       const res = await addPriceObservation({
         brand: activeLogBrand,
+        price: priceNum,
+        pharmacy: logPharmacy.trim() || '—',
+        city: logCity.trim() || '—',
+      });
+      setSpBrandId(activeLogBrand);
