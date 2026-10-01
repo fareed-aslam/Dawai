@@ -182,3 +182,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
     const priceNum = Number(logPrice);
     if (!activeLogBrand || !(priceNum > 0)) {
       toast(t('log_invalid'), 'bad');
+      return;
+    }
+    setSavingLog(true);
+    try {
+      const res = await addPriceObservation({
+        brand: activeLogBrand,
