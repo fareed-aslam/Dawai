@@ -167,3 +167,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   const info = infoOf(m);
   const qSummary = qualityRating(m, all);
 
+  const toggleCmp = (brandId: string) => {
+    setCmpIds(prev => {
+      if (prev.includes(brandId)) return prev.filter(x => x !== brandId);
+      if (prev.length >= 3) {
+        toast(t('m_cmp_hint'));
