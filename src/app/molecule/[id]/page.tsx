@@ -156,3 +156,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
   if (!m) {
     return (
       <div className="empty">
+        <p>Molecule not found.</p>
+        <Link href="/" className="btn ghost" style={{ marginTop: 12 }}>
+          <ArrowLeft size={16} /> {t('back')}
+        </Link>
+      </div>
