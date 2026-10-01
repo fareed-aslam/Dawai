@@ -193,3 +193,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
         city: logCity.trim() || '—',
       });
       setSpBrandId(activeLogBrand);
+      setLogPrice('');
+      if (res.outlierFlagged) {
+        toast(`Saved & flagged for MAD moderation review: ${res.reason || 'outlier'}`, 'bad');
+      } else {
+        toast(t('log_saved'), 'ok');
