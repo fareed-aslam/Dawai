@@ -161,3 +161,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           <ArrowLeft size={16} /> {t('back')}
         </Link>
       </div>
+    );
+  }
+
+  const info = infoOf(m);
+  const qSummary = qualityRating(m, all);
+
