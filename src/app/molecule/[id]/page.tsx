@@ -246,3 +246,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             onClick={() => setDrawerOpen(true)}
           >
             <Columns2 size={16} /> {t('m_cmp')} ({cmpIds.length})
+          </button>
+        </div>
+      </div>
+
+      {/* Main Grid + Rail */}
