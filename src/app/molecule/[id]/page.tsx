@@ -272,3 +272,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           {/* Filters */}
           <div className="filters">
             <div className="grp">
+              <span className="lbl">{t('m_strength')}</span>
+              <button
+                type="button"
+                className={`chip ${strengthFilter === 'all' ? 'on' : ''}`}
+                onClick={() => setStrengthFilter('all')}
