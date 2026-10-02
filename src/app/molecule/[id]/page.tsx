@@ -288,3 +288,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   onClick={() => setStrengthFilter(s)}
                 >
                   {s}
+                </button>
+              ))}
+            </div>
+
+            <div className="grp">
