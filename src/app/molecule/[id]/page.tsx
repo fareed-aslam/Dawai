@@ -225,3 +225,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             {m.imported && <span className="pill blue">{t('m_imported')}</span>}
             <span className="pill">
               {all.length} {t('m_brands')}
+            </span>
+          </div>
+          <h2>{m.en}</h2>
+          <div className="ur urname">{m.ur}</div>
+          <div style={{ marginTop: 10 }}>
