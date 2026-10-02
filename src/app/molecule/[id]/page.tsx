@@ -241,3 +241,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           </button>
           <button
             type="button"
+            className="btn"
+            disabled={cmpIds.length < 2}
+            onClick={() => setDrawerOpen(true)}
+          >
+            <Columns2 size={16} /> {t('m_cmp')} ({cmpIds.length})
