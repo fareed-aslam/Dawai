@@ -209,3 +209,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
 
   return (
     <div>
+      {/* Molecule Header */}
+      <div className="mhead">
+        <div style={{ minWidth: 0, flex: 1 }}>
+          <div className="row" style={{ gap: 6, marginBottom: 8 }}>
+            <span className="pill mint">{m.cls}</span>
