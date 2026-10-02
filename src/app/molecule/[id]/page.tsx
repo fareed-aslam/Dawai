@@ -256,3 +256,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           {/* Counselling Callout */}
           <div className="callout mint" style={{ marginBottom: 16 }}>
             <span className="eyebrow">{t('m_counsel')}</span>
+            <BilingualBlock text={m.counsel} />
+            {m.nti && (
+              <div className="small" style={{ marginTop: 8, color: 'var(--red)', fontWeight: 700, display: 'flex', gap: 6, alignItems: 'flex-start' }}>
+                <AlertTriangle size={15} style={{ flexShrink: 0, marginTop: 2 }} /> {t('m_nti')}
+              </div>
+            )}
