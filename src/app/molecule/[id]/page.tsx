@@ -267,3 +267,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <AlertTriangle size={15} style={{ flexShrink: 0, marginTop: 2 }} /> {t('m_abx')}
               </div>
             )}
+          </div>
+
+          {/* Filters */}
+          <div className="filters">
+            <div className="grp">
