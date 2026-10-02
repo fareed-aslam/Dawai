@@ -262,3 +262,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <AlertTriangle size={15} style={{ flexShrink: 0, marginTop: 2 }} /> {t('m_nti')}
               </div>
             )}
+            {m.abx && (
+              <div className="small" style={{ marginTop: 8, color: 'var(--amber)', fontWeight: 700, display: 'flex', gap: 6, alignItems: 'flex-start' }}>
+                <AlertTriangle size={15} style={{ flexShrink: 0, marginTop: 2 }} /> {t('m_abx')}
+              </div>
+            )}
