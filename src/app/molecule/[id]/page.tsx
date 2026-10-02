@@ -230,3 +230,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           <h2>{m.en}</h2>
           <div className="ur urname">{m.ur}</div>
           <div style={{ marginTop: 10 }}>
+            <span className="eyebrow">{t('m_used')}</span>
+            <BilingualBlock text={m.uses} />
+          </div>
+        </div>
+
