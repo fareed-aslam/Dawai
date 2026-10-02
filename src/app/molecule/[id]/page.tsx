@@ -235,3 +235,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           </div>
         </div>
 
+        <div className="acts">
+          <button type="button" className="btn ghost" onClick={() => setCardOpen(true)}>
+            <FileText size={16} /> {t('m_card')}
+          </button>
+          <button
+            type="button"
