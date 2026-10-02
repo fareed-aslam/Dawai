@@ -214,3 +214,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
         <div style={{ minWidth: 0, flex: 1 }}>
           <div className="row" style={{ gap: 6, marginBottom: 8 }}>
             <span className="pill mint">{m.cls}</span>
+            <Link href={`/class/${m.tc}`} className="pill violet" style={{ textDecoration: 'none' }}>
+              <TcIcon tc={m.tc} size={13} /> {t('tc_' + m.tc)}
+            </Link>
+            {m.abx && <span className="pill amber">Antibiotic</span>}
+            {m.abx && m.aware && (
