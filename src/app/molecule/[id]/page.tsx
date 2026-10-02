@@ -219,3 +219,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </Link>
             {m.abx && <span className="pill amber">Antibiotic</span>}
             {m.abx && m.aware && (
+              <span className={`aware ${m.aware}`}>{t('aware_' + m.aware)}</span>
+            )}
+            {m.nti && <span className="pill red">Narrow therapeutic index</span>}
+            {m.imported && <span className="pill blue">{t('m_imported')}</span>}
+            <span className="pill">
+              {all.length} {t('m_brands')}
