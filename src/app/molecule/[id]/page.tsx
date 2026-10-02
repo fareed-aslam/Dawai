@@ -283,3 +283,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               {strengths.map(s => (
                 <button
                   key={s}
+                  type="button"
+                  className={`chip ${strengthFilter === s ? 'on' : ''}`}
+                  onClick={() => setStrengthFilter(s)}
+                >
+                  {s}
