@@ -251,3 +251,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
       </div>
 
       {/* Main Grid + Rail */}
+      <div className="results">
+        <div>
+          {/* Counselling Callout */}
+          <div className="callout mint" style={{ marginBottom: 16 }}>
+            <span className="eyebrow">{t('m_counsel')}</span>
