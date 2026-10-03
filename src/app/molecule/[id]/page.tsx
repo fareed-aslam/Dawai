@@ -299,3 +299,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 className={`chip ${formFilter === 'all' ? 'on' : ''}`}
                 onClick={() => setFormFilter('all')}
               >
+                {t('all')}
+              </button>
+              {forms.map(f => (
+                <button
+                  key={f}
