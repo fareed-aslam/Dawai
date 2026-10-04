@@ -362,3 +362,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   const best = b.unit === minBy[k] && cntBy[k] > 1;
                   const isRef = b.id === activeRefId;
                   const comparable = refBrand && sameSF(refBrand, b);
+                  const pct = comparable && refBrand ? savePct(refBrand, b) : 0;
+                  const seen = computeSeenStats(b, allPrices);
+                  const qual = getBrandQuality(b);
+
+                  return (
