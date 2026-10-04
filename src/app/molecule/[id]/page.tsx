@@ -325,3 +325,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             <div className="grp" style={{ marginLeft: 'auto' }}>
               <span className="lbl">{t('m_ref')}</span>
               <select
+                value={activeRefId}
+                onChange={e => setRefId(e.target.value)}
+                style={{ width: 'auto', padding: '6px 10px', minHeight: 36 }}
+              >
+                {rows.map(b => (
