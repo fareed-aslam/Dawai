@@ -367,3 +367,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   const qual = getBrandQuality(b);
 
                   return (
+                    <tr key={b.id} className={`${best ? 'best' : ''} ${isRef ? 'ref' : ''}`}>
+                      <td className="full">
+                        <label className="ck">
+                          <input
+                            type="checkbox"
+                            checked={cmpIds.includes(b.id)}
