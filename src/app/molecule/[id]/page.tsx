@@ -314,3 +314,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </div>
 
             <button
+              type="button"
+              className={`chip ${beOnly ? 'on' : ''}`}
+              onClick={() => setBeOnly(v => !v)}
+              title="Filter to Bioequivalence / WHO-PQ verified brands"
+            >
+              <ShieldCheck size={14} /> {t('m_be_only')}
