@@ -330,3 +330,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 style={{ width: 'auto', padding: '6px 10px', minHeight: 36 }}
               >
                 {rows.map(b => (
+                  <option key={b.id} value={b.id}>
+                    {b.name} {b.strength} {t('f_' + b.form)}
+                  </option>
+                ))}
+              </select>
+            </div>
