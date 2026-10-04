@@ -309,3 +309,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   onClick={() => setFormFilter(f)}
                 >
                   {t('f_' + f)}
+                </button>
+              ))}
+            </div>
+
+            <button
