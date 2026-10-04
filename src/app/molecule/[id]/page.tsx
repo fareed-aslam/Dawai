@@ -336,3 +336,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 ))}
               </select>
             </div>
+          </div>
+
+          {/* Brand Comparison Table */}
+          {rows.length === 0 ? (
+            <div className="empty">{t('no_rows')}</div>
