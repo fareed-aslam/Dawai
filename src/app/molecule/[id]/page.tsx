@@ -383,3 +383,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                               <span className="pill mint">
                                 <Star size={11} /> {t('cheapest')}
                               </span>
+                            )}{' '}
+                            {b.imported && <span className="pill blue">{t('m_imported')}</span>}
+                            <br />
+                            <span className="sub">{b.mfr}</span>
+                          </span>
