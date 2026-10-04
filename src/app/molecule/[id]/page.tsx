@@ -320,3 +320,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               title="Filter to Bioequivalence / WHO-PQ verified brands"
             >
               <ShieldCheck size={14} /> {t('m_be_only')}
+            </button>
+
+            <div className="grp" style={{ marginLeft: 'auto' }}>
+              <span className="lbl">{t('m_ref')}</span>
+              <select
