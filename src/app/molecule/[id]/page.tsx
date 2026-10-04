@@ -346,3 +346,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             <table className="btable">
               <thead>
                 <tr>
+                  <th>{t('col_brand')}</th>
+                  <th>{t('col_sf')}</th>
+                  <th>{t('m_quality_col')}</th>
+                  <th className="num">{t('col_pack')}</th>
+                  <th className="num">{t('col_unit')}</th>
