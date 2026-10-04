@@ -357,3 +357,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 </tr>
               </thead>
               <tbody>
+                {rows.map(b => {
+                  const k = `${b.strength}|${b.form}`;
+                  const best = b.unit === minBy[k] && cntBy[k] > 1;
+                  const isRef = b.id === activeRefId;
+                  const comparable = refBrand && sameSF(refBrand, b);
