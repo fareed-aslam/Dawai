@@ -341,3 +341,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           {/* Brand Comparison Table */}
           {rows.length === 0 ? (
             <div className="empty">{t('no_rows')}</div>
+          ) : (
+            <div style={{ overflowX: 'auto', borderRadius: 'var(--radius)' }}>
+            <table className="btable">
+              <thead>
+                <tr>
