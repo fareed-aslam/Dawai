@@ -373,3 +373,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           <input
                             type="checkbox"
                             checked={cmpIds.includes(b.id)}
+                            onChange={() => toggleCmp(b.id)}
+                            aria-label={`${t('compare')} ${b.name}`}
+                          />
+                          <span>
+                            <span className="name">{b.name}</span>{' '}
