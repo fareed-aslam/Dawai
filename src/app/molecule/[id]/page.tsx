@@ -388,3 +388,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                             <br />
                             <span className="sub">{b.mfr}</span>
                           </span>
+                        </label>
+                      </td>
+                      <td data-l={t('col_sf')}>
+                        {b.strength}
+                        <br />
+                        <span className="sub">{t('f_' + b.form)}</span>
