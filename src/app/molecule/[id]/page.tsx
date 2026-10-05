@@ -399,3 +399,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         <span
                           className={`pill ${
                             qual.tier === 'originator' || qual.tier === 'who_pq'
+                              ? 'mint'
+                              : qual.tier === 'drap_be'
+                              ? 'blue'
+                              : ''
+                          }`}
