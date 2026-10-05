@@ -394,3 +394,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         {b.strength}
                         <br />
                         <span className="sub">{t('f_' + b.form)}</span>
+                      </td>
+                      <td data-l={t('m_quality_col')}>
+                        <span
+                          className={`pill ${
+                            qual.tier === 'originator' || qual.tier === 'who_pq'
