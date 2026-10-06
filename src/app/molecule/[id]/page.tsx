@@ -431,3 +431,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           </span>
                         ) : pct > 0.5 ? (
                           <span className="save down">−{pct.toFixed(0)}%</span>
+                        ) : pct < -0.5 ? (
+                          <span className="save up">+{(-pct).toFixed(0)}%</span>
+                        ) : (
+                          <span className="save up">≈</span>
+                        )}
