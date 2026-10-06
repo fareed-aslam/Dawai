@@ -410,3 +410,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         </span>
                         <div className="sub" style={{ marginTop: 2 }}>
                           {qual.score}/100
+                        </div>
+                      </td>
+                      <td className="num" data-l={t('col_pack')}>
+                        {b.packLabel}
+                        <br />
