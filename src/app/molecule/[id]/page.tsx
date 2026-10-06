@@ -425,3 +425,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                       <td className="num" data-l={t('col_save')}>
                         {!comparable ? (
                           <span className="muted">—</span>
+                        ) : isRef ? (
+                          <span className="save zero">
+                            <Flag size={11} /> {t('ref_badge')}
+                          </span>
+                        ) : pct > 0.5 ? (
+                          <span className="save down">−{pct.toFixed(0)}%</span>
