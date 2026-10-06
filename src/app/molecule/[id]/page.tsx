@@ -447,3 +447,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                               }}
                             >
                               {seen.delta > 0 ? '+' : ''}
+                              {seen.delta.toFixed(0)}% {t('seen_vs')}
+                            </span>
+                          </>
+                        ) : (
+                          <span className="muted">—</span>
