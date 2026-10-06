@@ -441,3 +441,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         {seen ? (
                           <>
                             <b>{rs(seen.avg)}</b> {t('seen_avg')} · {seen.n}× ·{' '}
+                            <span
+                              style={{
+                                color: seen.delta > 0 ? 'var(--coral-deep)' : 'var(--mint-ink)',
+                              }}
+                            >
+                              {seen.delta > 0 ? '+' : ''}
