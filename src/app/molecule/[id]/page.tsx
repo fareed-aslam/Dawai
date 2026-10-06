@@ -436,3 +436,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         ) : (
                           <span className="save up">≈</span>
                         )}
+                      </td>
+                      <td className="full seen" data-l={t('col_seen')}>
+                        {seen ? (
+                          <>
+                            <b>{rs(seen.avg)}</b> {t('seen_avg')} · {seen.n}× ·{' '}
