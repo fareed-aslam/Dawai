@@ -415,3 +415,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                       <td className="num" data-l={t('col_pack')}>
                         {b.packLabel}
                         <br />
+                        <span className="sub">{rs(b.mrp)}</span>
+                      </td>
+                      <td className="num" data-l={t('col_unit')}>
+                        <span className="unit">
+                          {rs2(b.unit)} <small>/ {unitLabel(b, lang)}</small>
