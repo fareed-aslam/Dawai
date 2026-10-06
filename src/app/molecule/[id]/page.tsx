@@ -404,3 +404,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                               ? 'blue'
                               : ''
                           }`}
+                          title={qual.note}
+                        >
+                          <Award size={11} /> {qual.badge}
+                        </span>
+                        <div className="sub" style={{ marginTop: 2 }}>
+                          {qual.score}/100
