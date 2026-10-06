@@ -420,3 +420,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                       <td className="num" data-l={t('col_unit')}>
                         <span className="unit">
                           {rs2(b.unit)} <small>/ {unitLabel(b, lang)}</small>
+                        </span>
+                      </td>
+                      <td className="num" data-l={t('col_save')}>
+                        {!comparable ? (
+                          <span className="muted">—</span>
