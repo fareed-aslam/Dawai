@@ -468,3 +468,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     </tr>
                   );
                 })}
+              </tbody>
+            </table>
+            </div>
+          )}
+
