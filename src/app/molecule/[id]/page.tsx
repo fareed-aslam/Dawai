@@ -484,3 +484,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </h4>
             {[
               { key: 'se', icon: Activity, label: t('di_se'), data: info.se },
+              { key: 'ci', icon: AlertTriangle, label: t('di_ci'), data: info.ci },
+              { key: 'preg', icon: Heart, label: t('di_preg'), data: info.preg },
+              { key: 'lact', icon: Baby, label: t('di_lact'), data: info.lact },
+              { key: 'store', icon: Box, label: t('di_store'), data: info.store },
+              { key: 'missed', icon: Clock, label: t('di_missed'), data: info.missed },
