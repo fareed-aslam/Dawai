@@ -499,3 +499,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <div className="ibody">
                   <BilingualBlock text={data} />
                 </div>
+              </details>
+            ))}
+            <p className="small muted" style={{ margin: '10px 0 0' }}>
+              {t('di_note')}
+            </p>
+          </div>
