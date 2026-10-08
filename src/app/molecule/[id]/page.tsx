@@ -494,3 +494,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <summary>
                   <Icon size={18} style={{ color: 'var(--mint)', flexShrink: 0 }} />
                   <span>{label}</span>
+                  <ChevronDown size={18} className="chev" style={{ marginLeft: 'auto', color: 'var(--muted)' }} />
+                </summary>
+                <div className="ibody">
+                  <BilingualBlock text={data} />
+                </div>
