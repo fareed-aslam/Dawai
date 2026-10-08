@@ -462,3 +462,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                             onClick={() => setAddModalBrandId(b.id)}
                           >
                             <Plus size={14} /> {t('add')}
+                          </button>
+                        </div>
+                      </td>
+                    </tr>
+                  );
+                })}
