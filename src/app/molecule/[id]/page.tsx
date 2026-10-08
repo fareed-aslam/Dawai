@@ -473,3 +473,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </div>
           )}
 
+          <p className="small muted" style={{ margin: '10px 2px 0' }}>
+            {t('m_note_same')} {t('m_cmp_hint')}
+          </p>
+
+          {/* 6-Section Drug Information Accordion */}
