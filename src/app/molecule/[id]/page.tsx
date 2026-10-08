@@ -478,3 +478,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           </p>
 
           {/* 6-Section Drug Information Accordion */}
+          <div className="card info" style={{ marginTop: 18 }}>
+            <h4 style={{ marginTop: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <BookOpen size={15} style={{ color: 'var(--mint)' }} /> {t('di_title')}
+            </h4>
+            {[
+              { key: 'se', icon: Activity, label: t('di_se'), data: info.se },
