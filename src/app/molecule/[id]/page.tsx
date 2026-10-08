@@ -489,3 +489,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               { key: 'lact', icon: Baby, label: t('di_lact'), data: info.lact },
               { key: 'store', icon: Box, label: t('di_store'), data: info.store },
               { key: 'missed', icon: Clock, label: t('di_missed'), data: info.missed },
+            ].map(({ key, icon: Icon, label, data }) => (
+              <details key={key}>
+                <summary>
+                  <Icon size={18} style={{ color: 'var(--mint)', flexShrink: 0 }} />
+                  <span>{label}</span>
