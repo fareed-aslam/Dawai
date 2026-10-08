@@ -457,3 +457,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                       <td className="full">
                         <div className="rowacts">
                           <button
+                            type="button"
+                            className={`btn sm ${best ? '' : 'ghost'}`}
+                            onClick={() => setAddModalBrandId(b.id)}
+                          >
+                            <Plus size={14} /> {t('add')}
