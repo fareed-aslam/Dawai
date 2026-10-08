@@ -452,3 +452,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           </>
                         ) : (
                           <span className="muted">—</span>
+                        )}
+                      </td>
+                      <td className="full">
+                        <div className="rowacts">
+                          <button
