@@ -557,3 +557,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </div>
           </div>
 
+          {/* Street Prices by Pharmacy Bar Chart */}
+          <div className="card">
+            <h4 style={{ marginTop: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <BarChart3 size={15} style={{ color: 'var(--mint)' }} /> {t('sp_title')}
+            </h4>
+            <p className="small muted" style={{ margin: '0 0 8px' }}>
