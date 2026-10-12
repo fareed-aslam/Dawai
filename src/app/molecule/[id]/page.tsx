@@ -616,3 +616,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                       <i style={{ background: 'var(--coral)' }} />
                       {t('sp_above')}
                     </span>
+                    <span>
+                      <i style={{ background: 'var(--ink)', width: 3 }} />
+                      {t('sp_mrp')} {rs(spChartData.b.mrp)}
+                    </span>
+                  </div>
