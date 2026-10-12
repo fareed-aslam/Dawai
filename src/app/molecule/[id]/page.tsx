@@ -631,3 +631,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   </div>
                 </>
               )}
+            </div>
+          </div>
+
+          {/* Log Observed Street Price + Nearby Pharmacies Map Button */}
+          <div className="card">
+            <h4 style={{ marginTop: 0 }}>{t('m_log')}</h4>
