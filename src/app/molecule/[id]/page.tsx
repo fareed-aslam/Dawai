@@ -552,3 +552,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     Best value BE brand: <b>{qSummary.bestValueBe.name}</b> ({rs2(qSummary.bestValueBe.unit)}/
                     {unitLabel(qSummary.bestValueBe, lang)})
                   </div>
+                )}
+              </div>
+            </div>
+          </div>
+
