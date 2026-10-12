@@ -642,3 +642,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </p>
             <label className="f">{t('col_brand')}</label>
             <select value={activeLogBrand} onChange={e => setLogBrand(e.target.value)}>
+              {all.map(b => (
+                <option key={b.id} value={b.id}>
+                  {b.name} {b.strength} · {b.packLabel}
+                </option>
+              ))}
