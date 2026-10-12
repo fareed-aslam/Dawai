@@ -568,3 +568,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             <select value={activeSpBrand} onChange={e => setSpBrandId(e.target.value)}>
               {orderedByLogs.map(b => {
                 const cnt = molLogs.filter(r => r.brand === b.id && r.status !== 'pending').length;
+                return (
+                  <option key={b.id} value={b.id}>
+                    {b.name} {b.strength} · {cnt} {t('sp_obs')}
+                  </option>
+                );
