@@ -637,3 +637,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           {/* Log Observed Street Price + Nearby Pharmacies Map Button */}
           <div className="card">
             <h4 style={{ marginTop: 0 }}>{t('m_log')}</h4>
+            <p className="small muted" style={{ margin: '0 0 6px' }}>
+              {t('m_log_lead')}
+            </p>
+            <label className="f">{t('col_brand')}</label>
+            <select value={activeLogBrand} onChange={e => setLogBrand(e.target.value)}>
