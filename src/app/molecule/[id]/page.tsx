@@ -584,3 +584,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               ) : (
                 <>
                   <div className="hbars">
+                    {spChartData.bars.map(x => (
+                      <div key={x.ph} className="hbar">
+                        <div className="lab" title={x.ph}>
+                          {x.ph}
+                          <small>
