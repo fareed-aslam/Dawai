@@ -520,3 +520,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <b>{t('m_tc')}:</b> <Link href={`/class/${m.tc}`}>{t('tc_' + m.tc)}</Link>
               </div>
               <div>
+                <b>{t('m_strength')}:</b> {strengths.join(', ')}
+              </div>
+              <div>
+                <b>{t('m_form')}:</b> {forms.map(f => t('f_' + f)).join(', ')}
+              </div>
+              <div>
