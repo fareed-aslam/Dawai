@@ -547,3 +547,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   <ShieldCheck size={15} /> {t('m_quality')}
                 </div>
                 <div style={{ marginTop: 3 }}>{qSummary.summary}</div>
+                {qSummary.bestValueBe && (
+                  <div className="muted" style={{ marginTop: 3 }}>
+                    Best value BE brand: <b>{qSummary.bestValueBe.name}</b> ({rs2(qSummary.bestValueBe.unit)}/
+                    {unitLabel(qSummary.bestValueBe, lang)})
+                  </div>
