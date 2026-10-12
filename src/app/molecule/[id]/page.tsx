@@ -536,3 +536,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               )}
               <div
                 style={{
+                  marginTop: 6,
+                  padding: '9px 11px',
+                  borderRadius: 10,
+                  background: 'var(--tint)',
+                  border: '1px solid var(--line)',
+                }}
