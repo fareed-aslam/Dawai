@@ -515,3 +515,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             <div className="small" style={{ display: 'grid', gap: 5 }}>
               <div>
                 <b>{t('m_class')}:</b> {m.cls}
+              </div>
+              <div>
+                <b>{t('m_tc')}:</b> <Link href={`/class/${m.tc}`}>{t('tc_' + m.tc)}</Link>
+              </div>
+              <div>
