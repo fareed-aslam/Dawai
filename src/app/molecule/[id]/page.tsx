@@ -600,3 +600,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           <span
                             className="mrp"
                             style={{ left: `${((spChartData.b.mrp / spChartData.max) * 100).toFixed(1)}%` }}
+                            title={`${t('sp_mrp')} ${rs(spChartData.b.mrp)}`}
+                          />
+                        </div>
+                        <div className="val">{rs(x.avg)}</div>
+                      </div>
