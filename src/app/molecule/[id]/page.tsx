@@ -526,3 +526,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <b>{t('m_form')}:</b> {forms.map(f => t('f_' + f)).join(', ')}
               </div>
               <div>
+                <b>{t('m_brands')}:</b> {all.length}
+              </div>
+              {m.abx && m.aware && (
+                <div>
+                  <b>{t('m_aware')}:</b>{' '}
