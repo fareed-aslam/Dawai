@@ -589,3 +589,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         <div className="lab" title={x.ph}>
                           {x.ph}
                           <small>
+                            {x.city} · {x.n}×
+                          </small>
+                        </div>
+                        <div className="trk">
+                          <i
