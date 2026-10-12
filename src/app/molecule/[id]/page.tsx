@@ -510,3 +510,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
         {/* Right Rail */}
         <aside className="rail">
           {/* Quick Facts + Bioequivalence / Quality Summary */}
+          <div className="card">
+            <h4 style={{ marginTop: 0 }}>{t('m_facts')}</h4>
+            <div className="small" style={{ display: 'grid', gap: 5 }}>
+              <div>
+                <b>{t('m_class')}:</b> {m.cls}
