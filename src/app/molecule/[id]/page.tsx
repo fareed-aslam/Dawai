@@ -579,3 +579,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             <div style={{ marginTop: 12 }}>
               {!spChartData || spChartData.bars.length === 0 ? (
                 <div className="small muted" style={{ padding: '8px 0' }}>
+                  {t('sp_none')}
+                </div>
+              ) : (
+                <>
+                  <div className="hbars">
