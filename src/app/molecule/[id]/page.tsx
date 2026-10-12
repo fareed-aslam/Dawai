@@ -626,3 +626,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     {spChartData.cities.map(c => (
                       <span key={c.city} className="pill">
                         {c.city} · {rs(c.avg)}
+                      </span>
+                    ))}
+                  </div>
+                </>
+              )}
