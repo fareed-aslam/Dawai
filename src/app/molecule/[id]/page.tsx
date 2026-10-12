@@ -573,3 +573,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     {b.name} {b.strength} · {cnt} {t('sp_obs')}
                   </option>
                 );
+              })}
+            </select>
+
+            <div style={{ marginTop: 12 }}>
+              {!spChartData || spChartData.bars.length === 0 ? (
+                <div className="small muted" style={{ padding: '8px 0' }}>
