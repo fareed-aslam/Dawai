@@ -542,3 +542,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   background: 'var(--tint)',
                   border: '1px solid var(--line)',
                 }}
+              >
+                <div style={{ fontWeight: 800, color: 'var(--mint-ink)', display: 'flex', alignItems: 'center', gap: 5 }}>
+                  <ShieldCheck size={15} /> {t('m_quality')}
+                </div>
+                <div style={{ marginTop: 3 }}>{qSummary.summary}</div>
