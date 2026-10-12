@@ -563,3 +563,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               <BarChart3 size={15} style={{ color: 'var(--mint)' }} /> {t('sp_title')}
             </h4>
             <p className="small muted" style={{ margin: '0 0 8px' }}>
+              {t('sp_lead')}
+            </p>
+            <select value={activeSpBrand} onChange={e => setSpBrandId(e.target.value)}>
+              {orderedByLogs.map(b => {
+                const cnt = molLogs.filter(r => r.brand === b.id && r.status !== 'pending').length;
