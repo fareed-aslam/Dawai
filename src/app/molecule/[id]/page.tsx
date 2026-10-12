@@ -505,3 +505,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               {t('di_note')}
             </p>
           </div>
+        </div>
+
+        {/* Right Rail */}
+        <aside className="rail">
+          {/* Quick Facts + Bioequivalence / Quality Summary */}
