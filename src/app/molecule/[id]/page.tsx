@@ -605,3 +605,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         </div>
                         <div className="val">{rs(x.avg)}</div>
                       </div>
+                    ))}
+                  </div>
+                  <div className="legend">
+                    <span>
+                      <i style={{ background: 'var(--mint)' }} />
