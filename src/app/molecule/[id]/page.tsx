@@ -610,3 +610,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   <div className="legend">
                     <span>
                       <i style={{ background: 'var(--mint)' }} />
+                      {t('sp_below')}
+                    </span>
+                    <span>
+                      <i style={{ background: 'var(--coral)' }} />
+                      {t('sp_above')}
+                    </span>
