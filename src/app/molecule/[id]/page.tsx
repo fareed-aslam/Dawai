@@ -531,3 +531,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               {m.abx && m.aware && (
                 <div>
                   <b>{t('m_aware')}:</b>{' '}
+                  <span className={`aware ${m.aware}`}>{t('aware_' + m.aware)}</span>
+                </div>
+              )}
+              <div
+                style={{
