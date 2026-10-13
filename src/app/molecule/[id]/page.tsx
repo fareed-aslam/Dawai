@@ -647,3 +647,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   {b.name} {b.strength} · {b.packLabel}
                 </option>
               ))}
+            </select>
+            <label className="f">{t('log_price')}</label>
+            <input
+              type="number"
+              min={1}
+              inputMode="numeric"
