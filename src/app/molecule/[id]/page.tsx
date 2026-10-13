@@ -658,3 +658,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               placeholder="e.g. 340"
             />
             <div className="cols">
+              <div>
+                <label className="f">{t('log_pharmacy')}</label>
+                <input
+                  type="text"
+                  maxLength={60}
