@@ -663,3 +663,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <input
                   type="text"
                   maxLength={60}
+                  value={logPharmacy}
+                  onChange={e => setLogPharmacy(e.target.value)}
+                  placeholder="Servaid, D. Watson…"
+                />
+              </div>
