@@ -653,3 +653,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               type="number"
               min={1}
               inputMode="numeric"
+              value={logPrice}
+              onChange={e => setLogPrice(e.target.value)}
+              placeholder="e.g. 340"
+            />
+            <div className="cols">
