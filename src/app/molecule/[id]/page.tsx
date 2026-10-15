@@ -748,3 +748,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   <tr>
                     <th />
                     {cmpBrands.map(b => (
+                      <th
+                        key={b.id}
+                        style={{
+                          width: 'auto',
+                          color: 'var(--ink)',
