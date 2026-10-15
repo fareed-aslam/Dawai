@@ -727,3 +727,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 display: 'flex',
                 alignItems: 'center',
                 gap: 10,
+                padding: '16px 20px 12px',
+                borderBottom: '1px solid var(--line)',
+              }}
+            >
+              <h2 style={{ fontSize: '1.2rem', fontWeight: 800 }}>
