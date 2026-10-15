@@ -679,3 +679,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 />
               </div>
             </div>
+
+            <div className="row" style={{ marginTop: 12 }}>
+              <button
+                type="button"
+                className="btn coral"
