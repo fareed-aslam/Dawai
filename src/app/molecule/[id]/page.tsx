@@ -769,3 +769,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     {cmpBrands.map(b => (
                       <td key={b.id}>{b.mfr}</td>
                     ))}
+                  </tr>
+                  <tr>
+                    <th>{t('m_quality_col')}</th>
+                    {cmpBrands.map(b => {
+                      const q = getBrandQuality(b);
