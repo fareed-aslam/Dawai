@@ -674,3 +674,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   type="text"
                   maxLength={40}
                   value={logCity}
+                  onChange={e => setLogCity(e.target.value)}
+                  placeholder="Lahore, Karachi…"
+                />
+              </div>
+            </div>
