@@ -721,3 +721,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
       {drawerOpen && cmpBrands.length >= 2 && (
         <>
           <div className="drawer-scrim" onClick={() => setDrawerOpen(false)} />
+          <aside className="drawer-panel">
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 10,
