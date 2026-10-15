@@ -690,3 +690,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <Coins size={16} /> {savingLog ? 'Saving…' : t('log_save')}
               </button>
               <button type="button" className="btn ghost" onClick={() => setMapOpen(true)}>
+                <MapPin size={16} /> {t('nearby')}
+              </button>
+            </div>
+
+            <h4>{t('log_recent')}</h4>
