@@ -763,3 +763,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     ))}
                   </tr>
                 </thead>
+                <tbody>
+                  <tr>
+                    <th>{t('mfr')}</th>
+                    {cmpBrands.map(b => (
+                      <td key={b.id}>{b.mfr}</td>
+                    ))}
