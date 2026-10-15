@@ -753,3 +753,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                         style={{
                           width: 'auto',
                           color: 'var(--ink)',
+                          fontSize: '0.96rem',
+                          textTransform: 'none',
+                          letterSpacing: 0,
+                        }}
+                      >
