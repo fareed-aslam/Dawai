@@ -774,3 +774,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     <th>{t('m_quality_col')}</th>
                     {cmpBrands.map(b => {
                       const q = getBrandQuality(b);
+                      return (
+                        <td key={b.id} className={q.beProven ? 'best' : ''}>
+                          <span className={`pill ${q.beProven ? 'mint' : ''}`}>{q.label}</span>
+                          <div className="small muted">{q.score}/100</div>
+                        </td>
