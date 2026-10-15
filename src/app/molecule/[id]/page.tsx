@@ -695,3 +695,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </div>
 
             <h4>{t('log_recent')}</h4>
+            {molLogs.length === 0 ? (
+              <div className="small muted">{t('log_none')}</div>
+            ) : (
+              molLogs.slice(0, 6).map(r => (
+                <div
