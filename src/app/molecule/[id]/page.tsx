@@ -668,3 +668,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   placeholder="Servaid, D. Watson…"
                 />
               </div>
+              <div>
+                <label className="f">{t('log_city')}</label>
+                <input
+                  type="text"
+                  maxLength={40}
+                  value={logCity}
