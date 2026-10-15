@@ -700,3 +700,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             ) : (
               molLogs.slice(0, 6).map(r => (
                 <div
+                  key={r.id}
+                  className="small"
+                  style={{ padding: '6px 0', borderBottom: '1px solid var(--tint-2)' }}
+                >
+                  <b>{brMap[r.brand]?.name}</b> {brMap[r.brand]?.strength} · <b>{rs(r.price)}</b>{' '}
