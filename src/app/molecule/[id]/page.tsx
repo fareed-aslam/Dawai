@@ -742,3 +742,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <X size={18} />
               </button>
             </div>
+            <div style={{ padding: '16px 20px 30px', overflow: 'auto' }}>
+              <table className="cmp">
+                <thead>
+                  <tr>
+                    <th />
+                    {cmpBrands.map(b => (
