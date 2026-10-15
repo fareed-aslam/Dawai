@@ -716,3 +716,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
           </div>
         </aside>
       </div>
+
+      {/* Compare Drawer */}
+      {drawerOpen && cmpBrands.length >= 2 && (
+        <>
+          <div className="drawer-scrim" onClick={() => setDrawerOpen(false)} />
