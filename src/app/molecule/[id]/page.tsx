@@ -684,3 +684,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               <button
                 type="button"
                 className="btn coral"
+                disabled={savingLog}
+                onClick={handleSaveObservation}
+              >
+                <Coins size={16} /> {savingLog ? 'Saving…' : t('log_save')}
+              </button>
+              <button type="button" className="btn ghost" onClick={() => setMapOpen(true)}>
