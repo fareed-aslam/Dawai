@@ -758,3 +758,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           letterSpacing: 0,
                         }}
                       >
+                        {b.name} {b.orig && <span className="pill coral">{t('orig')}</span>}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
