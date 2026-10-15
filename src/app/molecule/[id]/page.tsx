@@ -711,3 +711,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     {r.seed ? ' · seed' : ''}
                   </span>
                 </div>
+              ))
+            )}
+          </div>
+        </aside>
+      </div>
