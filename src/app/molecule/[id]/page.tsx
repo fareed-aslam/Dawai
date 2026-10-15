@@ -737,3 +737,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               <button
                 className="btn ghost sm"
                 style={{ marginLeft: 'auto', padding: 6 }}
+                onClick={() => setDrawerOpen(false)}
+              >
+                <X size={18} />
+              </button>
+            </div>
