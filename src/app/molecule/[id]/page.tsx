@@ -732,3 +732,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               }}
             >
               <h2 style={{ fontSize: '1.2rem', fontWeight: 800 }}>
+                {t('m_cmp')} · {localizedName(lang, m)}
+              </h2>
+              <button
+                className="btn ghost sm"
+                style={{ marginLeft: 'auto', padding: 6 }}
