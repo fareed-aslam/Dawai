@@ -705,3 +705,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   style={{ padding: '6px 0', borderBottom: '1px solid var(--tint-2)' }}
                 >
                   <b>{brMap[r.brand]?.name}</b> {brMap[r.brand]?.strength} · <b>{rs(r.price)}</b>{' '}
+                  {r.status === 'pending' && <span className="pill amber">{t('crowd_pending')}</span>}{' '}
+                  <span className="muted">
+                    {r.pharmacy}, {r.city} · {r.date}
+                    {r.seed ? ' · seed' : ''}
+                  </span>
+                </div>
