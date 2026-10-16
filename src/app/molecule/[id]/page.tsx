@@ -790,3 +790,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   </tr>
                   <tr>
                     <th>{t('m_form')}</th>
+                    {cmpBrands.map(b => (
+                      <td key={b.id}>{t('f_' + b.form)}</td>
+                    ))}
+                  </tr>
+                  <tr>
