@@ -779,3 +779,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           <span className={`pill ${q.beProven ? 'mint' : ''}`}>{q.label}</span>
                           <div className="small muted">{q.score}/100</div>
                         </td>
+                      );
+                    })}
+                  </tr>
+                  <tr>
+                    <th>{t('m_strength')}</th>
+                    {cmpBrands.map(b => (
