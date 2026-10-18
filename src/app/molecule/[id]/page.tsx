@@ -827,3 +827,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     {cmpBrands.map(b => (
                       <td key={b.id}>
                         <button
+                          className="btn sm"
+                          onClick={() => {
+                            setDrawerOpen(false);
+                            setAddModalBrandId(b.id);
+                          }}
