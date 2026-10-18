@@ -869,3 +869,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               </button>
             </div>
             <div style={{ padding: '18px 22px 24px' }}>
+              <div className="pcard">
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
