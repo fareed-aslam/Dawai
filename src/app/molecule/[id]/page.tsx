@@ -885,3 +885,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     <div className="ur" style={{ textAlign: 'left', color: 'var(--mint-deep)' }}>
                       {m.ur}
                     </div>
+                  </div>
+                  <div className="small muted" style={{ textAlign: 'right' }}>
+                    {m.cls}
+                    <br />
+                    {refBrand.strength} {t('f_' + refBrand.form)}
