@@ -806,3 +806,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                       <td key={b.id}>{rs(b.mrp)}</td>
                     ))}
                   </tr>
+                  <tr>
+                    <th>{t('col_unit')}</th>
+                    {cmpBrands.map(b => (
+                      <td key={b.id} className={b.unit === minCmpUnit ? 'best' : ''}>
+                        <b>{rs2(b.unit)}</b> / {unitLabel(b, lang)}
