@@ -880,3 +880,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   }}
                 >
                   <div>
+                    <div className="eyebrow">Dawai · Medicine card</div>
+                    <h2 style={{ fontSize: '1.45rem', marginTop: 2 }}>{m.en}</h2>
+                    <div className="ur" style={{ textAlign: 'left', color: 'var(--mint-deep)' }}>
+                      {m.ur}
+                    </div>
