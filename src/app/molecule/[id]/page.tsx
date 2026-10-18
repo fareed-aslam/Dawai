@@ -859,3 +859,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 gap: 10,
               }}
             >
+              <h2 style={{ fontSize: '1.2rem', fontWeight: 800 }}>{t('m_card')}</h2>
+              <button
+                className="btn ghost sm"
+                style={{ marginLeft: 'auto', padding: 6 }}
+                onClick={() => setCardOpen(false)}
