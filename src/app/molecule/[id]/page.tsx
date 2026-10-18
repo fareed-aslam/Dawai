@@ -832,3 +832,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                             setDrawerOpen(false);
                             setAddModalBrandId(b.id);
                           }}
+                        >
+                          <Plus size={14} /> {t('add')}
+                        </button>
+                      </td>
+                    ))}
