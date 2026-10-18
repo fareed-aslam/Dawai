@@ -874,3 +874,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   style={{
                     display: 'flex',
                     justifyContent: 'space-between',
+                    gap: 12,
+                    borderBottom: '1px solid var(--line)',
+                    paddingBottom: 10,
+                  }}
+                >
+                  <div>
