@@ -848,3 +848,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
       {/* Printable Medicine Card Modal */}
       {cardOpen && refBrand && (
         <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setCardOpen(false)}>
+          <div className="modal-box" role="dialog" aria-modal="true">
+            <div
+              className="noprint"
+              style={{
+                padding: '16px 22px 12px',
