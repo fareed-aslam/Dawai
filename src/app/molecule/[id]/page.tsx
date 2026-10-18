@@ -843,3 +843,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
             </div>
           </aside>
         </>
+      )}
+
+      {/* Printable Medicine Card Modal */}
+      {cardOpen && refBrand && (
+        <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setCardOpen(false)}>
