@@ -954,3 +954,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
               <div className="row noprint" style={{ marginTop: 16 }}>
                 <button type="button" className="btn" onClick={() => window.print()}>
                   <Printer size={16} /> {t('print')}
+                </button>
+                <button type="button" className="btn ghost" onClick={() => setCardOpen(false)}>
+                  {t('close')}
+                </button>
+              </div>
