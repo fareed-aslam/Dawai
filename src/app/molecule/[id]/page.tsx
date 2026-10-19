@@ -959,3 +959,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   {t('close')}
                 </button>
               </div>
+            </div>
+          </div>
+        </div>
+      )}
+
