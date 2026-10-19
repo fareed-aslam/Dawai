@@ -40,3 +40,8 @@ import {
   personAlerts,
   personKey,
   profileAlerts,
+  stockIssues,
+  whoLabel,
+} from '@/lib/domain';
+import { localizedName } from '@/i18n';
+import { doseText, fill, rs, WHO_LIST } from '@/lib/utils';
