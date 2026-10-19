@@ -911,3 +911,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     <tr>
                       <th>{t('col_brand')}</th>
                       <th>{t('mfr')}</th>
+                      <th>{t('m_quality_col')}</th>
+                      <th>{t('col_pack')}</th>
+                      <th>{t('col_unit')}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
