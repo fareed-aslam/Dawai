@@ -906,3 +906,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <BilingualBlock text={info.store} />
 
                 <h4>Interchangeable brands ({refBrand.strength})</h4>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>{t('col_brand')}</th>
+                      <th>{t('mfr')}</th>
