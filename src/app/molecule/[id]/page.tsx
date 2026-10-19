@@ -927,3 +927,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           </td>
                           <td>{b.mfr}</td>
                           <td>{getBrandQuality(b).badge}</td>
+                          <td>
+                            {b.packLabel} ({rs(b.mrp)})
+                          </td>
+                          <td>
+                            <b>{rs2(b.unit)}</b>
+                          </td>
