@@ -922,3 +922,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                       .sort((a, b) => a.unit - b.unit)
                       .map(b => (
                         <tr key={b.id}>
+                          <td>
+                            <b>{b.name}</b>
+                          </td>
+                          <td>{b.mfr}</td>
+                          <td>{getBrandQuality(b).badge}</td>
