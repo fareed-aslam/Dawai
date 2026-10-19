@@ -943,3 +943,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     fontSize: '0.76rem',
                     color: 'var(--muted)',
                     marginTop: 14,
+                    borderTop: '1px dashed var(--line)',
+                    paddingTop: 8,
+                  }}
+                >
+                  Dawai · Illustrative seed prices — verify against DRAP MRP and your pharmacist. Not medical advice.
