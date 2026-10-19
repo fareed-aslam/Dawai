@@ -890,3 +890,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     {m.cls}
                     <br />
                     {refBrand.strength} {t('f_' + refBrand.form)}
+                  </div>
+                </div>
+
+                <h4>{t('m_used')}</h4>
+                <BilingualBlock text={m.uses} />
+
