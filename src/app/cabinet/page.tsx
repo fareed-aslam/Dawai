@@ -45,3 +45,8 @@ import {
 } from '@/lib/domain';
 import { localizedName } from '@/i18n';
 import { doseText, fill, rs, WHO_LIST } from '@/lib/utils';
+import { BilingualBlock } from '@/components/BilingualBlock';
+import type { AgeBand, CabinetItem, FamilyProfile, WhoKey } from '@/types/dawai';
+
+function CabinetContent() {
+  const searchParams = useSearchParams();
