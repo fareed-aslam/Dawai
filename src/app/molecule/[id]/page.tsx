@@ -896,3 +896,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                 <h4>{t('m_used')}</h4>
                 <BilingualBlock text={m.uses} />
 
+                <h4>{t('m_counsel')}</h4>
+                <BilingualBlock text={m.counsel} />
+
+                <h4>{t('di_missed')}</h4>
+                <BilingualBlock text={info.missed} />
