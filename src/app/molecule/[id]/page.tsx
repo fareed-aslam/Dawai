@@ -948,3 +948,9 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                   }}
                 >
                   Dawai · Illustrative seed prices — verify against DRAP MRP and your pharmacist. Not medical advice.
+                </div>
+              </div>
+
+              <div className="row noprint" style={{ marginTop: 16 }}>
+                <button type="button" className="btn" onClick={() => window.print()}>
+                  <Printer size={16} /> {t('print')}
