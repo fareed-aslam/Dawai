@@ -933,3 +933,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                           <td>
                             <b>{rs2(b.unit)}</b>
                           </td>
+                        </tr>
+                      ))}
+                  </tbody>
+                </table>
+
