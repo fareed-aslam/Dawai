@@ -50,3 +50,9 @@ import type { AgeBand, CabinetItem, FamilyProfile, WhoKey } from '@/types/dawai'
 
 function CabinetContent() {
   const searchParams = useSearchParams();
+  const initialTab = searchParams.get('tab');
+  const [tab, setTab] = useState<'cab' | 'family' | 'stock'>(
+    initialTab === 'family' || initialTab === 'stock' ? initialTab : 'cab'
+  );
+
+  const {
