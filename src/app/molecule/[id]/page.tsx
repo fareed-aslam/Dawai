@@ -917,3 +917,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
                     </tr>
                   </thead>
                   <tbody>
+                    {all
+                      .filter(x => sameSF(x, refBrand))
+                      .sort((a, b) => a.unit - b.unit)
+                      .map(b => (
+                        <tr key={b.id}>
