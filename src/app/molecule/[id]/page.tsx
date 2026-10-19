@@ -964,3 +964,8 @@ export default function MoleculePage({ params }: { params: Promise<{ id: string 
         </div>
       )}
 
+      {/* Nearby Pharmacies Leaflet Map Modal */}
+      <PharmacyMapModal open={mapOpen} onClose={() => setMapOpen(false)} molecule={m} />
+    </div>
+  );
+}
