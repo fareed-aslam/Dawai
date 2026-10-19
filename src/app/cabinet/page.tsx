@@ -24,3 +24,8 @@ import {
   X,
 } from 'lucide-react';
 import { useDawai } from '@/context/DawaiContext';
+import {
+  AGE_OPTS,
+  ALLERGY_OPTS,
+  cheapestEq,
+  checkInteractions,
