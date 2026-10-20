@@ -87,3 +87,9 @@ function CabinetContent() {
   const byPerson = useMemo(() => {
     const map = new Map<string, CabinetItem[]>();
     cabinet.forEach(it => {
+      if (!brMap[it.brand]) return;
+      const pk = personKey(it);
+      const arr = map.get(pk) || [];
+      arr.push(it);
+      map.set(pk, arr);
+    });
