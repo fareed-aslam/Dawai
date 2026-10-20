@@ -77,3 +77,8 @@ function CabinetContent() {
   } = useDawai();
 
   // Family form & check-a-medicine modals
+  const [profModal, setProfModal] = useState<Partial<FamilyProfile> | null>(null);
+  const [checkProf, setCheckProf] = useState<FamilyProfile | null>(null);
+  const [checkMolId, setCheckMolId] = useState<string>(molecules[0]?.id || 'paracetamol');
+
+  const issues = useMemo(() => stockIssues(cabinet, brMap), [cabinet, brMap]);
