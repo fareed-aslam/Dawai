@@ -103,3 +103,9 @@ function CabinetContent() {
       const b = brMap[it.brand];
       if (!b || !courseActive(it)) return;
       const cur = itemMonthly(it, brMap);
+      const ch = cheapestEq(b, brands);
+      const chCost = ch.unit * it.dose * 30;
+      tot += cur;
+      sav += Math.max(0, cur - chCost);
+    });
+    return { totalMonthly: tot, totalSaving: sav };
