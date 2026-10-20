@@ -98,3 +98,8 @@ function CabinetContent() {
 
   const { totalMonthly, totalSaving } = useMemo(() => {
     let tot = 0;
+    let sav = 0;
+    cabinet.forEach(it => {
+      const b = brMap[it.brand];
+      if (!b || !courseActive(it)) return;
+      const cur = itemMonthly(it, brMap);
