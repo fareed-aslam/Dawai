@@ -82,3 +82,8 @@ function CabinetContent() {
   const [checkMolId, setCheckMolId] = useState<string>(molecules[0]?.id || 'paracetamol');
 
   const issues = useMemo(() => stockIssues(cabinet, brMap), [cabinet, brMap]);
+
+  // Group cabinet items by person
+  const byPerson = useMemo(() => {
+    const map = new Map<string, CabinetItem[]>();
+    cabinet.forEach(it => {
