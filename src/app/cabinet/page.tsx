@@ -93,3 +93,8 @@ function CabinetContent() {
       arr.push(it);
       map.set(pk, arr);
     });
+    return [...map.entries()];
+  }, [cabinet, brMap]);
+
+  const { totalMonthly, totalSaving } = useMemo(() => {
+    let tot = 0;
