@@ -61,3 +61,8 @@ function CabinetContent() {
     removeCabinetItem,
     updateCabinetItem,
     extras,
+    toggleExtra,
+    family,
+    saveFamilyProfile,
+    removeFamilyProfile,
+    molecules,
