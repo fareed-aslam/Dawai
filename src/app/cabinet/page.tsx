@@ -56,3 +56,8 @@ function CabinetContent() {
   );
 
   const {
+    cabinet,
+    setCabinet,
+    removeCabinetItem,
+    updateCabinetItem,
+    extras,
