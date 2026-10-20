@@ -72,3 +72,8 @@ function CabinetContent() {
     loadDemo,
     setOcrModalOpen,
     lang,
+    t,
+    toast,
+  } = useDawai();
+
+  // Family form & check-a-medicine modals
