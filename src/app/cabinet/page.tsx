@@ -156,3 +156,8 @@ function CabinetContent() {
       <div className="phead">
         <div>
           <h2>{t('c_title')}</h2>
+          <p>{t('c_lead')}</p>
+        </div>
+        <div className="acts">
+          <button type="button" className="btn ghost" onClick={() => setOcrModalOpen(true)}>
+            <Camera size={16} /> {t('c_ocr')}
