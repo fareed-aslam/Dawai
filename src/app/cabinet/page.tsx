@@ -140,3 +140,9 @@ function CabinetContent() {
   const stockKpis = useMemo(() => {
     let expired = 0;
     let soon = 0;
+    let refill = 0;
+    sortedStock.forEach(it => {
+      const ex = expiryStatus(it.expiry);
+      const dos = daysOfStock(it);
+      if (ex.status === 'expired') expired++;
+      else if (ex.status === 'soon') soon++;
