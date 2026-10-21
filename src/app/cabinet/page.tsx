@@ -161,3 +161,9 @@ function CabinetContent() {
         <div className="acts">
           <button type="button" className="btn ghost" onClick={() => setOcrModalOpen(true)}>
             <Camera size={16} /> {t('c_ocr')}
+          </button>
+          {cabinet.length > 0 && (
+            <button
+              type="button"
+              className="btn danger"
+              onClick={() => {
