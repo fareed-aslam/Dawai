@@ -146,3 +146,8 @@ function CabinetContent() {
       const dos = daysOfStock(it);
       if (ex.status === 'expired') expired++;
       else if (ex.status === 'soon') soon++;
+      if (dos != null && dos <= 7) refill++;
+    });
+    return { expired, soon, refill, total: sortedStock.length };
+  }, [sortedStock]);
+
