@@ -167,3 +167,8 @@ function CabinetContent() {
               type="button"
               className="btn danger"
               onClick={() => {
+                setCabinet([]);
+                toast(t('removed'));
+              }}
+            >
+              <Trash2 size={16} /> {t('c_clear')}
