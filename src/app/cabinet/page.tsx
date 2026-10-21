@@ -114,3 +114,8 @@ function CabinetContent() {
   const saveRatio = totalMonthly > 0 ? Math.min(1, totalSaving / totalMonthly) : 0;
   const ringCirc = 2 * Math.PI * 20;
 
+  const handleSwitch = (item: CabinetItem) => {
+    const b = brMap[item.brand];
+    if (!b) return;
+    if (molMap[b.mol]?.nti && !window.confirm(t('c_nti_sw'))) return;
+    const ch = cheapestEq(b, brands);
