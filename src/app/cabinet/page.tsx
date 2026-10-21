@@ -109,3 +109,8 @@ function CabinetContent() {
       sav += Math.max(0, cur - chCost);
     });
     return { totalMonthly: tot, totalSaving: sav };
+  }, [brands, brMap, cabinet]);
+
+  const saveRatio = totalMonthly > 0 ? Math.min(1, totalSaving / totalMonthly) : 0;
+  const ringCirc = 2 * Math.PI * 20;
+
