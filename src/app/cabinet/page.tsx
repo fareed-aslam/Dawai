@@ -124,3 +124,9 @@ function CabinetContent() {
   };
 
   // Stock & expiry sorted by urgency
+  const sortedStock = useMemo(() => {
+    const rank = (it: CabinetItem) => {
+      const ex = expiryStatus(it.expiry);
+      const dos = daysOfStock(it);
+      if (ex.status === 'expired') return 0;
+      if (isLiquidOld(it, brMap)) return 1;
