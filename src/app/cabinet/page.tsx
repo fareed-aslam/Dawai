@@ -135,3 +135,8 @@ function CabinetContent() {
       return 4;
     };
     return [...cabinet].filter(it => brMap[it.brand]).sort((a, b) => rank(a) - rank(b));
+  }, [cabinet, brMap]);
+
+  const stockKpis = useMemo(() => {
+    let expired = 0;
+    let soon = 0;
