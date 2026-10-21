@@ -151,3 +151,8 @@ function CabinetContent() {
     return { expired, soon, refill, total: sortedStock.length };
   }, [sortedStock]);
 
+  return (
+    <div>
+      <div className="phead">
+        <div>
+          <h2>{t('c_title')}</h2>
