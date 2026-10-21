@@ -172,3 +172,8 @@ function CabinetContent() {
               }}
             >
               <Trash2 size={16} /> {t('c_clear')}
+            </button>
+          )}
+        </div>
+      </div>
+
