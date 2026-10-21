@@ -119,3 +119,8 @@ function CabinetContent() {
     if (!b) return;
     if (molMap[b.mol]?.nti && !window.confirm(t('c_nti_sw'))) return;
     const ch = cheapestEq(b, brands);
+    updateCabinetItem(item.id, { brand: ch.id });
+    toast(`${t('c_switched')} → ${ch.name}`, 'ok');
+  };
+
+  // Stock & expiry sorted by urgency
