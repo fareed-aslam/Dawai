@@ -130,3 +130,8 @@ function CabinetContent() {
       const dos = daysOfStock(it);
       if (ex.status === 'expired') return 0;
       if (isLiquidOld(it, brMap)) return 1;
+      if (dos != null && dos <= 7) return 2;
+      if (ex.status === 'soon') return 3;
+      return 4;
+    };
+    return [...cabinet].filter(it => brMap[it.brand]).sort((a, b) => rank(a) - rank(b));
