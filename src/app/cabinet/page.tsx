@@ -177,3 +177,9 @@ function CabinetContent() {
         </div>
       </div>
 
+      {/* Tabs */}
+      <div className="tabs">
+        <button type="button" className={tab === 'cab' ? 'on' : ''} onClick={() => setTab('cab')}>
+          <Pill size={16} /> {t('tab_cab')}
+          {cabinet.length > 0 && <span className="cnt">{cabinet.length}</span>}
+        </button>
