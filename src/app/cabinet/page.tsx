@@ -183,3 +183,8 @@ function CabinetContent() {
           <Pill size={16} /> {t('tab_cab')}
           {cabinet.length > 0 && <span className="cnt">{cabinet.length}</span>}
         </button>
+        <button type="button" className={tab === 'family' ? 'on' : ''} onClick={() => setTab('family')}>
+          <Users size={16} /> {t('tab_family')}
+          {family.length > 0 && <span className="cnt">{family.length}</span>}
+        </button>
+        <button type="button" className={tab === 'stock' ? 'on' : ''} onClick={() => setTab('stock')}>
