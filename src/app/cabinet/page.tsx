@@ -188,3 +188,8 @@ function CabinetContent() {
           {family.length > 0 && <span className="cnt">{family.length}</span>}
         </button>
         <button type="button" className={tab === 'stock' ? 'on' : ''} onClick={() => setTab('stock')}>
+          <Box size={16} /> {t('tab_stock')}
+          {issues.length > 0 && <span className="cnt">{issues.length}</span>}
+        </button>
+      </div>
+
