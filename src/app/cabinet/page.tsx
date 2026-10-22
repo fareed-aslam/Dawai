@@ -193,3 +193,9 @@ function CabinetContent() {
         </button>
       </div>
 
+      {/* TAB 1: CABINET */}
+      {tab === 'cab' && (
+        <>
+          {cabinet.length === 0 ? (
+            <div className="empty">
+              <Pill size={40} style={{ color: 'var(--mint)', margin: '0 auto 10px' }} />
