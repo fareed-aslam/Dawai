@@ -331,3 +331,8 @@ function CabinetContent() {
                                 {t('st_expired')}
                               </span>
                             )}
+                            {exp.status === 'soon' && (
+                              <span className="pill amber" style={{ marginLeft: 6 }}>
+                                {t('st_soon')}
+                              </span>
+                            )}
