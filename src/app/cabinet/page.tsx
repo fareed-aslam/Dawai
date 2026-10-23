@@ -278,3 +278,8 @@ function CabinetContent() {
                             type="button"
                             className="btn ghost sm"
                             onClick={() => {
+                              setTab('family');
+                              setProfModal({
+                                who: items[0].who,
+                                name: whoLabel(items[0], lang),
+                                age: 'adult',
