@@ -220,3 +220,8 @@ function CabinetContent() {
                   <div className="small muted">{t('c_month')}</div>
                 </div>
 
+                <div className="kpi coral">
+                  <svg className="ring" viewBox="0 0 52 52" aria-hidden="true">
+                    <circle cx="26" cy="26" r="20" fill="none" stroke="var(--tint-2)" strokeWidth="5" />
+                    <circle
+                      cx="26"
