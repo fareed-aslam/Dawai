@@ -209,3 +209,8 @@ function CabinetContent() {
                 </Link>
               </div>
             </div>
+          ) : (
+            <>
+              {/* KPIs */}
+              <div className="kpis">
+                <div className="kpi">
