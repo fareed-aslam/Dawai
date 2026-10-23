@@ -236,3 +236,8 @@ function CabinetContent() {
                       transform="rotate(-90 26 26)"
                     />
                     <text x="26" y="30" textAnchor="middle" fontSize="11" fontWeight="800" fill="var(--coral-deep)">
+                      {Math.round(saveRatio * 100)}%
+                    </text>
+                  </svg>
+                  <div className="k">{t('c_save')}</div>
+                  <div className="v">{rs(totalSaving)}</div>
