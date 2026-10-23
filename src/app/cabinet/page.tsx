@@ -352,3 +352,8 @@ function CabinetContent() {
                           <div className="small">
                             {ch.id === b.id || sav < 5 ? (
                               <span className="pill mint">
+                                <Check size={12} /> {t('c_same')}
+                              </span>
+                            ) : (
+                              <div>
+                                {t('c_cheapest')}: <b>{ch.name}</b>
