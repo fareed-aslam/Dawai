@@ -357,3 +357,8 @@ function CabinetContent() {
                             ) : (
                               <div>
                                 {t('c_cheapest')}: <b>{ch.name}</b>
+                                <div style={{ color: 'var(--coral-deep)', fontWeight: 800 }}>
+                                  {rs(sav)} {t('c_savemo')}
+                                </div>
+                              </div>
+                            )}
