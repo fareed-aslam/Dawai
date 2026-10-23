@@ -336,3 +336,8 @@ function CabinetContent() {
                                 {t('st_soon')}
                               </span>
                             )}
+                            <div className="small muted">
+                              {m ? localizedName(lang, m) : b.mol} · {doseText(it.dose, b, lang)} {t('c_dose')}
+                              {it.until && ` · ${t('c_until')} ${it.until}`}
+                            </div>
+                          </div>
