@@ -304,3 +304,9 @@ function CabinetContent() {
                       if (!b) return null;
                       const m = molMap[b.mol];
                       const active = courseActive(it);
+                      const mo = itemMonthly(it, brMap);
+                      const ch = cheapestEq(b, brands);
+                      const sav = active ? Math.max(0, mo - ch.unit * it.dose * 30) : 0;
+                      const exp = expiryStatus(it.expiry);
+
+                      return (
