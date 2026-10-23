@@ -199,3 +199,8 @@ function CabinetContent() {
           {cabinet.length === 0 ? (
             <div className="empty">
               <Pill size={40} style={{ color: 'var(--mint)', margin: '0 auto 10px' }} />
+              <p style={{ maxWidth: 460, margin: '0 auto 16px' }}>{t('c_empty')}</p>
+              <div className="row" style={{ justifyContent: 'center' }}>
+                <button type="button" className="btn" onClick={loadDemo}>
+                  <Sparkles size={16} /> {t('c_demo')}
+                </button>
