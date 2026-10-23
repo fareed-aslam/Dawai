@@ -251,3 +251,9 @@ function CabinetContent() {
                   <Users size={24} className="kic" />
                   <div className="k">{t('c_items')}</div>
                   <div className="v">{cabinet.length}</div>
+                  <div className="small muted">
+                    {byPerson.length} {t('c_people')}
+                  </div>
+                </div>
+              </div>
+
