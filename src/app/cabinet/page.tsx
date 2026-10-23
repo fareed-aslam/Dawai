@@ -325,3 +325,9 @@ function CabinetContent() {
                               <span className="pill red" style={{ marginLeft: 6 }}>
                                 NTI
                               </span>
+                            )}
+                            {exp.status === 'expired' && (
+                              <span className="pill red" style={{ marginLeft: 6 }}>
+                                {t('st_expired')}
+                              </span>
+                            )}
