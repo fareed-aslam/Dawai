@@ -214,3 +214,9 @@ function CabinetContent() {
               {/* KPIs */}
               <div className="kpis">
                 <div className="kpi">
+                  <Wallet size={24} className="kic" />
+                  <div className="k">{t('c_total')}</div>
+                  <div className="v">{rs(totalMonthly)}</div>
+                  <div className="small muted">{t('c_month')}</div>
+                </div>
+
