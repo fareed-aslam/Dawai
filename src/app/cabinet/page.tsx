@@ -257,3 +257,8 @@ function CabinetContent() {
                 </div>
               </div>
 
+              {/* Per-person cards */}
+              {byPerson.map(([pk, items]) => {
+                const activeItems = items.filter(it => courseActive(it));
+                const personExtras = extras[pk] || [];
+                const warns = checkInteractions(activeItems, personExtras, molMap, brMap);
