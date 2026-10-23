@@ -294,3 +294,8 @@ function CabinetContent() {
                           >
                             <UserPlus size={13} /> {t('c_set_profile')}
                           </button>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Items */}
