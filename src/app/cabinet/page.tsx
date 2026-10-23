@@ -262,3 +262,8 @@ function CabinetContent() {
                 const activeItems = items.filter(it => courseActive(it));
                 const personExtras = extras[pk] || [];
                 const warns = checkInteractions(activeItems, personExtras, molMap, brMap);
+                const prof = family.find(p => p.who === items[0].who);
+                const pAlerts = personAlerts(items[0].who, activeItems, family, molMap, brMap, lang);
+
+                return (
+                  <div key={pk} className="card" style={{ marginBottom: 16 }}>
