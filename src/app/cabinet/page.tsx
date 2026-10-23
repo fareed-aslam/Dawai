@@ -299,3 +299,8 @@ function CabinetContent() {
                     </div>
 
                     {/* Items */}
+                    {items.map(it => {
+                      const b = brMap[it.brand];
+                      if (!b) return null;
+                      const m = molMap[b.mol];
+                      const active = courseActive(it);
