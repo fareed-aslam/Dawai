@@ -315,3 +315,8 @@ function CabinetContent() {
                             <Link
                               href={`/molecule/${b.mol}?ref=${encodeURIComponent(b.id)}`}
                               style={{ fontWeight: 800, textDecoration: 'none', color: 'var(--ink)' }}
+                            >
+                              {b.name}
+                            </Link>{' '}
+                            <span className="small muted">
+                              {b.strength} {t('f_' + b.form)}
