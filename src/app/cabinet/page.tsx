@@ -273,3 +273,8 @@ function CabinetContent() {
                           {prof ? prof.name : whoLabel(items[0], lang)}
                         </h3>
                         <span className="pill">{items.length} {t('c_items').toLowerCase()}</span>
+                        {!prof && items[0].who !== 'other' && (
+                          <button
+                            type="button"
+                            className="btn ghost sm"
+                            onClick={() => {
