@@ -246,3 +246,8 @@ function CabinetContent() {
                     <i style={{ width: `${Math.round(saveRatio * 100)}%` }} />
                   </div>
                 </div>
+
+                <div className="kpi">
+                  <Users size={24} className="kic" />
+                  <div className="k">{t('c_items')}</div>
+                  <div className="v">{cabinet.length}</div>
