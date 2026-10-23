@@ -347,3 +347,8 @@ function CabinetContent() {
                               {active ? `${rs(mo)} ${t('c_month')}` : t('rx_done')}
                             </div>
                             <div className="small muted">{b.mfr}</div>
+                          </div>
+
+                          <div className="small">
+                            {ch.id === b.id || sav < 5 ? (
+                              <span className="pill mint">
