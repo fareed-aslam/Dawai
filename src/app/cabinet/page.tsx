@@ -310,3 +310,8 @@ function CabinetContent() {
                       const exp = expiryStatus(it.expiry);
 
                       return (
+                        <div key={it.id} className="item">
+                          <div>
+                            <Link
+                              href={`/molecule/${b.mol}?ref=${encodeURIComponent(b.id)}`}
+                              style={{ fontWeight: 800, textDecoration: 'none', color: 'var(--ink)' }}
