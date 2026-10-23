@@ -283,3 +283,8 @@ function CabinetContent() {
                                 who: items[0].who,
                                 name: whoLabel(items[0], lang),
                                 age: 'adult',
+                                sex: 'f',
+                                pregnant: false,
+                                lactating: false,
+                                allergies: [],
+                                conditions: [],
