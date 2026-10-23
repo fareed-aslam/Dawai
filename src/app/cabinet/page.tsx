@@ -341,3 +341,9 @@ function CabinetContent() {
                               {it.until && ` · ${t('c_until')} ${it.until}`}
                             </div>
                           </div>
+
+                          <div>
+                            <div style={{ fontWeight: 800, fontVariantNumeric: 'tabular-nums' }}>
+                              {active ? `${rs(mo)} ${t('c_month')}` : t('rx_done')}
+                            </div>
+                            <div className="small muted">{b.mfr}</div>
