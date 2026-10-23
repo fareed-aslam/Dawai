@@ -320,3 +320,8 @@ function CabinetContent() {
                             </Link>{' '}
                             <span className="small muted">
                               {b.strength} {t('f_' + b.form)}
+                            </span>
+                            {m?.nti && (
+                              <span className="pill red" style={{ marginLeft: 6 }}>
+                                NTI
+                              </span>
