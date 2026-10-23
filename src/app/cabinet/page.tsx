@@ -267,3 +267,9 @@ function CabinetContent() {
 
                 return (
                   <div key={pk} className="card" style={{ marginBottom: 16 }}>
+                    <div className="row" style={{ marginBottom: 12, justifyContent: 'space-between' }}>
+                      <div className="row">
+                        <h3 style={{ fontSize: '1.12rem', fontWeight: 800 }}>
+                          {prof ? prof.name : whoLabel(items[0], lang)}
+                        </h3>
+                        <span className="pill">{items.length} {t('c_items').toLowerCase()}</span>
