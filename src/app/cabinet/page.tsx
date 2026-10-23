@@ -230,3 +230,9 @@ function CabinetContent() {
                       fill="none"
                       stroke="var(--coral)"
                       strokeWidth="5"
+                      strokeLinecap="round"
+                      strokeDasharray={ringCirc}
+                      strokeDashoffset={ringCirc * (1 - saveRatio)}
+                      transform="rotate(-90 26 26)"
+                    />
+                    <text x="26" y="30" textAnchor="middle" fontSize="11" fontWeight="800" fill="var(--coral-deep)">
