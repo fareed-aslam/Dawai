@@ -225,3 +225,8 @@ function CabinetContent() {
                     <circle cx="26" cy="26" r="20" fill="none" stroke="var(--tint-2)" strokeWidth="5" />
                     <circle
                       cx="26"
+                      cy="26"
+                      r="20"
+                      fill="none"
+                      stroke="var(--coral)"
+                      strokeWidth="5"
