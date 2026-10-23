@@ -204,3 +204,8 @@ function CabinetContent() {
                 <button type="button" className="btn" onClick={loadDemo}>
                   <Sparkles size={16} /> {t('c_demo')}
                 </button>
+                <Link href="/" className="btn ghost">
+                  <Search size={16} /> {t('nav_search')}
+                </Link>
+              </div>
+            </div>
