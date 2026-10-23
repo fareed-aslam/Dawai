@@ -288,3 +288,9 @@ function CabinetContent() {
                                 lactating: false,
                                 allergies: [],
                                 conditions: [],
+                                notes: '',
+                              });
+                            }}
+                          >
+                            <UserPlus size={13} /> {t('c_set_profile')}
+                          </button>
