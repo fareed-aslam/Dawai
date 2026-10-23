@@ -241,3 +241,8 @@ function CabinetContent() {
                   </svg>
                   <div className="k">{t('c_save')}</div>
                   <div className="v">{rs(totalSaving)}</div>
+                  <div className="small muted">{t('c_save_s')}</div>
+                  <div className="meter">
+                    <i style={{ width: `${Math.round(saveRatio * 100)}%` }} />
+                  </div>
+                </div>
