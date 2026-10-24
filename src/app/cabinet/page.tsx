@@ -521,3 +521,8 @@ function CabinetContent() {
                       <div>
                         <h3 style={{ fontSize: '1.06rem', fontWeight: 800 }}>{p.name}</h3>
                         <div className="small muted">
+                          {pItems.length} {t('f_items')}
+                          {alerts.length > 0 && (
+                            <>
+                              {' '}
+                              · <span style={{ color: 'var(--red)', fontWeight: 700 }}>{alerts.length} alerts</span>
