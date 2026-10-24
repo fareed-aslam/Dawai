@@ -479,3 +479,8 @@ function CabinetContent() {
             <p className="muted" style={{ margin: 0, maxWidth: 680 }}>
               {t('f_lead')}
             </p>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                setProfModal({
