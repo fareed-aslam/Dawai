@@ -458,3 +458,8 @@ function CabinetContent() {
                             </span>
                             <div className="small">
                               {a.brandName && <b>{a.brandName}: </b>}
+                              {a.msg}
+                            </div>
+                          </div>
+                        ))
+                      )}
