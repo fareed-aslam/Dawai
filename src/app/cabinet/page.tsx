@@ -394,3 +394,9 @@ function CabinetContent() {
                     <div style={{ marginTop: 12 }}>
                       <div className="h4" style={{ marginTop: 8 }}>
                         {t('c_extras')}
+                      </div>
+                      <div className="chips">
+                        {EXTRAS.map(ex => {
+                          const on = personExtras.includes(ex.id);
+                          return (
+                            <button
