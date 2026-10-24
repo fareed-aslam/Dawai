@@ -452,3 +452,9 @@ function CabinetContent() {
                           <div key={idx} className={`warn ${a.sev}`}>
                             <span
                               className={`pill ${a.sev === 'high' ? 'red' : 'amber'}`}
+                              style={{ height: 'fit-content' }}
+                            >
+                              {t('sev_' + a.sev)}
+                            </span>
+                            <div className="small">
+                              {a.brandName && <b>{a.brandName}: </b>}
