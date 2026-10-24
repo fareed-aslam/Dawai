@@ -474,3 +474,8 @@ function CabinetContent() {
 
       {/* TAB 2: FAMILY PROFILES */}
       {tab === 'family' && (
+        <div>
+          <div className="row" style={{ marginBottom: 14, justifyContent: 'space-between' }}>
+            <p className="muted" style={{ margin: 0, maxWidth: 680 }}>
+              {t('f_lead')}
+            </p>
