@@ -405,3 +405,8 @@ function CabinetContent() {
                               className={`chip ${on ? 'coral on' : ''}`}
                               onClick={() => toggleExtra(pk, ex.id)}
                             >
+                              {localizedName(lang, ex)}
+                            </button>
+                          );
+                        })}
+                      </div>
