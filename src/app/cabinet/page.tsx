@@ -495,3 +495,8 @@ function CabinetContent() {
                   notes: '',
                 })
               }
+            >
+              <Plus size={16} /> {t('f_add')}
+            </button>
+          </div>
+
