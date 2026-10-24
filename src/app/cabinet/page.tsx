@@ -484,3 +484,8 @@ function CabinetContent() {
               className="btn"
               onClick={() =>
                 setProfModal({
+                  who: 'me',
+                  name: '',
+                  age: 'adult',
+                  sex: 'f',
+                  pregnant: false,
