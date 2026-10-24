@@ -421,3 +421,8 @@ function CabinetContent() {
                           {fill(t('c_inter_none'), { n: INTERACTIONS.length })}
                         </div>
                       ) : (
+                        warns.map((w, idx) => (
+                          <div key={idx} className={`warn ${w.sev}`}>
+                            <span
+                              className={`pill ${
+                                w.sev === 'high' ? 'red' : w.sev === 'moderate' ? 'amber' : 'blue'
