@@ -362,3 +362,9 @@ function CabinetContent() {
                                 </div>
                               </div>
                             )}
+                          </div>
+
+                          <div className="row" style={{ justifyContent: 'flex-end' }}>
+                            {ch.id !== b.id && sav >= 5 && (
+                              <button
+                                type="button"
