@@ -415,3 +415,9 @@ function CabinetContent() {
                     {/* Interactions */}
                     <div style={{ marginTop: 14 }}>
                       <div className="h4">{t('c_inter')}</div>
+                      {warns.length === 0 ? (
+                        <div className="callout mint small">
+                          <CheckCircle2 size={15} style={{ display: 'inline', marginRight: 6 }} />
+                          {fill(t('c_inter_none'), { n: INTERACTIONS.length })}
+                        </div>
+                      ) : (
