@@ -468,3 +468,9 @@ function CabinetContent() {
                 );
               })}
             </>
+          )}
+        </>
+      )}
+
+      {/* TAB 2: FAMILY PROFILES */}
+      {tab === 'family' && (
