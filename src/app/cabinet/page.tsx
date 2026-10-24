@@ -437,3 +437,8 @@ function CabinetContent() {
                               </h4>
                               <BilingualBlock text={{ en: w.en, ur: w.ur }} className="small" />
                             </div>
+                          </div>
+                        ))
+                      )}
+                    </div>
+
