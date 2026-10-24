@@ -489,3 +489,9 @@ function CabinetContent() {
                   age: 'adult',
                   sex: 'f',
                   pregnant: false,
+                  lactating: false,
+                  allergies: [],
+                  conditions: [],
+                  notes: '',
+                })
+              }
