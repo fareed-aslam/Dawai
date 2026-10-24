@@ -410,3 +410,8 @@ function CabinetContent() {
                           );
                         })}
                       </div>
+                    </div>
+
+                    {/* Interactions */}
+                    <div style={{ marginTop: 14 }}>
+                      <div className="h4">{t('c_inter')}</div>
