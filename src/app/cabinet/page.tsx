@@ -400,3 +400,8 @@ function CabinetContent() {
                           const on = personExtras.includes(ex.id);
                           return (
                             <button
+                              key={ex.id}
+                              type="button"
+                              className={`chip ${on ? 'coral on' : ''}`}
+                              onClick={() => toggleExtra(pk, ex.id)}
+                            >
