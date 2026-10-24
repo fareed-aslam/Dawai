@@ -373,3 +373,8 @@ function CabinetContent() {
                               >
                                 <RefreshCw size={13} /> {t('c_switch')}
                               </button>
+                            )}
+                            <button
+                              type="button"
+                              className="btn ghost sm"
+                              onClick={() => {
