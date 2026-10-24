@@ -516,3 +516,8 @@ function CabinetContent() {
 
                 return (
                   <div key={p.id} className="fam">
+                    <div className="row" style={{ marginBottom: 8 }}>
+                      <div className="av">{(p.name || '?').slice(0, 1).toUpperCase()}</div>
+                      <div>
+                        <h3 style={{ fontSize: '1.06rem', fontWeight: 800 }}>{p.name}</h3>
+                        <div className="small muted">
