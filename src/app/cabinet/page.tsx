@@ -368,3 +368,8 @@ function CabinetContent() {
                             {ch.id !== b.id && sav >= 5 && (
                               <button
                                 type="button"
+                                className="btn sm"
+                                onClick={() => handleSwitch(it)}
+                              >
+                                <RefreshCw size={13} /> {t('c_switch')}
+                              </button>
