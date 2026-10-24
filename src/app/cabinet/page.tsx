@@ -378,3 +378,9 @@ function CabinetContent() {
                               type="button"
                               className="btn ghost sm"
                               onClick={() => {
+                                removeCabinetItem(it.id);
+                                toast(t('removed'));
+                              }}
+                              aria-label={t('c_remove')}
+                            >
+                              <Trash2 size={14} />
