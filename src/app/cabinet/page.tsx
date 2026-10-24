@@ -384,3 +384,8 @@ function CabinetContent() {
                               aria-label={t('c_remove')}
                             >
                               <Trash2 size={14} />
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
