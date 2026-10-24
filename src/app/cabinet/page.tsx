@@ -511,3 +511,8 @@ function CabinetContent() {
           ) : (
             <div className="fams">
               {family.map(p => {
+                const pItems = cabinet.filter(it => personKey(it) === p.who);
+                const alerts = personAlerts(p.who, pItems.filter(c => courseActive(c)), family, molMap, brMap, lang);
+
+                return (
+                  <div key={p.id} className="fam">
