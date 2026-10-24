@@ -426,3 +426,8 @@ function CabinetContent() {
                             <span
                               className={`pill ${
                                 w.sev === 'high' ? 'red' : w.sev === 'moderate' ? 'amber' : 'blue'
+                              }`}
+                              style={{ justifyContent: 'center', height: 'fit-content' }}
+                            >
+                              {t('sev_' + w.sev)}
+                            </span>
