@@ -431,3 +431,9 @@ function CabinetContent() {
                             >
                               {t('sev_' + w.sev)}
                             </span>
+                            <div>
+                              <h4 style={{ margin: '0 0 4px', textTransform: 'none', color: 'var(--ink)', fontSize: '0.95rem' }}>
+                                {w.t} <span className="small muted">({w.parties.join(' + ')})</span>
+                              </h4>
+                              <BilingualBlock text={{ en: w.en, ur: w.ur }} className="small" />
+                            </div>
