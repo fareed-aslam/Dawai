@@ -389,3 +389,8 @@ function CabinetContent() {
                         </div>
                       );
                     })}
+
+                    {/* Also taking / planned extras */}
+                    <div style={{ marginTop: 12 }}>
+                      <div className="h4" style={{ marginTop: 8 }}>
+                        {t('c_extras')}
