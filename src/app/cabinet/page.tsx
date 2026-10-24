@@ -500,3 +500,8 @@ function CabinetContent() {
             </button>
           </div>
 
+          {family.length === 0 ? (
+            <div className="empty">
+              <Users size={38} style={{ color: 'var(--mint)', margin: '0 auto 10px' }} />
+              <p style={{ maxWidth: 460, margin: '0 auto 14px' }}>{t('f_none')}</p>
+              <button type="button" className="btn" onClick={loadDemo}>
