@@ -447,3 +447,8 @@ function CabinetContent() {
                       <div className="h4">{t('c_profile')}</div>
                       {pAlerts.length === 0 ? (
                         <div className="small muted">{t('c_profile_none')}</div>
+                      ) : (
+                        pAlerts.map((a, idx) => (
+                          <div key={idx} className={`warn ${a.sev}`}>
+                            <span
+                              className={`pill ${a.sev === 'high' ? 'red' : 'amber'}`}
