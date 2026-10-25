@@ -585,3 +585,8 @@ function CabinetContent() {
                         className="btn ghost sm"
                         onClick={() => {
                           setCheckProf(p);
+                          setCheckMolId(molecules[0]?.id || 'paracetamol');
+                        }}
+                      >
+                        <Search size={13} /> {t('f_check')}
+                      </button>
