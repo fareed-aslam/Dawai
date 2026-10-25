@@ -579,3 +579,9 @@ function CabinetContent() {
                       </div>
                     )}
 
+                    <div className="row" style={{ marginTop: 12 }}>
+                      <button
+                        type="button"
+                        className="btn ghost sm"
+                        onClick={() => {
+                          setCheckProf(p);
