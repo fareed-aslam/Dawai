@@ -532,3 +532,8 @@ function CabinetContent() {
                       </div>
                     </div>
 
+                    <div className="row" style={{ gap: 5 }}>
+                      <span className="pill">{t('age_' + p.age)}</span>
+                      <span className="pill">{t(p.sex === 'f' ? 'f_sex_f' : 'f_sex_m')}</span>
+                      {p.pregnant && (
+                        <span className="pill violet">
