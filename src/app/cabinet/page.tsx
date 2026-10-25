@@ -574,3 +574,8 @@ function CabinetContent() {
                         {alerts.slice(0, 3).map((a, idx) => (
                           <div key={idx} className={`callout ${a.sev === 'high' ? 'red' : 'amber'} small`} style={{ marginBottom: 6, padding: '7px 10px' }}>
                             <b>{a.brandName}:</b> {a.msg}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
