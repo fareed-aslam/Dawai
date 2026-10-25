@@ -553,3 +553,8 @@ function CabinetContent() {
                           {t('al_' + a)}
                         </span>
                       ))}
+                      {p.conditions.map(c => (
+                        <span key={c} className="pill amber">
+                          {t('cd_' + c)}
+                        </span>
+                      ))}
