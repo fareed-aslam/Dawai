@@ -542,3 +542,9 @@ function CabinetContent() {
                       )}
                       {p.lactating && (
                         <span className="pill violet">
+                          <Baby size={11} /> {t('f_lact')}
+                        </span>
+                      )}
+                    </div>
+
+                    <div className="row" style={{ gap: 5, marginTop: 8 }}>
