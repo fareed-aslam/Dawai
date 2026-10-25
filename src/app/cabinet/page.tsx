@@ -537,3 +537,8 @@ function CabinetContent() {
                       <span className="pill">{t(p.sex === 'f' ? 'f_sex_f' : 'f_sex_m')}</span>
                       {p.pregnant && (
                         <span className="pill violet">
+                          <Heart size={11} /> {t('f_preg')}
+                        </span>
+                      )}
+                      {p.lactating && (
+                        <span className="pill violet">
