@@ -526,3 +526,9 @@ function CabinetContent() {
                             <>
                               {' '}
                               · <span style={{ color: 'var(--red)', fontWeight: 700 }}>{alerts.length} alerts</span>
+                            </>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+
