@@ -558,3 +558,8 @@ function CabinetContent() {
                           {t('cd_' + c)}
                         </span>
                       ))}
+                      {p.allergies.length === 0 && p.conditions.length === 0 && (
+                        <span className="small muted">{t('f_no_tags')}</span>
+                      )}
+                    </div>
+
