@@ -595,3 +595,9 @@ function CabinetContent() {
                       </button>
                       <button
                         type="button"
+                        className="btn danger sm"
+                        onClick={() => {
+                          if (window.confirm(t('f_delete_q'))) {
+                            removeFamilyProfile(p.id);
+                            toast(t('f_removed'));
+                          }
