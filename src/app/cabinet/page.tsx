@@ -548,3 +548,8 @@ function CabinetContent() {
                     </div>
 
                     <div className="row" style={{ gap: 5, marginTop: 8 }}>
+                      {p.allergies.map(a => (
+                        <span key={a} className="pill coral">
+                          {t('al_' + a)}
+                        </span>
+                      ))}
