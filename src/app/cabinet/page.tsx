@@ -563,3 +563,9 @@ function CabinetContent() {
                       )}
                     </div>
 
+                    {p.notes && (
+                      <div className="small muted" style={{ marginTop: 8 }}>
+                        {p.notes}
+                      </div>
+                    )}
+
