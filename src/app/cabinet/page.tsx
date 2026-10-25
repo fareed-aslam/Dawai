@@ -590,3 +590,8 @@ function CabinetContent() {
                       >
                         <Search size={13} /> {t('f_check')}
                       </button>
+                      <button type="button" className="btn ghost sm" onClick={() => setProfModal(p)}>
+                        <Edit3 size={13} /> {t('edit')}
+                      </button>
+                      <button
+                        type="button"
