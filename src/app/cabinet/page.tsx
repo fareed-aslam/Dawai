@@ -606,3 +606,8 @@ function CabinetContent() {
                         <Trash2 size={13} />
                       </button>
                     </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
