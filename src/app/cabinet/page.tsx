@@ -743,3 +743,9 @@ function CabinetContent() {
             <div className="callout amber small">{t('st_liquid')}</div>
           </div>
         </div>
+      )}
+
+      {/* Family Profile Add/Edit Modal */}
+      {profModal && (
+        <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setProfModal(null)}>
+          <div className="modal-box" role="dialog" aria-modal="true">
