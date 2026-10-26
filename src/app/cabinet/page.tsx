@@ -717,3 +717,8 @@ function CabinetContent() {
                         <div className="small muted">
                           {dos != null ? `${t('st_days')} ${dos} ${t('days')}` : '—'}
                         </div>
+                      )}
+                    </div>
+
+                    <div>
+                      <button
