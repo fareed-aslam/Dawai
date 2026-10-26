@@ -796,3 +796,9 @@ function CabinetContent() {
               </div>
 
               <div className="cols">
+                <div>
+                  <label className="f">{t('f_age')}</label>
+                  <select
+                    value={profModal.age || 'adult'}
+                    onChange={e => setProfModal(p => ({ ...p, age: e.target.value as AgeBand }))}
+                  >
