@@ -601,3 +601,8 @@ function CabinetContent() {
                             removeFamilyProfile(p.id);
                             toast(t('f_removed'));
                           }
+                        }}
+                      >
+                        <Trash2 size={13} />
+                      </button>
+                    </div>
