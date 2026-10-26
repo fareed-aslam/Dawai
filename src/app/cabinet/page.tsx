@@ -770,3 +770,8 @@ function CabinetContent() {
               </button>
             </div>
             <div style={{ padding: '16px 22px 24px' }}>
+              <div className="cols">
+                <div>
+                  <label className="f">{t('f_who')}</label>
+                  <select
+                    value={profModal.who || 'me'}
