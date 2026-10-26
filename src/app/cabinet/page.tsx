@@ -828,3 +828,8 @@ function CabinetContent() {
                     className={`chip ${profModal.pregnant ? 'on' : ''}`}
                     onClick={() => setProfModal(p => ({ ...p, pregnant: !p?.pregnant }))}
                   >
+                    <Heart size={14} /> {t('f_preg')}
+                  </button>
+                  <button
+                    type="button"
+                    className={`chip ${profModal.lactating ? 'on' : ''}`}
