@@ -664,3 +664,8 @@ function CabinetContent() {
                     <div>
                       <b>{b.name}</b> <span className="small muted">{b.strength} · {whoLabel(it, lang)}</span>
                       <div className="row" style={{ gap: 5, marginTop: 4 }}>
+                        {ex.status === 'expired' && <span className="pill red">{t('st_expired')}</span>}
+                        {ex.status === 'soon' && <span className="pill amber">{t('st_soon')} ({ex.daysLeft}d)</span>}
+                        {ex.status === 'ok' && <span className="pill mint">{t('st_ok')}</span>}
+                        {ex.status === 'unknown' && <span className="pill">{t('st_unknown')}</span>}
+                        {dos != null && dos <= 7 && (
