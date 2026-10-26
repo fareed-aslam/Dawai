@@ -696,3 +696,8 @@ function CabinetContent() {
                         onChange={e =>
                           updateCabinetItem(it.id, {
                             qty: e.target.value === '' ? null : Math.max(0, Number(e.target.value)),
+                          })
+                        }
+                        style={{ minHeight: 36, padding: '5px 8px' }}
+                      />
+                    </div>
