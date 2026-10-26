@@ -706,3 +706,9 @@ function CabinetContent() {
                       {isLiquid ? (
                         <>
                           <span className="eyebrow" style={{ display: 'block', marginBottom: 2 }}>{t('st_opened')}</span>
+                          <input
+                            type="date"
+                            value={it.opened || ''}
+                            onChange={e => updateCabinetItem(it.id, { opened: e.target.value || undefined })}
+                            style={{ minHeight: 36, padding: '5px 8px' }}
+                          />
