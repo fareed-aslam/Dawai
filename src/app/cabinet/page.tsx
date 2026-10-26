@@ -759,3 +759,8 @@ function CabinetContent() {
               }}
             >
               <h2 style={{ fontSize: '1.18rem', fontWeight: 800 }}>
+                {profModal.id ? t('edit') : t('f_add')}
+              </h2>
+              <button
+                className="btn ghost sm"
+                style={{ marginLeft: 'auto', padding: 6 }}
