@@ -817,3 +817,9 @@ function CabinetContent() {
                   >
                     <option value="f">{t('f_sex_f')}</option>
                     <option value="m">{t('f_sex_m')}</option>
+                  </select>
+                </div>
+              </div>
+
+              {profModal.sex === 'f' && (
+                <div className="row" style={{ marginTop: 12 }}>
