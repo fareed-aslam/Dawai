@@ -643,3 +643,8 @@ function CabinetContent() {
               <div className="v">{stockKpis.total}</div>
             </div>
           </div>
+
+          {sortedStock.length === 0 ? (
+            <div className="empty">{t('st_none')}</div>
+          ) : (
+            <div>
