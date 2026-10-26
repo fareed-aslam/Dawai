@@ -738,3 +738,8 @@ function CabinetContent() {
             </div>
           )}
 
+          <div className="two" style={{ marginTop: 16 }}>
+            <div className="callout red small">{t('st_dispose')}</div>
+            <div className="callout amber small">{t('st_liquid')}</div>
+          </div>
+        </div>
