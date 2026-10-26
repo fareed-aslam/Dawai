@@ -722,3 +722,8 @@ function CabinetContent() {
 
                     <div>
                       <button
+                        type="button"
+                        className="btn ghost sm"
+                        onClick={() => {
+                          removeCabinetItem(it.id);
+                          toast(t('removed'));
