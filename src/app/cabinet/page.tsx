@@ -685,3 +685,8 @@ function CabinetContent() {
                         onChange={e => updateCabinetItem(it.id, { expiry: e.target.value || undefined })}
                         style={{ minHeight: 36, padding: '5px 8px' }}
                       />
+                    </div>
+
+                    <div>
+                      <span className="eyebrow" style={{ display: 'block', marginBottom: 2 }}>{t('st_qty')}</span>
+                      <input
