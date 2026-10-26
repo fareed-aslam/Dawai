@@ -638,3 +638,8 @@ function CabinetContent() {
               <div className="v">{stockKpis.refill}</div>
             </div>
             <div className="kpi">
+              <Box size={22} className="kic" />
+              <div className="k">{t('st_kpi_ok')}</div>
+              <div className="v">{stockKpis.total}</div>
+            </div>
+          </div>
