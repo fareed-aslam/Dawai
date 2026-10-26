@@ -701,3 +701,8 @@ function CabinetContent() {
                         style={{ minHeight: 36, padding: '5px 8px' }}
                       />
                     </div>
+
+                    <div>
+                      {isLiquid ? (
+                        <>
+                          <span className="eyebrow" style={{ display: 'block', marginBottom: 2 }}>{t('st_opened')}</span>
