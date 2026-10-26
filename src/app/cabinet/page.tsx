@@ -727,3 +727,9 @@ function CabinetContent() {
                         onClick={() => {
                           removeCabinetItem(it.id);
                           toast(t('removed'));
+                        }}
+                      >
+                        <Trash2 size={14} />
+                      </button>
+                    </div>
+                  </div>
