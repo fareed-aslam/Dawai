@@ -627,3 +627,8 @@ function CabinetContent() {
               <div className="k">{t('st_kpi_exp')}</div>
               <div className="v">{stockKpis.expired}</div>
             </div>
+            <div className="kpi amber">
+              <AlertTriangle size={22} className="kic" />
+              <div className="k">{t('st_kpi_soon')}</div>
+              <div className="v">{stockKpis.soon}</div>
+            </div>
