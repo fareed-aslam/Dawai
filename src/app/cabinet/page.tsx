@@ -712,3 +712,8 @@ function CabinetContent() {
                             onChange={e => updateCabinetItem(it.id, { opened: e.target.value || undefined })}
                             style={{ minHeight: 36, padding: '5px 8px' }}
                           />
+                        </>
+                      ) : (
+                        <div className="small muted">
+                          {dos != null ? `${t('st_days')} ${dos} ${t('days')}` : '—'}
+                        </div>
