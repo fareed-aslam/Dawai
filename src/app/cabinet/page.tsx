@@ -611,3 +611,8 @@ function CabinetContent() {
               })}
             </div>
           )}
+        </div>
+      )}
+
+      {/* TAB 3: STOCK & EXPIRY */}
+      {tab === 'stock' && (
