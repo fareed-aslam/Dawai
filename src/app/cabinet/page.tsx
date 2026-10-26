@@ -616,3 +616,9 @@ function CabinetContent() {
 
       {/* TAB 3: STOCK & EXPIRY */}
       {tab === 'stock' && (
+        <div>
+          <p className="muted" style={{ margin: '0 0 14px' }}>
+            {t('st_lead')}
+          </p>
+
+          <div className="kpis four">
