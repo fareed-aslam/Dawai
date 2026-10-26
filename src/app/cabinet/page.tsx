@@ -780,3 +780,9 @@ function CabinetContent() {
                     {WHO_LIST.map(w => (
                       <option key={w} value={w}>
                         {t('who_' + w)}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div>
+                  <label className="f">{t('f_name')}</label>
