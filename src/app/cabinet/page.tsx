@@ -669,3 +669,9 @@ function CabinetContent() {
                         {ex.status === 'ok' && <span className="pill mint">{t('st_ok')}</span>}
                         {ex.status === 'unknown' && <span className="pill">{t('st_unknown')}</span>}
                         {dos != null && dos <= 7 && (
+                          <span className="pill coral">
+                            {t('st_refill')} ({dos}d {t('st_left')})
+                          </span>
+                        )}
+                        {liqOld && <span className="pill red">{t('st_liquid_old')}</span>}
+                      </div>
