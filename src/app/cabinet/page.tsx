@@ -802,3 +802,8 @@ function CabinetContent() {
                     value={profModal.age || 'adult'}
                     onChange={e => setProfModal(p => ({ ...p, age: e.target.value as AgeBand }))}
                   >
+                    {AGE_OPTS.map(a => (
+                      <option key={a} value={a}>
+                        {t('age_' + a)}
+                      </option>
+                    ))}
