@@ -775,3 +775,8 @@ function CabinetContent() {
                   <label className="f">{t('f_who')}</label>
                   <select
                     value={profModal.who || 'me'}
+                    onChange={e => setProfModal(p => ({ ...p, who: e.target.value as WhoKey }))}
+                  >
+                    {WHO_LIST.map(w => (
+                      <option key={w} value={w}>
+                        {t('who_' + w)}
