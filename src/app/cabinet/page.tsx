@@ -807,3 +807,8 @@ function CabinetContent() {
                         {t('age_' + a)}
                       </option>
                     ))}
+                  </select>
+                </div>
+                <div>
+                  <label className="f">{t('f_sex')}</label>
+                  <select
