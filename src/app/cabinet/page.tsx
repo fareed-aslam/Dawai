@@ -764,3 +764,9 @@ function CabinetContent() {
               <button
                 className="btn ghost sm"
                 style={{ marginLeft: 'auto', padding: 6 }}
+                onClick={() => setProfModal(null)}
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <div style={{ padding: '16px 22px 24px' }}>
