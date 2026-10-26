@@ -786,3 +786,8 @@ function CabinetContent() {
                 </div>
                 <div>
                   <label className="f">{t('f_name')}</label>
+                  <input
+                    type="text"
+                    value={profModal.name || ''}
+                    onChange={e => setProfModal(p => ({ ...p, name: e.target.value }))}
+                    placeholder="e.g. Ammi"
