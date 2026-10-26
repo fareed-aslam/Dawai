@@ -823,3 +823,8 @@ function CabinetContent() {
 
               {profModal.sex === 'f' && (
                 <div className="row" style={{ marginTop: 12 }}>
+                  <button
+                    type="button"
+                    className={`chip ${profModal.pregnant ? 'on' : ''}`}
+                    onClick={() => setProfModal(p => ({ ...p, pregnant: !p?.pregnant }))}
+                  >
