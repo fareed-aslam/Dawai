@@ -653,3 +653,9 @@ function CabinetContent() {
                 if (!b) return null;
                 const ex = expiryStatus(it.expiry);
                 const dos = daysOfStock(it);
+                const liqOld = isLiquidOld(it, brMap);
+                const isLiquid = ['syrup', 'suspension', 'drops'].includes(b.form);
+
+                return (
+                  <div
+                    key={it.id}
