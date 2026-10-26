@@ -812,3 +812,8 @@ function CabinetContent() {
                 <div>
                   <label className="f">{t('f_sex')}</label>
                   <select
+                    value={profModal.sex || 'f'}
+                    onChange={e => setProfModal(p => ({ ...p, sex: e.target.value as 'f' | 'm' }))}
+                  >
+                    <option value="f">{t('f_sex_f')}</option>
+                    <option value="m">{t('f_sex_m')}</option>
