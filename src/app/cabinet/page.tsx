@@ -632,3 +632,9 @@ function CabinetContent() {
               <div className="k">{t('st_kpi_soon')}</div>
               <div className="v">{stockKpis.soon}</div>
             </div>
+            <div className="kpi coral">
+              <RefreshCw size={22} className="kic" />
+              <div className="k">{t('st_kpi_refill')}</div>
+              <div className="v">{stockKpis.refill}</div>
+            </div>
+            <div className="kpi">
