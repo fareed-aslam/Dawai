@@ -659,3 +659,8 @@ function CabinetContent() {
                 return (
                   <div
                     key={it.id}
+                    className={`stock ${ex.status === 'expired' ? 'expired' : ex.status === 'soon' ? 'soon' : ''}`}
+                  >
+                    <div>
+                      <b>{b.name}</b> <span className="small muted">{b.strength} · {whoLabel(it, lang)}</span>
+                      <div className="row" style={{ gap: 5, marginTop: 4 }}>
