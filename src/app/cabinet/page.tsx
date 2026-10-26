@@ -733,3 +733,8 @@ function CabinetContent() {
                       </button>
                     </div>
                   </div>
+                );
+              })}
+            </div>
+          )}
+
