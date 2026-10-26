@@ -648,3 +648,8 @@ function CabinetContent() {
             <div className="empty">{t('st_none')}</div>
           ) : (
             <div>
+              {sortedStock.map(it => {
+                const b = brMap[it.brand];
+                if (!b) return null;
+                const ex = expiryStatus(it.expiry);
+                const dos = daysOfStock(it);
