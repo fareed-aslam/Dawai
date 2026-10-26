@@ -680,3 +680,8 @@ function CabinetContent() {
                     <div>
                       <span className="eyebrow" style={{ display: 'block', marginBottom: 2 }}>{t('st_expiry')}</span>
                       <input
+                        type="month"
+                        value={it.expiry || ''}
+                        onChange={e => updateCabinetItem(it.id, { expiry: e.target.value || undefined })}
+                        style={{ minHeight: 36, padding: '5px 8px' }}
+                      />
