@@ -754,3 +754,8 @@ function CabinetContent() {
                 padding: '16px 22px 12px',
                 borderBottom: '1px solid var(--line)',
                 display: 'flex',
+                alignItems: 'center',
+                gap: 10,
+              }}
+            >
+              <h2 style={{ fontSize: '1.18rem', fontWeight: 800 }}>
