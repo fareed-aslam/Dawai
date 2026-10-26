@@ -675,3 +675,8 @@ function CabinetContent() {
                         )}
                         {liqOld && <span className="pill red">{t('st_liquid_old')}</span>}
                       </div>
+                    </div>
+
+                    <div>
+                      <span className="eyebrow" style={{ display: 'block', marginBottom: 2 }}>{t('st_expiry')}</span>
+                      <input
