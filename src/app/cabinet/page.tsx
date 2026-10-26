@@ -690,3 +690,9 @@ function CabinetContent() {
                     <div>
                       <span className="eyebrow" style={{ display: 'block', marginBottom: 2 }}>{t('st_qty')}</span>
                       <input
+                        type="number"
+                        min={0}
+                        value={it.qty ?? ''}
+                        onChange={e =>
+                          updateCabinetItem(it.id, {
+                            qty: e.target.value === '' ? null : Math.max(0, Number(e.target.value)),
