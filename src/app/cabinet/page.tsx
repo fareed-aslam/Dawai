@@ -886,3 +886,8 @@ function CabinetContent() {
                     >
                       {t('cd_' + cd)}
                     </button>
+                  );
+                })}
+              </div>
+
+              <label className="f">{t('f_notes')}</label>
