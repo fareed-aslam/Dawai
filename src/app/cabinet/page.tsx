@@ -849,3 +849,8 @@ function CabinetContent() {
                       key={al}
                       type="button"
                       className={`chip ${on ? 'coral on' : ''}`}
+                      onClick={() =>
+                        setProfModal(p => {
+                          const cur = p?.allergies || [];
+                          return {
+                            ...p,
