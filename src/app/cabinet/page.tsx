@@ -897,3 +897,8 @@ function CabinetContent() {
                 onChange={e => setProfModal(p => ({ ...p, notes: e.target.value }))}
               />
 
+              <div className="row" style={{ marginTop: 16 }}>
+                <button
+                  type="button"
+                  className="btn"
+                  onClick={() => {
