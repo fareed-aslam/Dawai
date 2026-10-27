@@ -891,3 +891,9 @@ function CabinetContent() {
               </div>
 
               <label className="f">{t('f_notes')}</label>
+              <textarea
+                rows={2}
+                value={profModal.notes || ''}
+                onChange={e => setProfModal(p => ({ ...p, notes: e.target.value }))}
+              />
+
