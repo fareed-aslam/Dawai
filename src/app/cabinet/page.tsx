@@ -870,3 +870,9 @@ function CabinetContent() {
                 {COND_OPTS.map(cd => {
                   const on = (profModal.conditions || []).includes(cd);
                   return (
+                    <button
+                      key={cd}
+                      type="button"
+                      className={`chip ${on ? 'red on' : ''}`}
+                      onClick={() =>
+                        setProfModal(p => {
