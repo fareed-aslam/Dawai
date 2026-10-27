@@ -860,3 +860,8 @@ function CabinetContent() {
                       }
                     >
                       {t('al_' + al)}
+                    </button>
+                  );
+                })}
+              </div>
+
