@@ -865,3 +865,8 @@ function CabinetContent() {
                 })}
               </div>
 
+              <label className="f">{t('f_conditions')}</label>
+              <div className="chips">
+                {COND_OPTS.map(cd => {
+                  const on = (profModal.conditions || []).includes(cd);
+                  return (
