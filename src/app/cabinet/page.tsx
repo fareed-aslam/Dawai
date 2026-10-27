@@ -844,3 +844,8 @@ function CabinetContent() {
               <div className="chips">
                 {ALLERGY_OPTS.map(al => {
                   const on = (profModal.allergies || []).includes(al);
+                  return (
+                    <button
+                      key={al}
+                      type="button"
+                      className={`chip ${on ? 'coral on' : ''}`}
