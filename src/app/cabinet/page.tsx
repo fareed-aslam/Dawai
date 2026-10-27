@@ -876,3 +876,8 @@ function CabinetContent() {
                       className={`chip ${on ? 'red on' : ''}`}
                       onClick={() =>
                         setProfModal(p => {
+                          const cur = p?.conditions || [];
+                          return {
+                            ...p,
+                            conditions: cur.includes(cd) ? cur.filter(x => x !== cd) : [...cur, cd],
+                          };
