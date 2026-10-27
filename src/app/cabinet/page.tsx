@@ -854,3 +854,9 @@ function CabinetContent() {
                           const cur = p?.allergies || [];
                           return {
                             ...p,
+                            allergies: cur.includes(al) ? cur.filter(x => x !== al) : [...cur, al],
+                          };
+                        })
+                      }
+                    >
+                      {t('al_' + al)}
