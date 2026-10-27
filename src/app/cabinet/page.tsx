@@ -881,3 +881,8 @@ function CabinetContent() {
                             ...p,
                             conditions: cur.includes(cd) ? cur.filter(x => x !== cd) : [...cur, cd],
                           };
+                        })
+                      }
+                    >
+                      {t('cd_' + cd)}
+                    </button>
