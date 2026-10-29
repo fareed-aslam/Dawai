@@ -913,3 +913,8 @@ function CabinetContent() {
                       age: profModal.age || 'adult',
                       sex: profModal.sex || 'f',
                       pregnant: Boolean(profModal.pregnant && profModal.sex === 'f'),
+                      lactating: Boolean(profModal.lactating && profModal.sex === 'f'),
+                      allergies: profModal.allergies || [],
+                      conditions: profModal.conditions || [],
+                      notes: profModal.notes || '',
+                    });
