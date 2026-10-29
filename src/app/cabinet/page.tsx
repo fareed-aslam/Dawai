@@ -902,3 +902,8 @@ function CabinetContent() {
                   type="button"
                   className="btn"
                   onClick={() => {
+                    if (!profModal.name?.trim()) {
+                      toast(t('f_name_req'), 'bad');
+                      return;
+                    }
+                    saveFamilyProfile({
