@@ -907,3 +907,9 @@ function CabinetContent() {
                       return;
                     }
                     saveFamilyProfile({
+                      id: profModal.id,
+                      who: profModal.who || 'me',
+                      name: profModal.name.trim(),
+                      age: profModal.age || 'adult',
+                      sex: profModal.sex || 'f',
+                      pregnant: Boolean(profModal.pregnant && profModal.sex === 'f'),
