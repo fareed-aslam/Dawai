@@ -960,3 +960,8 @@ function CabinetContent() {
             <div style={{ padding: '16px 22px 24px' }}>
               <p className="small muted" style={{ margin: '0 0 10px' }}>
                 {t('f_check_lead')}
+              </p>
+              <select value={checkMolId} onChange={e => setCheckMolId(e.target.value)}>
+                {molecules.map(m => (
+                  <option key={m.id} value={m.id}>
+                    {m.en} ({m.ur})
