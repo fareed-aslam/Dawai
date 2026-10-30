@@ -950,3 +950,8 @@ function CabinetContent() {
                 {t('f_check')} · {checkProf.name}
               </h2>
               <button
+                className="btn ghost sm"
+                style={{ marginLeft: 'auto', padding: 6 }}
+                onClick={() => setCheckProf(null)}
+              >
+                <X size={18} />
