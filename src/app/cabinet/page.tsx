@@ -923,3 +923,8 @@ function CabinetContent() {
                   }}
                 >
                   <Check size={16} /> {t('save')}
+                </button>
+                <button type="button" className="btn ghost" onClick={() => setProfModal(null)}>
+                  {t('cancel')}
+                </button>
+              </div>
