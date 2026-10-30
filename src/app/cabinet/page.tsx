@@ -928,3 +928,9 @@ function CabinetContent() {
                   {t('cancel')}
                 </button>
               </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Check-a-medicine against Family Profile Modal */}
