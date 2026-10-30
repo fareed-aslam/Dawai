@@ -918,3 +918,8 @@ function CabinetContent() {
                       conditions: profModal.conditions || [],
                       notes: profModal.notes || '',
                     });
+                    toast(t('f_saved'), 'ok');
+                    setProfModal(null);
+                  }}
+                >
+                  <Check size={16} /> {t('save')}
