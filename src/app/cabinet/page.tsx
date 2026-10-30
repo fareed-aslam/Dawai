@@ -944,3 +944,9 @@ function CabinetContent() {
                 display: 'flex',
                 alignItems: 'center',
                 gap: 10,
+              }}
+            >
+              <h2 style={{ fontSize: '1.15rem', fontWeight: 800 }}>
+                {t('f_check')} · {checkProf.name}
+              </h2>
+              <button
