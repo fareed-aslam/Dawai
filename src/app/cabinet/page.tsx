@@ -934,3 +934,8 @@ function CabinetContent() {
       )}
 
       {/* Check-a-medicine against Family Profile Modal */}
+      {checkProf && (
+        <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setCheckProf(null)}>
+          <div className="modal-box" role="dialog" aria-modal="true">
+            <div
+              style={{
