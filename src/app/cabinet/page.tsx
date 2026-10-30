@@ -955,3 +955,8 @@ function CabinetContent() {
                 onClick={() => setCheckProf(null)}
               >
                 <X size={18} />
+              </button>
+            </div>
+            <div style={{ padding: '16px 22px 24px' }}>
+              <p className="small muted" style={{ margin: '0 0 10px' }}>
+                {t('f_check_lead')}
