@@ -965,3 +965,9 @@ function CabinetContent() {
                 {molecules.map(m => (
                   <option key={m.id} value={m.id}>
                     {m.en} ({m.ur})
+                  </option>
+                ))}
+              </select>
+
+              <div style={{ marginTop: 14 }}>
+                {(() => {
