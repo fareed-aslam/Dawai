@@ -971,3 +971,8 @@ function CabinetContent() {
 
               <div style={{ marginTop: 14 }}>
                 {(() => {
+                  const res = profileAlerts(checkProf, checkMolId, molMap, lang);
+                  if (!res.length) {
+                    return (
+                      <div className="callout mint small">
+                        <CheckCircle2 size={15} style={{ display: 'inline', marginRight: 6 }} />
