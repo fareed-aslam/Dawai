@@ -987,3 +987,8 @@ function CabinetContent() {
                   ));
                 })()}
               </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
