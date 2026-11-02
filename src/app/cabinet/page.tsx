@@ -992,3 +992,8 @@ function CabinetContent() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function CabinetPage() {
+  return (
