@@ -976,3 +976,8 @@ function CabinetContent() {
                     return (
                       <div className="callout mint small">
                         <CheckCircle2 size={15} style={{ display: 'inline', marginRight: 6 }} />
+                        {t('f_fits')}
+                      </div>
+                    );
+                  }
+                  return res.map((a, idx) => (
