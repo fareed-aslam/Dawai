@@ -981,3 +981,9 @@ function CabinetContent() {
                     );
                   }
                   return res.map((a, idx) => (
+                    <div key={idx} className={`callout ${a.sev === 'high' ? 'red' : 'amber'} small`} style={{ marginBottom: 8 }}>
+                      <b>{t('sev_' + a.sev)}:</b> {a.msg}
+                    </div>
+                  ));
+                })()}
+              </div>
