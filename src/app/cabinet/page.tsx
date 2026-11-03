@@ -997,3 +997,8 @@ function CabinetContent() {
 
 export default function CabinetPage() {
   return (
+    <Suspense fallback={<div className="empty">Loading cabinet…</div>}>
+      <CabinetContent />
+    </Suspense>
+  );
+}
