@@ -21,3 +21,9 @@ import {
   Sparkles,
   Trash2,
   X,
+} from 'lucide-react';
+import stewardshipSeed from '@/data/seed/stewardshipSafety.json';
+import { useDawai } from '@/context/DawaiContext';
+import {
+  completionStreak,
+  courseStats,
