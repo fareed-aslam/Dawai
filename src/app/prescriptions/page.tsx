@@ -33,3 +33,9 @@ import {
   whoLabel,
 } from '@/lib/domain';
 import { addDays, dkey, rs, todayDate, WHO_LIST } from '@/lib/utils';
+import { BilingualBlock } from '@/components/BilingualBlock';
+import type { Prescription, RxItem, WhoKey } from '@/types/dawai';
+
+const AWARE_TEXT = stewardshipSeed.AWARE_TEXT as Record<'access' | 'watch' | 'reserve', { en: string; ur: string }>;
+const ABX_FACTS = stewardshipSeed.ABX_FACTS as { en: string; ur: string }[];
+const ABX_QUIZ = stewardshipSeed.ABX_QUIZ as {
