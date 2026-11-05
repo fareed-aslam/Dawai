@@ -45,3 +45,9 @@ const ABX_QUIZ = stewardshipSeed.ABX_QUIZ as {
 }[];
 
 function PrescriptionsContent() {
+  const searchParams = useSearchParams();
+  const initialTab = searchParams.get('tab');
+  const openNew = searchParams.get('new') === '1';
+
+  const [tab, setTab] = useState<'rx' | 'abx'>(initialTab === 'abx' ? 'abx' : 'rx');
+  const {
