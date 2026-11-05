@@ -39,3 +39,9 @@ import type { Prescription, RxItem, WhoKey } from '@/types/dawai';
 const AWARE_TEXT = stewardshipSeed.AWARE_TEXT as Record<'access' | 'watch' | 'reserve', { en: string; ur: string }>;
 const ABX_FACTS = stewardshipSeed.ABX_FACTS as { en: string; ur: string }[];
 const ABX_QUIZ = stewardshipSeed.ABX_QUIZ as {
+  q: { en: string; ur: string };
+  opts: { en: string; ur: string }[];
+  a: number;
+}[];
+
+function PrescriptionsContent() {
