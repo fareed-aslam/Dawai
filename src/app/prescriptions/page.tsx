@@ -57,3 +57,8 @@ function PrescriptionsContent() {
     sendPrescriptionToReminders,
     abxCourses,
     addAbxCourse,
+    stopAbxCourse,
+    removeAbxCourse,
+    abxQuizBest,
+    setAbxQuizBest,
+    taken,
