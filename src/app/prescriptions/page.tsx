@@ -51,3 +51,9 @@ function PrescriptionsContent() {
 
   const [tab, setTab] = useState<'rx' | 'abx'>(initialTab === 'abx' ? 'abx' : 'rx');
   const {
+    prescriptions,
+    savePrescription,
+    removePrescription,
+    sendPrescriptionToReminders,
+    abxCourses,
+    addAbxCourse,
