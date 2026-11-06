@@ -151,3 +151,9 @@ function PrescriptionsContent() {
     savePrescription({
       who: rxWho,
       name: rxWho === 'other' ? rxName.trim() : '',
+      doctor: rxDoctor.trim(),
+      date: rxDate,
+      dx: rxDx.trim(),
+      items: rxItems,
+      sent: false,
+    });
