@@ -180,3 +180,9 @@ function PrescriptionsContent() {
         if (!c) return;
         activeRanges.push({
           start: it.start,
+          end: c.end,
+          color: RX_COLORS[colorIdx % RX_COLORS.length],
+          label: `${c.b.name} (${whoLabel(rx, lang)})`,
+        });
+        colorIdx++;
+      });
