@@ -74,3 +74,9 @@ function PrescriptionsContent() {
     t,
     toast,
   } = useDawai();
+
+  // Rx Form Modal state
+  const [rxModalOpen, setRxModalOpen] = useState(false);
+  const [rxWho, setRxWho] = useState<WhoKey>('me');
+  const [rxName, setRxName] = useState('');
+  const [rxDoctor, setRxDoctor] = useState('');
