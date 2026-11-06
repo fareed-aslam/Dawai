@@ -222,3 +222,9 @@ function PrescriptionsContent() {
     });
     return { cost, cheap, saving: Math.max(0, cost - cheap) };
   }, [brands, brMap, rxItems]);
+
+  return (
+    <div>
+      <div className="phead">
+        <div>
+          <h2>{tab === 'rx' ? t('rx_title') : t('ax_title')}</h2>
