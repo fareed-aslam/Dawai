@@ -139,3 +139,9 @@ function PrescriptionsContent() {
     setRxItems(prev => [
       ...prev,
       { brand: brandId, dose: 1, freq: 2, days: 5, start: dkey(todayDate()) },
+    ]);
+    setBrandQuery('');
+  };
+
+  const handleSaveRx = () => {
+    if (!rxItems.length) {
