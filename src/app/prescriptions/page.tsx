@@ -145,3 +145,9 @@ function PrescriptionsContent() {
 
   const handleSaveRx = () => {
     if (!rxItems.length) {
+      toast(t('rx_invalid'), 'bad');
+      return;
+    }
+    savePrescription({
+      who: rxWho,
+      name: rxWho === 'other' ? rxName.trim() : '',
