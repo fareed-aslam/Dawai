@@ -216,3 +216,9 @@ function PrescriptionsContent() {
     rxItems.forEach(it => {
       const c = rxCalc(it, brMap, brands);
       if (c) {
+        cost += c.cost;
+        cheap += c.cheapCost;
+      }
+    });
+    return { cost, cheap, saving: Math.max(0, cost - cheap) };
+  }, [brands, brMap, rxItems]);
