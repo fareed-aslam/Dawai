@@ -110,3 +110,9 @@ function PrescriptionsContent() {
     if (ocrDraftRx) {
       setRxWho((ocrDraftRx.who as WhoKey) || 'me');
       setRxName(ocrDraftRx.name || '');
+      setRxDoctor(ocrDraftRx.doctor || '');
+      setRxDate(ocrDraftRx.date || dkey(todayDate()));
+      setRxDx(ocrDraftRx.dx || '');
+      setRxItems(ocrDraftRx.items || []);
+      setTab('rx');
+      setRxModalOpen(true);
