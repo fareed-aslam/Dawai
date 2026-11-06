@@ -198,3 +198,9 @@ function PrescriptionsContent() {
     return cells;
   }, [brands, brMap, calMonth, lang, prescriptions]);
 
+  // Antibiotic KPIs
+  const abxStatsList = useMemo(
+    () => abxCourses.map(c => ({ c, st: courseStats(c, taken) })),
+    [abxCourses, taken]
+  );
+  const abxCompleted = abxStatsList.filter(x => x.st.status === 'complete').length;
