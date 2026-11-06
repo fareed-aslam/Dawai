@@ -169,3 +169,9 @@ function PrescriptionsContent() {
     const y = calMonth.getFullYear();
     const m = calMonth.getMonth();
     const firstDow = new Date(y, m, 1).getDay();
+    const daysInMonth = new Date(y, m + 1, 0).getDate();
+    const todayStr = dkey(todayDate());
+
+    const activeRanges: { start: string; end: string; color: string; label: string }[] = [];
+    let colorIdx = 0;
+    prescriptions.forEach(rx => {
