@@ -204,3 +204,9 @@ function PrescriptionsContent() {
     [abxCourses, taken]
   );
   const abxCompleted = abxStatsList.filter(x => x.st.status === 'complete').length;
+  const abxStreak = useMemo(() => completionStreak(abxCourses, taken), [abxCourses, taken]);
+  const abxLeftover = abxStatsList.reduce((s, x) => s + x.st.leftover, 0);
+  const activeAbx = abxStatsList.filter(x => x.st.status === 'ongoing' || x.st.status === 'late');
+  const pastAbx = abxStatsList.filter(x => x.st.status !== 'ongoing' && x.st.status !== 'late');
+  const abxMolecules = useMemo(() => molecules.filter(m => m.abx), [molecules]);
+
