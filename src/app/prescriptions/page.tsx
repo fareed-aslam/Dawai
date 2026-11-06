@@ -163,3 +163,9 @@ function PrescriptionsContent() {
     setRxDoctor('');
     setRxDx('');
   };
+
+  // Calendar days computation across all prescriptions
+  const calendarDays = useMemo(() => {
+    const y = calMonth.getFullYear();
+    const m = calMonth.getMonth();
+    const firstDow = new Date(y, m, 1).getDay();
