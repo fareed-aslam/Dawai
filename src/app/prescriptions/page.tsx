@@ -68,3 +68,9 @@ function PrescriptionsContent() {
     brMap,
     setOcrModalOpen,
     ocrDraftRx,
+    setOcrDraftRx,
+    loadDemo,
+    lang,
+    t,
+    toast,
+  } = useDawai();
