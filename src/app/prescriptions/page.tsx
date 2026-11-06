@@ -210,3 +210,9 @@ function PrescriptionsContent() {
   const pastAbx = abxStatsList.filter(x => x.st.status !== 'ongoing' && x.st.status !== 'late');
   const abxMolecules = useMemo(() => molecules.filter(m => m.abx), [molecules]);
 
+  const draftTotals = useMemo(() => {
+    let cost = 0;
+    let cheap = 0;
+    rxItems.forEach(it => {
+      const c = rxCalc(it, brMap, brands);
+      if (c) {
