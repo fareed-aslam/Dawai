@@ -121,3 +121,9 @@ function PrescriptionsContent() {
       setRxModalOpen(true);
     }
   }, [ocrDraftRx, openNew, setOcrDraftRx]);
+
+  const brandHits = useMemo(() => {
+    const q = brandQuery.trim().toLowerCase();
+    if (!q) return [];
+    return brands
+      .filter(
