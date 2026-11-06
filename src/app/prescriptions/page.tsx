@@ -86,3 +86,9 @@ function PrescriptionsContent() {
   const [brandQuery, setBrandQuery] = useState('');
   const [printRx, setPrintRx] = useState<Prescription | null>(null);
 
+  // Calendar month offset
+  const [calMonth, setCalMonth] = useState(() => {
+    const d = todayDate();
+    return new Date(d.getFullYear(), d.getMonth(), 1);
+  });
+
