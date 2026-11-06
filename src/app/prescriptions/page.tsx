@@ -127,3 +127,9 @@ function PrescriptionsContent() {
     if (!q) return [];
     return brands
       .filter(
+        b =>
+          b.name.toLowerCase().includes(q) ||
+          molMap[b.mol]?.en.toLowerCase().includes(q) ||
+          b.strength.toLowerCase().includes(q)
+      )
+      .slice(0, 6);
