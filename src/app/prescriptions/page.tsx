@@ -133,3 +133,9 @@ function PrescriptionsContent() {
           b.strength.toLowerCase().includes(q)
       )
       .slice(0, 6);
+  }, [brandQuery, brands, molMap]);
+
+  const addLineBrand = (brandId: string) => {
+    setRxItems(prev => [
+      ...prev,
+      { brand: brandId, dose: 1, freq: 2, days: 5, start: dkey(todayDate()) },
