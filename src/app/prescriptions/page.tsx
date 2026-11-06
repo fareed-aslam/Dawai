@@ -157,3 +157,9 @@ function PrescriptionsContent() {
       items: rxItems,
       sent: false,
     });
+    toast(t('rx_saved'), 'ok');
+    setRxModalOpen(false);
+    setRxItems([]);
+    setRxDoctor('');
+    setRxDx('');
+  };
