@@ -80,3 +80,9 @@ function PrescriptionsContent() {
   const [rxWho, setRxWho] = useState<WhoKey>('me');
   const [rxName, setRxName] = useState('');
   const [rxDoctor, setRxDoctor] = useState('');
+  const [rxDate, setRxDate] = useState(dkey(todayDate()));
+  const [rxDx, setRxDx] = useState('');
+  const [rxItems, setRxItems] = useState<RxItem[]>([]);
+  const [brandQuery, setBrandQuery] = useState('');
+  const [printRx, setPrintRx] = useState<Prescription | null>(null);
+
