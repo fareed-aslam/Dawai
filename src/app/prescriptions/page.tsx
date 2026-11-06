@@ -175,3 +175,8 @@ function PrescriptionsContent() {
     const activeRanges: { start: string; end: string; color: string; label: string }[] = [];
     let colorIdx = 0;
     prescriptions.forEach(rx => {
+      rx.items.forEach(it => {
+        const c = rxCalc(it, brMap, brands);
+        if (!c) return;
+        activeRanges.push({
+          start: it.start,
