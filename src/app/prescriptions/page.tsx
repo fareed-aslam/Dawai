@@ -92,3 +92,9 @@ function PrescriptionsContent() {
     return new Date(d.getFullYear(), d.getMonth(), 1);
   });
 
+  // Antibiotic Course Form Modal state
+  const [abxModalOpen, setAbxModalOpen] = useState(false);
+  const abxBrands = useMemo(() => brands.filter(b => molMap[b.mol]?.abx), [brands, molMap]);
+  const [abxBrand, setAbxBrand] = useState(abxBrands[0]?.id || '');
+  const [abxWho, setAbxWho] = useState<WhoKey>('me');
+  const [abxName, setAbxName] = useState('');
