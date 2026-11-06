@@ -104,3 +104,9 @@ function PrescriptionsContent() {
   // Quiz state
   const [quizAns, setQuizAns] = useState<Record<number, number>>({});
   const [quizSubmitted, setQuizSubmitted] = useState(false);
+
+  // Hydrate prescription modal if coming from OCR!
+  useEffect(() => {
+    if (ocrDraftRx) {
+      setRxWho((ocrDraftRx.who as WhoKey) || 'me');
+      setRxName(ocrDraftRx.name || '');
