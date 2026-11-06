@@ -192,3 +192,9 @@ function PrescriptionsContent() {
     for (let i = 0; i < firstDow; i++) cells.push({ pad: true });
     for (let d = 1; d <= daysInMonth; d++) {
       const ds = `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+      const dots = activeRanges.filter(r => ds >= r.start && ds <= r.end);
+      cells.push({ day: d, dateStr: ds, isToday: ds === todayStr, dots });
+    }
+    return cells;
+  }, [brands, brMap, calMonth, lang, prescriptions]);
+
