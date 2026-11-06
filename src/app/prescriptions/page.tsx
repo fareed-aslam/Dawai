@@ -228,3 +228,9 @@ function PrescriptionsContent() {
       <div className="phead">
         <div>
           <h2>{tab === 'rx' ? t('rx_title') : t('ax_title')}</h2>
+          <p>{tab === 'rx' ? t('rx_lead') : t('ax_lead')}</p>
+        </div>
+        <div className="acts">
+          <button type="button" className="btn ghost" onClick={() => setOcrModalOpen(true)}>
+            <Camera size={16} /> {t('c_ocr')}
+          </button>
