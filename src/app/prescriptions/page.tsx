@@ -186,3 +186,9 @@ function PrescriptionsContent() {
         });
         colorIdx++;
       });
+    });
+
+    const cells: { pad?: boolean; day?: number; dateStr?: string; isToday?: boolean; dots?: { color: string; label: string }[] }[] = [];
+    for (let i = 0; i < firstDow; i++) cells.push({ pad: true });
+    for (let d = 1; d <= daysInMonth; d++) {
+      const ds = `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
