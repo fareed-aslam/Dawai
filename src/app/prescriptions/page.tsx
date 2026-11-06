@@ -116,3 +116,8 @@ function PrescriptionsContent() {
       setRxItems(ocrDraftRx.items || []);
       setTab('rx');
       setRxModalOpen(true);
+      setOcrDraftRx(null);
+    } else if (openNew) {
+      setRxModalOpen(true);
+    }
+  }, [ocrDraftRx, openNew, setOcrDraftRx]);
