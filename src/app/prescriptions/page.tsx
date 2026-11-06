@@ -98,3 +98,9 @@ function PrescriptionsContent() {
   const [abxBrand, setAbxBrand] = useState(abxBrands[0]?.id || '');
   const [abxWho, setAbxWho] = useState<WhoKey>('me');
   const [abxName, setAbxName] = useState('');
+  const [abxDays, setAbxDays] = useState(7);
+  const [abxPerDay, setAbxPerDay] = useState(2);
+
+  // Quiz state
+  const [quizAns, setQuizAns] = useState<Record<number, number>>({});
+  const [quizSubmitted, setQuizSubmitted] = useState(false);
