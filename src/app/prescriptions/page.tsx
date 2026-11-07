@@ -234,3 +234,8 @@ function PrescriptionsContent() {
           <button type="button" className="btn ghost" onClick={() => setOcrModalOpen(true)}>
             <Camera size={16} /> {t('c_ocr')}
           </button>
+          {tab === 'rx' ? (
+            <button
+              type="button"
+              className="btn"
+              onClick={() => {
