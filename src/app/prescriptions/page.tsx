@@ -245,3 +245,9 @@ function PrescriptionsContent() {
             >
               <Plus size={16} /> {t('rx_new')}
             </button>
+          ) : (
+            <button
+              type="button"
+              className="btn"
+              onClick={() => {
+                if (!abxBrand && abxBrands[0]) setAbxBrand(abxBrands[0].id);
