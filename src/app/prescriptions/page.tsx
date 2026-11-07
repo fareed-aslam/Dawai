@@ -239,3 +239,9 @@ function PrescriptionsContent() {
               type="button"
               className="btn"
               onClick={() => {
+                setRxItems([]);
+                setRxModalOpen(true);
+              }}
+            >
+              <Plus size={16} /> {t('rx_new')}
+            </button>
