@@ -281,3 +281,9 @@ function PrescriptionsContent() {
               <p style={{ maxWidth: 480, margin: '0 auto 16px' }}>{t('rx_none')}</p>
               <div className="row" style={{ justifyContent: 'center' }}>
                 <button type="button" className="btn" onClick={() => setRxModalOpen(true)}>
+                  <Plus size={16} /> {t('rx_new')}
+                </button>
+                <button type="button" className="btn ghost" onClick={() => setOcrModalOpen(true)}>
+                  <Camera size={16} /> {t('ocr_title')}
+                </button>
+                <button type="button" className="btn ghost" onClick={loadDemo}>
