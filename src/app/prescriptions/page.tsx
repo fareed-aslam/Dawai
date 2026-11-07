@@ -251,3 +251,9 @@ function PrescriptionsContent() {
               className="btn"
               onClick={() => {
                 if (!abxBrand && abxBrands[0]) setAbxBrand(abxBrands[0].id);
+                setAbxModalOpen(true);
+              }}
+            >
+              <Plus size={16} /> {t('ax_new')}
+            </button>
+          )}
