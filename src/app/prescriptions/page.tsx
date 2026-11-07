@@ -287,3 +287,9 @@ function PrescriptionsContent() {
                   <Camera size={16} /> {t('ocr_title')}
                 </button>
                 <button type="button" className="btn ghost" onClick={loadDemo}>
+                  <Sparkles size={16} /> {t('c_demo')}
+                </button>
+              </div>
+            </div>
+          ) : (
+            <div className="two">
