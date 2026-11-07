@@ -269,3 +269,9 @@ function PrescriptionsContent() {
         <button type="button" className={tab === 'abx' ? 'on' : ''} onClick={() => setTab('abx')}>
           <Shield size={16} /> {t('tab_abx')}
           {activeAbx.length > 0 && <span className="cnt">{activeAbx.length}</span>}
+        </button>
+      </div>
+
+      {/* TAB 1: PRESCRIPTIONS */}
+      {tab === 'rx' && (
+        <>
