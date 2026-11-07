@@ -293,3 +293,8 @@ function PrescriptionsContent() {
             </div>
           ) : (
             <div className="two">
+              <div>
+                {prescriptions.map(rx => {
+                  const totals = rxTotals(rx, brMap, brands);
+                  return (
+                    <div key={rx.id} className="rxcard">
