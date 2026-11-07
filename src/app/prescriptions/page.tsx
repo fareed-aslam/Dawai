@@ -257,3 +257,9 @@ function PrescriptionsContent() {
               <Plus size={16} /> {t('ax_new')}
             </button>
           )}
+        </div>
+      </div>
+
+      {/* Tabs */}
+      <div className="tabs">
+        <button type="button" className={tab === 'rx' ? 'on' : ''} onClick={() => setTab('rx')}>
