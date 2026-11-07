@@ -275,3 +275,9 @@ function PrescriptionsContent() {
       {/* TAB 1: PRESCRIPTIONS */}
       {tab === 'rx' && (
         <>
+          {prescriptions.length === 0 ? (
+            <div className="empty">
+              <ClipboardList size={40} style={{ color: 'var(--mint)', margin: '0 auto 10px' }} />
+              <p style={{ maxWidth: 480, margin: '0 auto 16px' }}>{t('rx_none')}</p>
+              <div className="row" style={{ justifyContent: 'center' }}>
+                <button type="button" className="btn" onClick={() => setRxModalOpen(true)}>
