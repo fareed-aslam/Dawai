@@ -263,3 +263,9 @@ function PrescriptionsContent() {
       {/* Tabs */}
       <div className="tabs">
         <button type="button" className={tab === 'rx' ? 'on' : ''} onClick={() => setTab('rx')}>
+          <ClipboardList size={16} /> {t('tab_rx')}
+          {prescriptions.length > 0 && <span className="cnt">{prescriptions.length}</span>}
+        </button>
+        <button type="button" className={tab === 'abx' ? 'on' : ''} onClick={() => setTab('abx')}>
+          <Shield size={16} /> {t('tab_abx')}
+          {activeAbx.length > 0 && <span className="cnt">{activeAbx.length}</span>}
