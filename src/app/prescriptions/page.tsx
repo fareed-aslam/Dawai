@@ -298,3 +298,9 @@ function PrescriptionsContent() {
                   const totals = rxTotals(rx, brMap, brands);
                   return (
                     <div key={rx.id} className="rxcard">
+                      <div className="row" style={{ justifyContent: 'space-between', marginBottom: 8 }}>
+                        <div>
+                          <h3 style={{ fontSize: '1.08rem', fontWeight: 800 }}>
+                            {whoLabel(rx, lang)} {rx.dx && `· ${rx.dx}`}
+                          </h3>
+                          <div className="small muted">
