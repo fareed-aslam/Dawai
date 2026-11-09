@@ -322,3 +322,9 @@ function PrescriptionsContent() {
                             </button>
                           )}
                           <button
+                            type="button"
+                            className="btn ghost sm"
+                            onClick={() => setPrintRx(rx)}
+                          >
+                            <Printer size={14} /> {t('rx_print')}
+                          </button>
