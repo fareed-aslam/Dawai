@@ -304,3 +304,9 @@ function PrescriptionsContent() {
                             {whoLabel(rx, lang)} {rx.dx && `· ${rx.dx}`}
                           </h3>
                           <div className="small muted">
+                            {rx.doctor || '—'} · {rx.date} · {rx.items.length} {t('rx_items_n')}
+                          </div>
+                        </div>
+                        <div className="row">
+                          {rx.sent ? (
+                            <span className="pill mint">
