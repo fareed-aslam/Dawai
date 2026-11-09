@@ -316,3 +316,9 @@ function PrescriptionsContent() {
                             <button
                               type="button"
                               className="btn sm"
+                              onClick={() => sendPrescriptionToReminders(rx.id)}
+                            >
+                              <Bell size={14} /> {t('rx_send')}
+                            </button>
+                          )}
+                          <button
