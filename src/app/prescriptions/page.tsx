@@ -310,3 +310,9 @@ function PrescriptionsContent() {
                         <div className="row">
                           {rx.sent ? (
                             <span className="pill mint">
+                              <Check size={12} /> {t('rx_sent')}
+                            </span>
+                          ) : (
+                            <button
+                              type="button"
+                              className="btn sm"
