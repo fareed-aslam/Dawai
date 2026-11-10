@@ -328,3 +328,9 @@ function PrescriptionsContent() {
                           >
                             <Printer size={14} /> {t('rx_print')}
                           </button>
+                          <button
+                            type="button"
+                            className="btn danger sm"
+                            onClick={() => {
+                              if (window.confirm(t('rx_delete_q'))) {
+                                removePrescription(rx.id);
