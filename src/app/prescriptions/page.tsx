@@ -334,3 +334,9 @@ function PrescriptionsContent() {
                             onClick={() => {
                               if (window.confirm(t('rx_delete_q'))) {
                                 removePrescription(rx.id);
+                                toast(t('rx_removed'));
+                              }
+                            }}
+                          >
+                            <Trash2 size={14} />
+                          </button>
