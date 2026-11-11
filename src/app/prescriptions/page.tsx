@@ -346,3 +346,9 @@ function PrescriptionsContent() {
                       {rx.items.map((it, idx) => {
                         const c = rxCalc(it, brMap, brands);
                         if (!c) return null;
+                        return (
+                          <div key={idx} className="rxitem">
+                            <span
+                              style={{
+                                width: 12,
+                                height: 12,
