@@ -352,3 +352,8 @@ function PrescriptionsContent() {
                               style={{
                                 width: 12,
                                 height: 12,
+                                borderRadius: 3,
+                                background: RX_COLORS[idx % RX_COLORS.length],
+                              }}
+                            />
+                            <div>
