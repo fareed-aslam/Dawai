@@ -340,3 +340,9 @@ function PrescriptionsContent() {
                           >
                             <Trash2 size={14} />
                           </button>
+                        </div>
+                      </div>
+
+                      {rx.items.map((it, idx) => {
+                        const c = rxCalc(it, brMap, brands);
+                        if (!c) return null;
