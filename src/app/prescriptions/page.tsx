@@ -369,3 +369,9 @@ function PrescriptionsContent() {
                               {t('rx_ends')} {c.end}
                             </div>
                           </div>
+                        );
+                      })}
+
+                      <div
+                        className="row"
+                        style={{
