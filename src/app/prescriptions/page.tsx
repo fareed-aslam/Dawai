@@ -363,3 +363,9 @@ function PrescriptionsContent() {
                               {it.dose} × {it.freq}/d · {it.days}d
                             </div>
                             <div className="small muted">
+                              {c.packs} pack(s) · <b>{rs(c.cost)}</b>
+                            </div>
+                            <div className="small muted">
+                              {t('rx_ends')} {c.end}
+                            </div>
+                          </div>
