@@ -375,3 +375,9 @@ function PrescriptionsContent() {
                       <div
                         className="row"
                         style={{
+                          marginTop: 10,
+                          paddingTop: 10,
+                          borderTop: '1px solid var(--tint-2)',
+                          justifyContent: 'space-between',
+                        }}
+                      >
