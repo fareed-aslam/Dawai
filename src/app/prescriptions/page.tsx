@@ -357,3 +357,9 @@ function PrescriptionsContent() {
                               }}
                             />
                             <div>
+                              <b>{c.b.name}</b> <span className="small muted">{c.b.strength}</span>
+                            </div>
+                            <div className="small">
+                              {it.dose} × {it.freq}/d · {it.days}d
+                            </div>
+                            <div className="small muted">
