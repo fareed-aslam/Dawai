@@ -476,3 +476,8 @@ function PrescriptionsContent() {
               <div className="v">{abxStreak}</div>
             </div>
             <div className="kpi coral">
+              <AlertTriangle size={22} className="kic" />
+              <div className="k">{t('ax_leftover')}</div>
+              <div className="v">{abxLeftover}</div>
+            </div>
+          </div>
