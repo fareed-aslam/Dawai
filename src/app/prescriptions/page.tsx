@@ -411,3 +411,9 @@ function PrescriptionsContent() {
                       onClick={() =>
                         setCalMonth(m => new Date(m.getFullYear(), m.getMonth() - 1, 1))
                       }
+                    >
+                      <ChevronLeft size={15} />
+                    </button>
+                    <b className="small">
+                      {calMonth.toLocaleDateString('en-PK', { month: 'long', year: 'numeric' })}
+                    </b>
