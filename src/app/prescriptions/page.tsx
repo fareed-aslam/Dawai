@@ -470,3 +470,9 @@ function PrescriptionsContent() {
               <div className="k">{t('ax_completed')}</div>
               <div className="v">{abxCompleted}</div>
             </div>
+            <div className="kpi">
+              <Flame size={22} className="kic" />
+              <div className="k">{t('ax_streak')}</div>
+              <div className="v">{abxStreak}</div>
+            </div>
+            <div className="kpi coral">
