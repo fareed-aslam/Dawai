@@ -417,3 +417,8 @@ function PrescriptionsContent() {
                     <b className="small">
                       {calMonth.toLocaleDateString('en-PK', { month: 'long', year: 'numeric' })}
                     </b>
+                    <button
+                      type="button"
+                      className="btn ghost sm"
+                      onClick={() =>
+                        setCalMonth(m => new Date(m.getFullYear(), m.getMonth() + 1, 1))
