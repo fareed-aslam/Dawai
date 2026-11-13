@@ -446,3 +446,9 @@ function PrescriptionsContent() {
                             <i key={j} style={{ background: dt.color }} title={dt.label} />
                           ))}
                         </div>
+                      </div>
+                    )
+                  )}
+                </div>
+              </div>
+            </div>
