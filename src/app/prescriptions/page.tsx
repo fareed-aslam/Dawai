@@ -464,3 +464,9 @@ function PrescriptionsContent() {
               <Shield size={22} className="kic" />
               <div className="k">{t('ax_courses')}</div>
               <div className="v">{abxCourses.length}</div>
+            </div>
+            <div className="kpi">
+              <CheckCircle2 size={22} className="kic" />
+              <div className="k">{t('ax_completed')}</div>
+              <div className="v">{abxCompleted}</div>
+            </div>
