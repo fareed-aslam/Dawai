@@ -393,3 +393,9 @@ function PrescriptionsContent() {
                           )}
                         </div>
                       </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Month Course Calendar */}
