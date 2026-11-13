@@ -434,3 +434,9 @@ function PrescriptionsContent() {
                     <div key={d} className="dh">
                       {d}
                     </div>
+                  ))}
+                  {calendarDays.map((cell, idx) =>
+                    cell.pad ? (
+                      <div key={idx} className="d pad" />
+                    ) : (
+                      <div key={idx} className={`d ${cell.isToday ? 'today' : ''}`}>
