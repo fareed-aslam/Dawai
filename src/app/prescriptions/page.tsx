@@ -452,3 +452,9 @@ function PrescriptionsContent() {
                 </div>
               </div>
             </div>
+          )}
+        </>
+      )}
+
+      {/* TAB 2: ANTIBIOTIC STEWARDSHIP */}
+      {tab === 'abx' && (
