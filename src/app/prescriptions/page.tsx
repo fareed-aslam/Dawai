@@ -405,3 +405,9 @@ function PrescriptionsContent() {
                     <Calendar size={18} style={{ color: 'var(--mint)' }} /> {t('rx_cal')}
                   </h3>
                   <div className="row">
+                    <button
+                      type="button"
+                      className="btn ghost sm"
+                      onClick={() =>
+                        setCalMonth(m => new Date(m.getFullYear(), m.getMonth() - 1, 1))
+                      }
