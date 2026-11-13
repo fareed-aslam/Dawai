@@ -428,3 +428,9 @@ function PrescriptionsContent() {
                     </button>
                   </div>
                 </div>
+
+                <div className="cal">
+                  {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => (
+                    <div key={d} className="dh">
+                      {d}
+                    </div>
