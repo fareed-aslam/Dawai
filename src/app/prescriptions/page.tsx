@@ -440,3 +440,9 @@ function PrescriptionsContent() {
                       <div key={idx} className="d pad" />
                     ) : (
                       <div key={idx} className={`d ${cell.isToday ? 'today' : ''}`}>
+                        <div>{cell.day}</div>
+                        <div className="dots">
+                          {(cell.dots || []).map((dt, j) => (
+                            <i key={j} style={{ background: dt.color }} title={dt.label} />
+                          ))}
+                        </div>
