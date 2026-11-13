@@ -399,3 +399,9 @@ function PrescriptionsContent() {
               </div>
 
               {/* Month Course Calendar */}
+              <div className="card">
+                <div className="row" style={{ justifyContent: 'space-between', marginBottom: 8 }}>
+                  <h3 style={{ fontSize: '1.05rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
+                    <Calendar size={18} style={{ color: 'var(--mint)' }} /> {t('rx_cal')}
+                  </h3>
+                  <div className="row">
