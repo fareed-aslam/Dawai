@@ -381,3 +381,9 @@ function PrescriptionsContent() {
                           justifyContent: 'space-between',
                         }}
                       >
+                        <div className="small">
+                          {t('rx_cost')}: <b>{rs(totals.cost)}</b>
+                        </div>
+                        <div className="small">
+                          {t('rx_cost_cheap')}: <b style={{ color: 'var(--mint-ink)' }}>{rs(totals.cheapCost)}</b>
+                          {totals.saving > 0 && (
