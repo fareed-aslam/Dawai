@@ -422,3 +422,9 @@ function PrescriptionsContent() {
                       className="btn ghost sm"
                       onClick={() =>
                         setCalMonth(m => new Date(m.getFullYear(), m.getMonth() + 1, 1))
+                      }
+                    >
+                      <ChevronRight size={15} />
+                    </button>
+                  </div>
+                </div>
