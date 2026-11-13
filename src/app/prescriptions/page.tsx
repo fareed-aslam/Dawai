@@ -387,3 +387,9 @@ function PrescriptionsContent() {
                         <div className="small">
                           {t('rx_cost_cheap')}: <b style={{ color: 'var(--mint-ink)' }}>{rs(totals.cheapCost)}</b>
                           {totals.saving > 0 && (
+                            <span className="pill coral" style={{ marginLeft: 6 }}>
+                              −{rs(totals.saving)} {t('rx_saving')}
+                            </span>
+                          )}
+                        </div>
+                      </div>
