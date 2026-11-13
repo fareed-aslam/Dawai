@@ -458,3 +458,9 @@ function PrescriptionsContent() {
 
       {/* TAB 2: ANTIBIOTIC STEWARDSHIP */}
       {tab === 'abx' && (
+        <div>
+          <div className="kpis four">
+            <div className="kpi">
+              <Shield size={22} className="kic" />
+              <div className="k">{t('ax_courses')}</div>
+              <div className="v">{abxCourses.length}</div>
