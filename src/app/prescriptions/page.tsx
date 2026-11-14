@@ -517,3 +517,9 @@ function PrescriptionsContent() {
                           <div className="small muted">
                             {t('ax_started')} {c.start} · {t('ax_ends')} {st.endStr}
                           </div>
+                        </div>
+                        <div>
+                          <div className="small">
+                            <b>
+                              {st.taken} / {st.expected}
+                            </b>{' '}
