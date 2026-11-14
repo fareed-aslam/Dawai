@@ -605,3 +605,9 @@ function PrescriptionsContent() {
                   </div>
                 ))}
 
+                <h4>{t('ax_list')} ({abxMolecules.length})</h4>
+                <div className="chips">
+                  {abxMolecules.map(m => (
+                    <Link
+                      key={m.id}
+                      href={`/molecule/${m.id}`}
