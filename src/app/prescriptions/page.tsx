@@ -552,3 +552,9 @@ function PrescriptionsContent() {
                 )}
 
                 {pastAbx.length > 0 && (
+                  <>
+                    <h4 style={{ marginTop: 18 }}>{t('ax_history')}</h4>
+                    {pastAbx.map(({ c, st }) => {
+                      const b = brMap[c.brand];
+                      if (!b) return null;
+                      return (
