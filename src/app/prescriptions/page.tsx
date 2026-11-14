@@ -499,3 +499,9 @@ function PrescriptionsContent() {
                     <button type="button" className="btn sm" onClick={() => setAbxModalOpen(true)}>
                       <Plus size={14} /> {t('ax_new')}
                     </button>
+                  </div>
+                ) : (
+                  activeAbx.map(({ c, st }) => {
+                    const b = brMap[c.brand];
+                    if (!b) return null;
+                    const m = molMap[b.mol];
