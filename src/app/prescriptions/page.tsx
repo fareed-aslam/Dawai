@@ -481,3 +481,9 @@ function PrescriptionsContent() {
               <div className="v">{abxLeftover}</div>
             </div>
           </div>
+
+          <div className="two">
+            <div>
+              {/* Active courses */}
+              <div className="card" style={{ marginBottom: 16 }}>
+                <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginBottom: 6 }}>
