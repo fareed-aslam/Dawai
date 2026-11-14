@@ -564,3 +564,9 @@ function PrescriptionsContent() {
                         >
                           <div>
                             <b>{b.name}</b> <span className="small muted">· {whoLabel(c, lang)}</span>
+                            <div className="small muted">
+                              {c.start} → {st.endStr}
+                            </div>
+                          </div>
+                          <div className="small">
+                            <span
