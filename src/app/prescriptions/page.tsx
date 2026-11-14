@@ -511,3 +511,9 @@ function PrescriptionsContent() {
                           <b>{b.name}</b> <span className="small muted">{b.strength} · {whoLabel(c, lang)}</span>
                           {m?.aware && (
                             <span className={`aware ${m.aware}`} style={{ marginLeft: 6 }}>
+                              {t('aware_' + m.aware)}
+                            </span>
+                          )}
+                          <div className="small muted">
+                            {t('ax_started')} {c.start} · {t('ax_ends')} {st.endStr}
+                          </div>
