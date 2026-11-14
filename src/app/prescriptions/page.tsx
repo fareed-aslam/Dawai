@@ -487,3 +487,9 @@ function PrescriptionsContent() {
               {/* Active courses */}
               <div className="card" style={{ marginBottom: 16 }}>
                 <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginBottom: 6 }}>
+                  {t('ax_active')}
+                </h3>
+                <p className="small muted" style={{ margin: '0 0 12px' }}>
+                  {t('ax_tick_hint')}
+                </p>
+
