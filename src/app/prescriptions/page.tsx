@@ -493,3 +493,9 @@ function PrescriptionsContent() {
                   {t('ax_tick_hint')}
                 </p>
 
+                {activeAbx.length === 0 ? (
+                  <div className="empty" style={{ padding: 24 }}>
+                    <p style={{ margin: '0 0 10px' }}>{t('ax_none')}</p>
+                    <button type="button" className="btn sm" onClick={() => setAbxModalOpen(true)}>
+                      <Plus size={14} /> {t('ax_new')}
+                    </button>
