@@ -576,3 +576,9 @@ function PrescriptionsContent() {
                             </span>{' '}
                             {st.taken}/{st.expected} ({st.pct}%)
                           </div>
+                          <button
+                            type="button"
+                            className="btn ghost sm"
+                            onClick={() => removeAbxCourse(c.id)}
+                          >
+                            <Trash2 size={14} />
