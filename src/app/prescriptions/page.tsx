@@ -599,3 +599,9 @@ function PrescriptionsContent() {
                   {t('ax_aware_lead')}
                 </p>
                 {(['access', 'watch', 'reserve'] as const).map(cat => (
+                  <div key={cat} style={{ marginBottom: 10 }}>
+                    <span className={`aware ${cat}`}>{t('aware_' + cat)}</span>
+                    <BilingualBlock text={AWARE_TEXT[cat]} className="small" />
+                  </div>
+                ))}
+
