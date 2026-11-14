@@ -546,3 +546,9 @@ function PrescriptionsContent() {
                             {t('ax_stop')}
                           </button>
                         </div>
+                      </div>
+                    );
+                  })
+                )}
+
+                {pastAbx.length > 0 && (
