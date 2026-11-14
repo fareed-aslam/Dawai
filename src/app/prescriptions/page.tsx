@@ -523,3 +523,9 @@ function PrescriptionsContent() {
                             <b>
                               {st.taken} / {st.expected}
                             </b>{' '}
+                            {t('ax_progress')} ({st.pct}%)
+                          </div>
+                          <div className="meter">
+                            <i
+                              className={st.status === 'late' ? 'amber' : 'mint'}
+                              style={{ width: `${st.pct}%` }}
