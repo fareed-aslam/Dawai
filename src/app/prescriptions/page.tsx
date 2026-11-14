@@ -582,3 +582,9 @@ function PrescriptionsContent() {
                             onClick={() => removeAbxCourse(c.id)}
                           >
                             <Trash2 size={14} />
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </>
+                )}
