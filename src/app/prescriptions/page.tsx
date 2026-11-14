@@ -529,3 +529,9 @@ function PrescriptionsContent() {
                             <i
                               className={st.status === 'late' ? 'amber' : 'mint'}
                               style={{ width: `${st.pct}%` }}
+                            />
+                          </div>
+                        </div>
+                        <div className="row">
+                          <button
+                            type="button"
