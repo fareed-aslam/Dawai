@@ -588,3 +588,9 @@ function PrescriptionsContent() {
                     })}
                   </>
                 )}
+              </div>
+
+              {/* WHO AWaRe */}
+              <div className="card">
+                <h3 style={{ fontSize: '1.06rem', fontWeight: 800, marginBottom: 6 }}>
+                  {t('ax_aware')}
