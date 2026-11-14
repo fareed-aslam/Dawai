@@ -558,3 +558,9 @@ function PrescriptionsContent() {
                       const b = brMap[c.brand];
                       if (!b) return null;
                       return (
+                        <div
+                          key={c.id}
+                          className={`course ${st.status === 'complete' ? 'done' : 'bad'}`}
+                        >
+                          <div>
+                            <b>{b.name}</b> <span className="small muted">· {whoLabel(c, lang)}</span>
