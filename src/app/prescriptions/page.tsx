@@ -611,3 +611,9 @@ function PrescriptionsContent() {
                     <Link
                       key={m.id}
                       href={`/molecule/${m.id}`}
+                      className="chip"
+                      style={{ textDecoration: 'none' }}
+                    >
+                      {m.en}{' '}
+                      {m.aware && <span className={`aware ${m.aware}`}>{t('aware_' + m.aware)}</span>}
+                    </Link>
