@@ -505,3 +505,9 @@ function PrescriptionsContent() {
                     const b = brMap[c.brand];
                     if (!b) return null;
                     const m = molMap[b.mol];
+                    return (
+                      <div key={c.id} className={`course ${st.status === 'late' ? 'late' : ''}`}>
+                        <div>
+                          <b>{b.name}</b> <span className="small muted">{b.strength} · {whoLabel(c, lang)}</span>
+                          {m?.aware && (
+                            <span className={`aware ${m.aware}`} style={{ marginLeft: 6 }}>
