@@ -540,3 +540,9 @@ function PrescriptionsContent() {
                               if (window.confirm(t('ax_stop_q'))) {
                                 stopAbxCourse(c.id);
                                 toast(t('ax_stopped'));
+                              }
+                            }}
+                          >
+                            {t('ax_stop')}
+                          </button>
+                        </div>
