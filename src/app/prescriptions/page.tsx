@@ -570,3 +570,9 @@ function PrescriptionsContent() {
                           </div>
                           <div className="small">
                             <span
+                              className={`pill ${st.status === 'complete' ? 'mint' : 'red'}`}
+                            >
+                              {t('ax_' + st.status)}
+                            </span>{' '}
+                            {st.taken}/{st.expected} ({st.pct}%)
+                          </div>
