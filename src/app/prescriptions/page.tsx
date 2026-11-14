@@ -535,3 +535,8 @@ function PrescriptionsContent() {
                         <div className="row">
                           <button
                             type="button"
+                            className="btn danger sm"
+                            onClick={() => {
+                              if (window.confirm(t('ax_stop_q'))) {
+                                stopAbxCourse(c.id);
+                                toast(t('ax_stopped'));
