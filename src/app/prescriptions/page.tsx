@@ -594,3 +594,8 @@ function PrescriptionsContent() {
               <div className="card">
                 <h3 style={{ fontSize: '1.06rem', fontWeight: 800, marginBottom: 6 }}>
                   {t('ax_aware')}
+                </h3>
+                <p className="small muted" style={{ margin: '0 0 12px' }}>
+                  {t('ax_aware_lead')}
+                </p>
+                {(['access', 'watch', 'reserve'] as const).map(cat => (
