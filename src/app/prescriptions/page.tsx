@@ -653,3 +653,8 @@ function PrescriptionsContent() {
                 </p>
 
                 {ABX_QUIZ.map((item, qi) => (
+                  <div
+                    key={qi}
+                    style={{
+                      border: '1px solid var(--line)',
+                      borderRadius: 12,
