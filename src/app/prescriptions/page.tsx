@@ -629,3 +629,9 @@ function PrescriptionsContent() {
                   {t('ax_learn')}
                 </h3>
                 <ul style={{ paddingLeft: 18, margin: 0, display: 'grid', gap: 10 }}>
+                  {ABX_FACTS.map((f, idx) => (
+                    <li key={idx} className="small">
+                      <BilingualBlock text={f} />
+                    </li>
+                  ))}
+                </ul>
