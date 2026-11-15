@@ -664,3 +664,9 @@ function PrescriptionsContent() {
                   >
                     <div style={{ fontWeight: 700, marginBottom: 7 }}>
                       {qi + 1}. {lang === 'ur' ? item.q.ur : item.q.en}
+                    </div>
+                    {item.opts.map((opt, oi) => {
+                      const picked = quizAns[qi] === oi;
+                      const isRight = quizSubmitted && oi === item.a;
+                      const isWrong = quizSubmitted && picked && oi !== item.a;
+                      return (
