@@ -647,3 +647,9 @@ function PrescriptionsContent() {
                       {t('ax_best')}: {abxQuizBest}/{ABX_QUIZ.length}
                     </span>
                   )}
+                </div>
+                <p className="small muted" style={{ margin: '0 0 12px' }}>
+                  {t('ax_quiz_lead')}
+                </p>
+
+                {ABX_QUIZ.map((item, qi) => (
