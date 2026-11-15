@@ -658,3 +658,9 @@ function PrescriptionsContent() {
                     style={{
                       border: '1px solid var(--line)',
                       borderRadius: 12,
+                      padding: '11px 13px',
+                      marginBottom: 10,
+                    }}
+                  >
+                    <div style={{ fontWeight: 700, marginBottom: 7 }}>
+                      {qi + 1}. {lang === 'ur' ? item.q.ur : item.q.en}
