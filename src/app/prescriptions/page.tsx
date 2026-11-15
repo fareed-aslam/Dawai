@@ -641,3 +641,9 @@ function PrescriptionsContent() {
                 <div className="row" style={{ justifyContent: 'space-between', marginBottom: 6 }}>
                   <h3 style={{ fontSize: '1.06rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
                     <Award size={18} style={{ color: 'var(--mint)' }} /> {t('ax_quiz')}
+                  </h3>
+                  {abxQuizBest != null && (
+                    <span className="pill mint">
+                      {t('ax_best')}: {abxQuizBest}/{ABX_QUIZ.length}
+                    </span>
+                  )}
