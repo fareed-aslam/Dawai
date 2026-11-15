@@ -617,3 +617,9 @@ function PrescriptionsContent() {
                       {m.en}{' '}
                       {m.aware && <span className={`aware ${m.aware}`}>{t('aware_' + m.aware)}</span>}
                     </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Right Column: Facts & Interactive Resistance Quiz */}
