@@ -623,3 +623,9 @@ function PrescriptionsContent() {
             </div>
 
             {/* Right Column: Facts & Interactive Resistance Quiz */}
+            <div>
+              <div className="card" style={{ marginBottom: 16 }}>
+                <h3 style={{ fontSize: '1.06rem', fontWeight: 800, marginBottom: 10 }}>
+                  {t('ax_learn')}
+                </h3>
+                <ul style={{ paddingLeft: 18, margin: 0, display: 'grid', gap: 10 }}>
