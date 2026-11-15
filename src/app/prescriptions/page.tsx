@@ -670,3 +670,9 @@ function PrescriptionsContent() {
                       const isRight = quizSubmitted && oi === item.a;
                       const isWrong = quizSubmitted && picked && oi !== item.a;
                       return (
+                        <label
+                          key={oi}
+                          style={{
+                            display: 'flex',
+                            gap: 9,
+                            alignItems: 'center',
