@@ -735,3 +735,9 @@ function PrescriptionsContent() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* New Prescription Digitiser Modal */}
+      {rxModalOpen && (
