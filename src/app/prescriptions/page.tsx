@@ -688,3 +688,9 @@ function PrescriptionsContent() {
                               : 'transparent',
                           }}
                         >
+                          <input
+                            type="radio"
+                            name={`q-${qi}`}
+                            checked={picked}
+                            disabled={quizSubmitted}
+                            onChange={() => setQuizAns(prev => ({ ...prev, [qi]: oi }))}
