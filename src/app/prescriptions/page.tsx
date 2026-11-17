@@ -706,3 +706,9 @@ function PrescriptionsContent() {
                 <div className="row">
                   {!quizSubmitted ? (
                     <button
+                      type="button"
+                      className="btn"
+                      onClick={() => {
+                        const score = ABX_QUIZ.reduce(
+                          (s, item, qi) => s + (quizAns[qi] === item.a ? 1 : 0),
+                          0
