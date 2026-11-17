@@ -753,3 +753,9 @@ function PrescriptionsContent() {
                 position: 'sticky',
                 top: 0,
                 background: '#fff',
+                zIndex: 1,
+              }}
+            >
+              <h2 style={{ fontSize: '1.2rem', fontWeight: 800 }}>{t('rx_new')}</h2>
+              <button
+                className="btn ghost sm"
