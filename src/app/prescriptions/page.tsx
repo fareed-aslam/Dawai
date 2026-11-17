@@ -759,3 +759,9 @@ function PrescriptionsContent() {
               <h2 style={{ fontSize: '1.2rem', fontWeight: 800 }}>{t('rx_new')}</h2>
               <button
                 className="btn ghost sm"
+                style={{ marginLeft: 'auto', padding: 6 }}
+                onClick={() => setRxModalOpen(false)}
+              >
+                <X size={18} />
+              </button>
+            </div>
