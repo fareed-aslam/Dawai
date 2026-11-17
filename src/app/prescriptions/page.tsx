@@ -712,3 +712,8 @@ function PrescriptionsContent() {
                         const score = ABX_QUIZ.reduce(
                           (s, item, qi) => s + (quizAns[qi] === item.a ? 1 : 0),
                           0
+                        );
+                        setAbxQuizBest(score);
+                        setQuizSubmitted(true);
+                        toast(`${t('ax_score')}: ${score}/${ABX_QUIZ.length}`, 'ok');
+                      }}
