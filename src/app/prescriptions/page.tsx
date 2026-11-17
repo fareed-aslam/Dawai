@@ -694,3 +694,9 @@ function PrescriptionsContent() {
                             checked={picked}
                             disabled={quizSubmitted}
                             onChange={() => setQuizAns(prev => ({ ...prev, [qi]: oi }))}
+                            style={{ width: 17, height: 17, accentColor: 'var(--mint)' }}
+                          />
+                          <span className="small">{lang === 'ur' ? opt.ur : opt.en}</span>
+                        </label>
+                      );
+                    })}
