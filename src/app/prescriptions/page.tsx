@@ -676,3 +676,9 @@ function PrescriptionsContent() {
                             display: 'flex',
                             gap: 9,
                             alignItems: 'center',
+                            padding: '6px 10px',
+                            borderRadius: 9,
+                            marginBottom: 5,
+                            cursor: 'pointer',
+                            border: '1px solid var(--tint-2)',
+                            background: isRight
