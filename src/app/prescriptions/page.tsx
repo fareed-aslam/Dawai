@@ -741,3 +741,9 @@ function PrescriptionsContent() {
 
       {/* New Prescription Digitiser Modal */}
       {rxModalOpen && (
+        <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setRxModalOpen(false)}>
+          <div className="modal-box wide" role="dialog" aria-modal="true">
+            <div
+              style={{
+                padding: '16px 22px 12px',
+                borderBottom: '1px solid var(--line)',
