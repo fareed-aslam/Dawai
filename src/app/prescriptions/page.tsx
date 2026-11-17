@@ -700,3 +700,9 @@ function PrescriptionsContent() {
                         </label>
                       );
                     })}
+                  </div>
+                ))}
+
+                <div className="row">
+                  {!quizSubmitted ? (
+                    <button
