@@ -729,3 +729,9 @@ function PrescriptionsContent() {
                         setQuizSubmitted(false);
                       }}
                     >
+                      {t('ax_retake')}
+                    </button>
+                  )}
+                </div>
+              </div>
+            </div>
