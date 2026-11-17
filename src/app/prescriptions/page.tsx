@@ -717,3 +717,9 @@ function PrescriptionsContent() {
                         setQuizSubmitted(true);
                         toast(`${t('ax_score')}: ${score}/${ABX_QUIZ.length}`, 'ok');
                       }}
+                    >
+                      <Check size={16} /> {t('ax_submit')}
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
