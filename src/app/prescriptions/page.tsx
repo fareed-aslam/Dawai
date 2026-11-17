@@ -723,3 +723,9 @@ function PrescriptionsContent() {
                   ) : (
                     <button
                       type="button"
+                      className="btn ghost"
+                      onClick={() => {
+                        setQuizAns({});
+                        setQuizSubmitted(false);
+                      }}
+                    >
