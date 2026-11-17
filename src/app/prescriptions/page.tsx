@@ -682,3 +682,9 @@ function PrescriptionsContent() {
                             cursor: 'pointer',
                             border: '1px solid var(--tint-2)',
                             background: isRight
+                              ? 'var(--mint-soft)'
+                              : isWrong
+                              ? 'var(--red-soft)'
+                              : 'transparent',
+                          }}
+                        >
