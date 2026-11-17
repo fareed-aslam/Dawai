@@ -747,3 +747,9 @@ function PrescriptionsContent() {
               style={{
                 padding: '16px 22px 12px',
                 borderBottom: '1px solid var(--line)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: 10,
+                position: 'sticky',
+                top: 0,
+                background: '#fff',
