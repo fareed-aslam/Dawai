@@ -806,3 +806,9 @@ function PrescriptionsContent() {
                   placeholder={t('rx_find')}
                 />
                 {brandHits.length > 0 && (
+                  <div className="suggest" style={{ top: '100%', marginTop: 4 }}>
+                    {brandHits.map(b => (
+                      <button
+                        key={b.id}
+                        type="button"
+                        className="it"
