@@ -836,3 +836,8 @@ function PrescriptionsContent() {
                     if (!c) return null;
                     return (
                       <div
+                        key={idx}
+                        style={{
+                          border: '1px solid var(--line)',
+                          borderRadius: 12,
+                          padding: '10px 12px',
