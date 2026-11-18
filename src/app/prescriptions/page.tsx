@@ -971,3 +971,9 @@ function PrescriptionsContent() {
                   <div className="small muted" style={{ textAlign: 'right' }}>
                     {printRx.doctor || '—'}
                     <br />
+                    {printRx.date}
+                  </div>
+                </div>
+                <table style={{ marginTop: 12 }}>
+                  <thead>
+                    <tr>
