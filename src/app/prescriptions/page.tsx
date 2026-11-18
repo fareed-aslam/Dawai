@@ -859,3 +859,9 @@ function PrescriptionsContent() {
                         <div className="cols3">
                           <div>
                             <label className="f" style={{ marginTop: 0 }}>{t('rx_dose')}</label>
+                            <input
+                              type="number"
+                              min={1}
+                              value={it.dose}
+                              onChange={e =>
+                                setRxItems(prev =>
