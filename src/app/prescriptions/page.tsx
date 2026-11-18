@@ -788,3 +788,9 @@ function PrescriptionsContent() {
                   <label className="f">{t('rx_doctor')}</label>
                   <input value={rxDoctor} onChange={e => setRxDoctor(e.target.value)} placeholder="Dr. …" />
                 </div>
+                <div>
+                  <label className="f">{t('rx_date')}</label>
+                  <input type="date" value={rxDate} onChange={e => setRxDate(e.target.value)} />
+                </div>
+              </div>
+
