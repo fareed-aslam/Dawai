@@ -830,3 +830,9 @@ function PrescriptionsContent() {
               </div>
 
               {rxItems.length > 0 && (
+                <div style={{ marginTop: 14, display: 'grid', gap: 10 }}>
+                  {rxItems.map((it, idx) => {
+                    const c = rxCalc(it, brMap, brands);
+                    if (!c) return null;
+                    return (
+                      <div
