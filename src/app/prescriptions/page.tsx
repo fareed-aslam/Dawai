@@ -912,3 +912,9 @@ function PrescriptionsContent() {
                           {t('rx_total')}: <b>{c.totalUnits}</b> · {t('rx_packs')}: <b>{c.packs}</b> ·{' '}
                           {rs(c.cost)} (cheapest {c.cheap.name}: <b>{rs(c.cheapCost)}</b>)
                         </div>
+                      </div>
+                    );
+                  })}
+
+                  <div className="callout mint small">
+                    {t('rx_cost')}: <b>{rs(draftTotals.cost)}</b> · {t('rx_cost_cheap')}:{' '}
