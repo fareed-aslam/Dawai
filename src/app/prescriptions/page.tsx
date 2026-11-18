@@ -853,3 +853,9 @@ function PrescriptionsContent() {
                             className="btn ghost sm"
                             onClick={() => setRxItems(prev => prev.filter((_, j) => j !== idx))}
                           >
+                            <Trash2 size={14} />
+                          </button>
+                        </div>
+                        <div className="cols3">
+                          <div>
+                            <label className="f" style={{ marginTop: 0 }}>{t('rx_dose')}</label>
