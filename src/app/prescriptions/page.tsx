@@ -918,3 +918,9 @@ function PrescriptionsContent() {
 
                   <div className="callout mint small">
                     {t('rx_cost')}: <b>{rs(draftTotals.cost)}</b> · {t('rx_cost_cheap')}:{' '}
+                    <b>{rs(draftTotals.cheap)}</b>
+                    {draftTotals.saving > 0 && ` (save ${rs(draftTotals.saving)})`}
+                  </div>
+                </div>
+              )}
+
