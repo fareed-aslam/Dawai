@@ -847,3 +847,9 @@ function PrescriptionsContent() {
                         <div className="row" style={{ justifyContent: 'space-between', marginBottom: 6 }}>
                           <b>
                             {c.b.name} {c.b.strength} ({c.b.packLabel})
+                          </b>
+                          <button
+                            type="button"
+                            className="btn ghost sm"
+                            onClick={() => setRxItems(prev => prev.filter((_, j) => j !== idx))}
+                          >
