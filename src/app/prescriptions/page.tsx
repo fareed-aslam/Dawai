@@ -841,3 +841,9 @@ function PrescriptionsContent() {
                           border: '1px solid var(--line)',
                           borderRadius: 12,
                           padding: '10px 12px',
+                          background: 'var(--tint)',
+                        }}
+                      >
+                        <div className="row" style={{ justifyContent: 'space-between', marginBottom: 6 }}>
+                          <b>
+                            {c.b.name} {c.b.strength} ({c.b.packLabel})
