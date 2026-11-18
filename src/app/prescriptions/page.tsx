@@ -948,3 +948,9 @@ function PrescriptionsContent() {
                 borderBottom: '1px solid var(--line)',
                 display: 'flex',
                 alignItems: 'center',
+                gap: 10,
+              }}
+            >
+              <h2 style={{ fontSize: '1.15rem', fontWeight: 800 }}>{t('rx_sheet')}</h2>
+              <button
+                className="btn ghost sm"
