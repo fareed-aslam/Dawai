@@ -895,3 +895,8 @@ function PrescriptionsContent() {
                             <label className="f" style={{ marginTop: 0 }}>{t('rx_days')}</label>
                             <input
                               type="number"
+                              min={1}
+                              max={180}
+                              value={it.days}
+                              onChange={e =>
+                                setRxItems(prev =>
