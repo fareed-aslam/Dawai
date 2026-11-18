@@ -889,3 +889,9 @@ function PrescriptionsContent() {
                                   {t('freq_' + f)} ({f}×)
                                 </option>
                               ))}
+                            </select>
+                          </div>
+                          <div>
+                            <label className="f" style={{ marginTop: 0 }}>{t('rx_days')}</label>
+                            <input
+                              type="number"
