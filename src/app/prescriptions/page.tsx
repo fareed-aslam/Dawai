@@ -930,3 +930,9 @@ function PrescriptionsContent() {
                 </button>
                 <button type="button" className="btn ghost" onClick={() => setRxModalOpen(false)}>
                   {t('cancel')}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
