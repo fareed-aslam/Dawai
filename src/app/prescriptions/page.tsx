@@ -877,3 +877,9 @@ function PrescriptionsContent() {
                             <select
                               value={it.freq}
                               onChange={e =>
+                                setRxItems(prev =>
+                                  prev.map((x, j) =>
+                                    j === idx ? { ...x, freq: Number(e.target.value) } : x
+                                  )
+                                )
+                              }
