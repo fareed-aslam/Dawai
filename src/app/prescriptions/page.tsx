@@ -794,3 +794,9 @@ function PrescriptionsContent() {
                 </div>
               </div>
 
+              <label className="f">{t('rx_dx')}</label>
+              <input value={rxDx} onChange={e => setRxDx(e.target.value)} placeholder="e.g. Throat infection, fever…" />
+
+              <label className="f">{t('rx_add_item')}</label>
+              <div style={{ position: 'relative' }}>
+                <input
