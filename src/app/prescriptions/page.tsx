@@ -965,3 +965,9 @@ function PrescriptionsContent() {
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid var(--line)', paddingBottom: 10 }}>
                   <div>
                     <div className="eyebrow">Dawai · {t('rx_sheet')}</div>
+                    <h2 style={{ fontSize: '1.35rem', marginTop: 2 }}>{whoLabel(printRx, lang)}</h2>
+                    <div className="small muted">{printRx.dx || '—'}</div>
+                  </div>
+                  <div className="small muted" style={{ textAlign: 'right' }}>
+                    {printRx.doctor || '—'}
+                    <br />
