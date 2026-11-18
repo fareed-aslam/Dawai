@@ -777,3 +777,8 @@ function PrescriptionsContent() {
                       </option>
                     ))}
                   </select>
+                </div>
+                {rxWho === 'other' && (
+                  <div>
+                    <label className="f">{t('a_name')}</label>
+                    <input value={rxName} onChange={e => setRxName(e.target.value)} />
