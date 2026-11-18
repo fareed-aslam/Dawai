@@ -865,3 +865,9 @@ function PrescriptionsContent() {
                               value={it.dose}
                               onChange={e =>
                                 setRxItems(prev =>
+                                  prev.map((x, j) =>
+                                    j === idx ? { ...x, dose: Math.max(1, Number(e.target.value)) } : x
+                                  )
+                                )
+                              }
+                            />
