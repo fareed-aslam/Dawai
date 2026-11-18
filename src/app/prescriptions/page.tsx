@@ -924,3 +924,9 @@ function PrescriptionsContent() {
                 </div>
               )}
 
+              <div className="row" style={{ marginTop: 18 }}>
+                <button type="button" className="btn" onClick={handleSaveRx}>
+                  <Check size={16} /> {t('save')}
+                </button>
+                <button type="button" className="btn ghost" onClick={() => setRxModalOpen(false)}>
+                  {t('cancel')}
