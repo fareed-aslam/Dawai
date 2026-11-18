@@ -936,3 +936,9 @@ function PrescriptionsContent() {
           </div>
         </div>
       )}
+
+      {/* Printable Prescription Sheet Modal */}
+      {printRx && (
+        <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setPrintRx(null)}>
+          <div className="modal-box" role="dialog" aria-modal="true">
+            <div
