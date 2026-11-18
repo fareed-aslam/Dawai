@@ -900,3 +900,9 @@ function PrescriptionsContent() {
                               value={it.days}
                               onChange={e =>
                                 setRxItems(prev =>
+                                  prev.map((x, j) =>
+                                    j === idx ? { ...x, days: Math.max(1, Number(e.target.value)) } : x
+                                  )
+                                )
+                              }
+                            />
