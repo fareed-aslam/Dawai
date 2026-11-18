@@ -812,3 +812,9 @@ function PrescriptionsContent() {
                         key={b.id}
                         type="button"
                         className="it"
+                        onClick={() => addLineBrand(b.id)}
+                      >
+                        <span className="k brand">brand</span>
+                        <div>
+                          <b>
+                            {b.name} {b.strength}
