@@ -800,3 +800,9 @@ function PrescriptionsContent() {
               <label className="f">{t('rx_add_item')}</label>
               <div style={{ position: 'relative' }}>
                 <input
+                  type="search"
+                  value={brandQuery}
+                  onChange={e => setBrandQuery(e.target.value)}
+                  placeholder={t('rx_find')}
+                />
+                {brandHits.length > 0 && (
