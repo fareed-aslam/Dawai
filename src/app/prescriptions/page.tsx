@@ -883,3 +883,9 @@ function PrescriptionsContent() {
                                   )
                                 )
                               }
+                            >
+                              {[1, 2, 3, 4].map(f => (
+                                <option key={f} value={f}>
+                                  {t('freq_' + f)} ({f}×)
+                                </option>
+                              ))}
