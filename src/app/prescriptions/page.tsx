@@ -906,3 +906,9 @@ function PrescriptionsContent() {
                                 )
                               }
                             />
+                          </div>
+                        </div>
+                        <div className="small muted" style={{ marginTop: 6 }}>
+                          {t('rx_total')}: <b>{c.totalUnits}</b> · {t('rx_packs')}: <b>{c.packs}</b> ·{' '}
+                          {rs(c.cost)} (cheapest {c.cheap.name}: <b>{rs(c.cheapCost)}</b>)
+                        </div>
