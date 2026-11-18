@@ -771,3 +771,9 @@ function PrescriptionsContent() {
                 <div>
                   <label className="f">{t('rx_for')}</label>
                   <select value={rxWho} onChange={e => setRxWho(e.target.value as WhoKey)}>
+                    {WHO_LIST.map(w => (
+                      <option key={w} value={w}>
+                        {t('who_' + w)}
+                      </option>
+                    ))}
+                  </select>
