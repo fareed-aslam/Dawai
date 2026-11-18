@@ -954,3 +954,8 @@ function PrescriptionsContent() {
               <h2 style={{ fontSize: '1.15rem', fontWeight: 800 }}>{t('rx_sheet')}</h2>
               <button
                 className="btn ghost sm"
+                style={{ marginLeft: 'auto', padding: 6 }}
+                onClick={() => setPrintRx(null)}
+              >
+                <X size={18} />
+              </button>
