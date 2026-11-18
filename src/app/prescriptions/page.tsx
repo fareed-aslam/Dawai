@@ -824,3 +824,9 @@ function PrescriptionsContent() {
                           </span>
                         </div>
                       </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {rxItems.length > 0 && (
