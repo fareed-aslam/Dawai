@@ -959,3 +959,9 @@ function PrescriptionsContent() {
               >
                 <X size={18} />
               </button>
+            </div>
+            <div style={{ padding: '18px 22px 24px' }}>
+              <div className="pcard">
+                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid var(--line)', paddingBottom: 10 }}>
+                  <div>
+                    <div className="eyebrow">Dawai · {t('rx_sheet')}</div>
