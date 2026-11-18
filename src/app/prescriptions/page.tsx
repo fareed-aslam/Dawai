@@ -871,3 +871,9 @@ function PrescriptionsContent() {
                                 )
                               }
                             />
+                          </div>
+                          <div>
+                            <label className="f" style={{ marginTop: 0 }}>{t('rx_freq')}</label>
+                            <select
+                              value={it.freq}
+                              onChange={e =>
