@@ -818,3 +818,9 @@ function PrescriptionsContent() {
                         <div>
                           <b>
                             {b.name} {b.strength}
+                          </b>
+                          <span className="small muted" style={{ display: 'block' }}>
+                            {molMap[b.mol]?.en} · {b.packLabel} · {rs(b.mrp)}
+                          </span>
+                        </div>
+                      </button>
