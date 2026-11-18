@@ -765,3 +765,9 @@ function PrescriptionsContent() {
                 <X size={18} />
               </button>
             </div>
+
+            <div style={{ padding: '16px 22px 24px' }}>
+              <div className="cols">
+                <div>
+                  <label className="f">{t('rx_for')}</label>
+                  <select value={rxWho} onChange={e => setRxWho(e.target.value as WhoKey)}>
