@@ -977,3 +977,9 @@ function PrescriptionsContent() {
                 <table style={{ marginTop: 12 }}>
                   <thead>
                     <tr>
+                      <th>{t('col_brand')}</th>
+                      <th>{t('rx_instr')}</th>
+                      <th>{t('rx_course')}</th>
+                      <th>{t('rx_packs')}</th>
+                    </tr>
+                  </thead>
