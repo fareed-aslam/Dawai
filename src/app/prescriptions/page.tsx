@@ -983,3 +983,9 @@ function PrescriptionsContent() {
                       <th>{t('rx_packs')}</th>
                     </tr>
                   </thead>
+                  <tbody>
+                    {printRx.items.map((it, i) => {
+                      const c = rxCalc(it, brMap, brands);
+                      if (!c) return null;
+                      return (
+                        <tr key={i}>
