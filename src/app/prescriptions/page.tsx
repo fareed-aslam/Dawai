@@ -1042,3 +1042,9 @@ function PrescriptionsContent() {
                 className="btn ghost sm"
                 style={{ marginLeft: 'auto', padding: 6 }}
                 onClick={() => setAbxModalOpen(false)}
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <div style={{ padding: '16px 22px 24px' }}>
+              <label className="f">{t('ax_brand')}</label>
