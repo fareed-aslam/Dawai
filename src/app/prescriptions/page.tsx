@@ -1083,3 +1083,9 @@ function PrescriptionsContent() {
                     min={1}
                     max={30}
                     value={abxDays}
+                    onChange={e => setAbxDays(Math.max(1, Number(e.target.value)))}
+                  />
+                </div>
+                <div>
+                  <label className="f">{t('ax_perday_lbl')}</label>
+                  <input
