@@ -8,3 +8,8 @@ import {
   CheckCircle2,
   Download,
   Flame,
+  Pill,
+  Plus,
+  Sparkles,
+  Wifi,
+} from 'lucide-react';
