@@ -1119,3 +1119,9 @@ function PrescriptionsContent() {
                 </button>
                 <button type="button" className="btn ghost" onClick={() => setAbxModalOpen(false)}>
                   {t('cancel')}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
