@@ -1125,3 +1125,9 @@ function PrescriptionsContent() {
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+export default function PrescriptionsPage() {
+  return (
