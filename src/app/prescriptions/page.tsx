@@ -1024,3 +1024,9 @@ function PrescriptionsContent() {
         </div>
       )}
 
+      {/* Start Antibiotic Course Modal */}
+      {abxModalOpen && (
+        <div className="modal-scrim" onClick={e => e.target === e.currentTarget && setAbxModalOpen(false)}>
+          <div className="modal-box" role="dialog" aria-modal="true">
+            <div
+              style={{
