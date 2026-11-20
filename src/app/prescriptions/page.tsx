@@ -1054,3 +1054,9 @@ function PrescriptionsContent() {
                     {b.name} {b.strength} · {molMap[b.mol]?.en}
                   </option>
                 ))}
+              </select>
+
+              <div className="cols">
+                <div>
+                  <label className="f">{t('ax_who')}</label>
+                  <select value={abxWho} onChange={e => setAbxWho(e.target.value as WhoKey)}>
