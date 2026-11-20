@@ -1107,3 +1107,9 @@ function PrescriptionsContent() {
                     addAbxCourse({
                       brand: abxBrand,
                       who: abxWho,
+                      name: abxWho === 'other' ? abxName.trim() : '',
+                      days: abxDays,
+                      perDay: abxPerDay,
+                    });
+                    toast(t('ax_started_ok'), 'ok');
+                    setAbxModalOpen(false);
