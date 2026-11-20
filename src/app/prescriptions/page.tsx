@@ -1131,3 +1131,8 @@ function PrescriptionsContent() {
 
 export default function PrescriptionsPage() {
   return (
+    <Suspense fallback={<div className="empty">Loading prescriptions…</div>}>
+      <PrescriptionsContent />
+    </Suspense>
+  );
+}
