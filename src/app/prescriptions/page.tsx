@@ -1030,3 +1030,9 @@ function PrescriptionsContent() {
           <div className="modal-box" role="dialog" aria-modal="true">
             <div
               style={{
+                padding: '16px 22px 12px',
+                borderBottom: '1px solid var(--line)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: 10,
+              }}
