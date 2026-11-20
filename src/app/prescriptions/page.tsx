@@ -989,3 +989,9 @@ function PrescriptionsContent() {
                       if (!c) return null;
                       return (
                         <tr key={i}>
+                          <td>
+                            <b>{c.b.name}</b> {c.b.strength}
+                            <div className="small muted">{molMap[c.b.mol]?.en}</div>
+                          </td>
+                          <td>
+                            {it.dose} × {it.freq}/day
