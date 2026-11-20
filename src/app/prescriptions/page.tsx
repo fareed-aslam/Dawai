@@ -1072,3 +1072,8 @@ function PrescriptionsContent() {
                     <label className="f">{t('a_name')}</label>
                     <input value={abxName} onChange={e => setAbxName(e.target.value)} />
                   </div>
+                )}
+              </div>
+
+              <div className="cols">
+                <div>
