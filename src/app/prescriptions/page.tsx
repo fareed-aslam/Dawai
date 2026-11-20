@@ -995,3 +995,9 @@ function PrescriptionsContent() {
                           </td>
                           <td>
                             {it.dose} × {it.freq}/day
+                          </td>
+                          <td>
+                            {it.days}d ({it.start} → {c.end})
+                          </td>
+                          <td>
+                            {c.packs} ({rs(c.cost)})
