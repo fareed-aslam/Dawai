@@ -1048,3 +1048,9 @@ function PrescriptionsContent() {
             </div>
             <div style={{ padding: '16px 22px 24px' }}>
               <label className="f">{t('ax_brand')}</label>
+              <select value={abxBrand} onChange={e => setAbxBrand(e.target.value)}>
+                {abxBrands.map(b => (
+                  <option key={b.id} value={b.id}>
+                    {b.name} {b.strength} · {molMap[b.mol]?.en}
+                  </option>
+                ))}
