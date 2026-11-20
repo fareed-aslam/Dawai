@@ -1101,3 +1101,9 @@ function PrescriptionsContent() {
               <div className="row" style={{ marginTop: 18 }}>
                 <button
                   type="button"
+                  className="btn"
+                  onClick={() => {
+                    if (!abxBrand) return;
+                    addAbxCourse({
+                      brand: abxBrand,
+                      who: abxWho,
