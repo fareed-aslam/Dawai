@@ -1113,3 +1113,9 @@ function PrescriptionsContent() {
                     });
                     toast(t('ax_started_ok'), 'ok');
                     setAbxModalOpen(false);
+                  }}
+                >
+                  <Check size={16} /> {t('save')}
+                </button>
+                <button type="button" className="btn ghost" onClick={() => setAbxModalOpen(false)}>
+                  {t('cancel')}
