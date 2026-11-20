@@ -1007,3 +1007,9 @@ function PrescriptionsContent() {
                     })}
                   </tbody>
                 </table>
+                <div style={{ fontSize: '0.75rem', color: 'var(--muted)', marginTop: 14, borderTop: '1px dashed var(--line)', paddingTop: 8 }}>
+                  {t('rx_sheet_foot')}
+                </div>
+              </div>
+              <div className="row noprint" style={{ marginTop: 14 }}>
+                <button type="button" className="btn" onClick={() => window.print()}>
