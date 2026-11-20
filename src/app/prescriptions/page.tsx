@@ -1001,3 +1001,9 @@ function PrescriptionsContent() {
                           </td>
                           <td>
                             {c.packs} ({rs(c.cost)})
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
