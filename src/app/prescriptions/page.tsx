@@ -1095,3 +1095,9 @@ function PrescriptionsContent() {
                     value={abxPerDay}
                     onChange={e => setAbxPerDay(Math.min(4, Math.max(1, Number(e.target.value))))}
                   />
+                </div>
+              </div>
+
+              <div className="row" style={{ marginTop: 18 }}>
+                <button
+                  type="button"
