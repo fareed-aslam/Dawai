@@ -1036,3 +1036,9 @@ function PrescriptionsContent() {
                 alignItems: 'center',
                 gap: 10,
               }}
+            >
+              <h2 style={{ fontSize: '1.18rem', fontWeight: 800 }}>{t('ax_new')}</h2>
+              <button
+                className="btn ghost sm"
+                style={{ marginLeft: 'auto', padding: 6 }}
+                onClick={() => setAbxModalOpen(false)}
