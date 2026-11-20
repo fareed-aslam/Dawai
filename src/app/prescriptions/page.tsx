@@ -1077,3 +1077,9 @@ function PrescriptionsContent() {
 
               <div className="cols">
                 <div>
+                  <label className="f">{t('ax_days_lbl')}</label>
+                  <input
+                    type="number"
+                    min={1}
+                    max={30}
+                    value={abxDays}
