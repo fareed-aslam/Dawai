@@ -13,3 +13,8 @@ import {
   Sparkles,
   Wifi,
 } from 'lucide-react';
+import { useDawai } from '@/context/DawaiContext';
+import {
+  adherenceOn,
+  adherenceStreak,
+  courseActive,
