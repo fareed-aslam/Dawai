@@ -1018,3 +1018,9 @@ function PrescriptionsContent() {
                 <button type="button" className="btn ghost" onClick={() => setPrintRx(null)}>
                   {t('close')}
                 </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
