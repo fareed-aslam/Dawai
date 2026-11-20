@@ -1013,3 +1013,8 @@ function PrescriptionsContent() {
               </div>
               <div className="row noprint" style={{ marginTop: 14 }}>
                 <button type="button" className="btn" onClick={() => window.print()}>
+                  <Printer size={16} /> {t('print')}
+                </button>
+                <button type="button" className="btn ghost" onClick={() => setPrintRx(null)}>
+                  {t('close')}
+                </button>
