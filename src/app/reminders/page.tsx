@@ -29,3 +29,8 @@ const TIME_PRESETS = ['08:00', '14:00', '20:00', '22:00'];
 export default function RemindersPage() {
   const {
     cabinet,
+    updateCabinetItem,
+    taken,
+    toggleTaken,
+    brMap,
+    loadDemo,
