@@ -34,3 +34,8 @@ export default function RemindersPage() {
     toggleTaken,
     brMap,
     loadDemo,
+    lang,
+    t,
+    toast,
+    swActive,
+    canInstallPwa,
