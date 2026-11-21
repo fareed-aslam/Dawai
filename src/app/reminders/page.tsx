@@ -24,3 +24,8 @@ import {
 } from '@/lib/domain';
 import { daysAgo, dkey, todayDate } from '@/lib/utils';
 
+const TIME_PRESETS = ['08:00', '14:00', '20:00', '22:00'];
+
+export default function RemindersPage() {
+  const {
+    cabinet,
