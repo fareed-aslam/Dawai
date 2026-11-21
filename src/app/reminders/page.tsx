@@ -39,3 +39,9 @@ export default function RemindersPage() {
     toast,
     swActive,
     canInstallPwa,
+    installPwa,
+    scheduleBackgroundNotifs,
+  } = useDawai();
+
+  const [perm, setPerm] = useState<string>(() =>
+    typeof window !== 'undefined' && 'Notification' in window ? Notification.permission : 'unsupported'
