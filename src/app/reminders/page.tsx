@@ -102,3 +102,9 @@ export default function RemindersPage() {
         title: 'Dawai · Test reminder',
         body: t('r_notif_body') + ' (delivered via Service Worker)',
       });
+    } else {
+      new Notification('Dawai · Test reminder', { body: t('r_notif_body'), icon: '/icon.svg' });
+    }
+    toast('Test notification dispatched', 'ok');
+  };
+
