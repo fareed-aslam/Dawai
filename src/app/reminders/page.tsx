@@ -55,3 +55,8 @@ export default function RemindersPage() {
 
   // 7-day SVG chart points
   const chartPts = useMemo(() => {
+    const W = 420;
+    const H = 130;
+    const P = { l: 30, r: 16, t: 18, b: 24 };
+    const ih = H - P.t - P.b;
+    const days = Array.from({ length: 7 }, (_, i) => daysAgo(6 - i));
