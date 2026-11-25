@@ -66,3 +66,8 @@ export default function RemindersPage() {
       P,
       ih,
       pts: days.map((d, i) => {
+        const ds = dkey(d);
+        const a = adherenceOn(ds, cabinet, taken, brMap) ?? 0;
+        return {
+          d,
+          a,
