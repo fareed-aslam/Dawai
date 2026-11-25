@@ -45,3 +45,8 @@ export default function RemindersPage() {
 
   const [perm, setPerm] = useState<string>(() =>
     typeof window !== 'undefined' && 'Notification' in window ? Notification.permission : 'unsupported'
+  );
+  const [customTimes, setCustomTimes] = useState<Record<string, string>>({});
+
+  const todayStr = dkey(todayDate());
+  const todayList = useMemo(() => scheduledOn(todayStr, cabinet, brMap), [todayStr, cabinet, brMap]);
