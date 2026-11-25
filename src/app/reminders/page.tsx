@@ -97,3 +97,8 @@ export default function RemindersPage() {
   const testNotif = () => {
     if (perm !== 'granted') return;
     if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
+      navigator.serviceWorker.controller.postMessage({
+        type: 'TEST_NOTIFICATION',
+        title: 'Dawai · Test reminder',
+        body: t('r_notif_body') + ' (delivered via Service Worker)',
+      });
