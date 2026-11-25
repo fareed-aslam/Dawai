@@ -92,3 +92,8 @@ export default function RemindersPage() {
     } else if (res === 'denied') {
       toast(t('r_denied'), 'bad');
     }
+  };
+
+  const testNotif = () => {
+    if (perm !== 'granted') return;
+    if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
