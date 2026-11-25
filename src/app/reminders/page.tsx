@@ -87,3 +87,8 @@ export default function RemindersPage() {
     const res = await Notification.requestPermission();
     setPerm(res);
     if (res === 'granted') {
+      scheduleBackgroundNotifs();
+      toast('Background notifications enabled!', 'ok');
+    } else if (res === 'denied') {
+      toast(t('r_denied'), 'bad');
+    }
