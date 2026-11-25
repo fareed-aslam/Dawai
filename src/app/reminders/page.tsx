@@ -50,3 +50,8 @@ export default function RemindersPage() {
 
   const todayStr = dkey(todayDate());
   const todayList = useMemo(() => scheduledOn(todayStr, cabinet, brMap), [todayStr, cabinet, brMap]);
+  const todayTaken = useMemo(() => new Set(taken[todayStr] || []), [taken, todayStr]);
+  const dayStreak = useMemo(() => adherenceStreak(cabinet, taken, brMap), [cabinet, taken, brMap]);
+
+  // 7-day SVG chart points
+  const chartPts = useMemo(() => {
