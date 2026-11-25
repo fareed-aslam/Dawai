@@ -71,3 +71,8 @@ export default function RemindersPage() {
         return {
           d,
           a,
+          x: P.l + (i * (W - P.l - P.r)) / 6,
+          y: H - P.b - a * ih,
+          isT: ds === todayStr,
+        };
+      }),
