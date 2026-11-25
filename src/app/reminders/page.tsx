@@ -60,3 +60,9 @@ export default function RemindersPage() {
     const P = { l: 30, r: 16, t: 18, b: 24 };
     const ih = H - P.t - P.b;
     const days = Array.from({ length: 7 }, (_, i) => daysAgo(6 - i));
+    return {
+      W,
+      H,
+      P,
+      ih,
+      pts: days.map((d, i) => {
