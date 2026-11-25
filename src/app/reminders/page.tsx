@@ -81,3 +81,9 @@ export default function RemindersPage() {
 
   const enableNotifs = async () => {
     if (typeof window === 'undefined' || !('Notification' in window)) {
+      toast(t('r_notif_no'), 'bad');
+      return;
+    }
+    const res = await Notification.requestPermission();
+    setPerm(res);
+    if (res === 'granted') {
