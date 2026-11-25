@@ -76,3 +76,8 @@ export default function RemindersPage() {
           isT: ds === todayStr,
         };
       }),
+    };
+  }, [brMap, cabinet, taken, todayStr]);
+
+  const enableNotifs = async () => {
+    if (typeof window === 'undefined' || !('Notification' in window)) {
