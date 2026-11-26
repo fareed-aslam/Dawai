@@ -139,3 +139,8 @@ export default function RemindersPage() {
 
       {/* PWA & Background Service Worker Status */}
       <div className="callout mint small" style={{ marginBottom: 16, display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
+        <div className="row">
+          <Wifi size={16} style={{ color: 'var(--mint-deep)' }} />
+          <div>
+            <b>{t('pwa_title')}:</b> {swActive ? t('pwa_sw_active') : t('pwa_sw_inactive')}
+            {perm === 'granted' ? ` · ${t('r_notif_on')}` : ''}
