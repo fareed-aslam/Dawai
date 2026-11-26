@@ -129,3 +129,8 @@ export default function RemindersPage() {
             <button type="button" className="btn ghost" onClick={testNotif}>
               <BellRing size={16} /> {t('r_test')}
             </button>
+          ) : perm !== 'unsupported' ? (
+            <button type="button" className="btn" onClick={enableNotifs}>
+              <Bell size={16} /> {t('r_notif')}
+            </button>
+          ) : null}
