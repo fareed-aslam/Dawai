@@ -123,3 +123,9 @@ export default function RemindersPage() {
           {canInstallPwa && (
             <button type="button" className="btn" onClick={installPwa}>
               <Download size={16} /> {t('pwa_install')}
+            </button>
+          )}
+          {perm === 'granted' ? (
+            <button type="button" className="btn ghost" onClick={testNotif}>
+              <BellRing size={16} /> {t('r_test')}
+            </button>
