@@ -165,3 +165,9 @@ export default function RemindersPage() {
               <Pill size={16} /> {t('nav_search')}
             </Link>
           </div>
+        </div>
+      ) : (
+        <div className="two">
+          {/* Left: Today's Doses */}
+          <div className="card">
+            <div className="row" style={{ justifyContent: 'space-between', marginBottom: 12 }}>
