@@ -113,3 +113,8 @@ export default function RemindersPage() {
     .join(' ');
 
   return (
+    <div>
+      <div className="phead">
+        <div>
+          <h2>{t('r_title')}</h2>
+          <p>{t('r_lead')}</p>
