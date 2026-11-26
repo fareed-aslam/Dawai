@@ -155,3 +155,8 @@ export default function RemindersPage() {
 
       {cabinet.length === 0 ? (
         <div className="empty">
+          <Bell size={40} style={{ color: 'var(--mint)', margin: '0 auto 10px' }} />
+          <p style={{ margin: '0 0 14px' }}>{t('r_none_cab')}</p>
+          <div className="row" style={{ justifyContent: 'center' }}>
+            <button type="button" className="btn" onClick={loadDemo}>
+              <Sparkles size={16} /> {t('c_demo')}
