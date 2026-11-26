@@ -118,3 +118,8 @@ export default function RemindersPage() {
         <div>
           <h2>{t('r_title')}</h2>
           <p>{t('r_lead')}</p>
+        </div>
+        <div className="acts">
+          {canInstallPwa && (
+            <button type="button" className="btn" onClick={installPwa}>
+              <Download size={16} /> {t('pwa_install')}
