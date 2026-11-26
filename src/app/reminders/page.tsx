@@ -171,3 +171,8 @@ export default function RemindersPage() {
           {/* Left: Today's Doses */}
           <div className="card">
             <div className="row" style={{ justifyContent: 'space-between', marginBottom: 12 }}>
+              <h3 style={{ fontSize: '1.1rem', fontWeight: 800 }}>{t('r_today')}</h3>
+              <span className="pill mint">
+                {todayList.filter(x => todayTaken.has(doseKey(x.it, x.tm))).length} / {todayList.length}{' '}
+                {t('r_taken')}
+              </span>
