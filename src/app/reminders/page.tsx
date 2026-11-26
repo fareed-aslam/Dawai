@@ -108,3 +108,8 @@ export default function RemindersPage() {
     toast('Test notification dispatched', 'ok');
   };
 
+  const linePath = chartPts.pts
+    .map((p, i) => `${i ? 'L' : 'M'}${p.x.toFixed(1)} ${p.y.toFixed(1)}`)
+    .join(' ');
+
+  return (
