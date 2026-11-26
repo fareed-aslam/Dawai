@@ -134,3 +134,8 @@ export default function RemindersPage() {
               <Bell size={16} /> {t('r_notif')}
             </button>
           ) : null}
+        </div>
+      </div>
+
+      {/* PWA & Background Service Worker Status */}
+      <div className="callout mint small" style={{ marginBottom: 16, display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
