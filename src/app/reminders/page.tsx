@@ -150,3 +150,8 @@ export default function RemindersPage() {
           <button type="button" className="btn sm" onClick={installPwa}>
             <Download size={14} /> {t('pwa_install')}
           </button>
+        )}
+      </div>
+
+      {cabinet.length === 0 ? (
+        <div className="empty">
