@@ -144,3 +144,9 @@ export default function RemindersPage() {
           <div>
             <b>{t('pwa_title')}:</b> {swActive ? t('pwa_sw_active') : t('pwa_sw_inactive')}
             {perm === 'granted' ? ` · ${t('r_notif_on')}` : ''}
+          </div>
+        </div>
+        {canInstallPwa && (
+          <button type="button" className="btn sm" onClick={installPwa}>
+            <Download size={14} /> {t('pwa_install')}
+          </button>
