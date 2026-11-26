@@ -160,3 +160,8 @@ export default function RemindersPage() {
           <div className="row" style={{ justifyContent: 'center' }}>
             <button type="button" className="btn" onClick={loadDemo}>
               <Sparkles size={16} /> {t('c_demo')}
+            </button>
+            <Link href="/" className="btn ghost">
+              <Pill size={16} /> {t('nav_search')}
+            </Link>
+          </div>
