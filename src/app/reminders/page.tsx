@@ -176,3 +176,8 @@ export default function RemindersPage() {
                 {todayList.filter(x => todayTaken.has(doseKey(x.it, x.tm))).length} / {todayList.length}{' '}
                 {t('r_taken')}
               </span>
+            </div>
+
+            {todayList.length === 0 ? (
+              <div className="empty" style={{ padding: 24 }}>
+                {t('r_none')}
