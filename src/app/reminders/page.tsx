@@ -218,3 +218,8 @@ export default function RemindersPage() {
 
           {/* Right: Streak + 7-Day Chart + Dose Times */}
           <div style={{ display: 'grid', gap: 16 }}>
+            <div className="card">
+              <div className="row" style={{ justifyContent: 'space-between', marginBottom: 10 }}>
+                <div className="row">
+                  <Flame size={28} style={{ color: 'var(--coral)' }} />
+                  <div>
