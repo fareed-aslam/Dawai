@@ -191,3 +191,9 @@ export default function RemindersPage() {
                   const done = todayTaken.has(dk);
                   return (
                     <label key={dk} className={`dose ${done ? 'done' : ''}`} style={{ cursor: 'pointer' }}>
+                      <span style={{ fontWeight: 800, fontVariantNumeric: 'tabular-nums', width: 54, color: 'var(--mint-ink)' }}>
+                        {tm}
+                      </span>
+                      <div style={{ flex: 1 }}>
+                        <div className="nm" style={{ fontWeight: 700 }}>
+                          {b.name} {b.strength}
