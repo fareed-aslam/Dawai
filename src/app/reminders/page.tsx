@@ -239,3 +239,8 @@ export default function RemindersPage() {
                   {[0, 0.5, 1].map(g => {
                     const y = chartPts.H - chartPts.P.b - g * chartPts.ih;
                     return (
+                      <g key={g}>
+                        <line
+                          x1={chartPts.P.l}
+                          x2={chartPts.W - chartPts.P.r}
+                          y1={y}
