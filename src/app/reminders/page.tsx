@@ -186,3 +186,8 @@ export default function RemindersPage() {
               <div style={{ display: 'grid', gap: 8 }}>
                 {todayList.map(({ it, tm }) => {
                   const b = brMap[it.brand];
+                  if (!b) return null;
+                  const dk = doseKey(it, tm);
+                  const done = todayTaken.has(dk);
+                  return (
+                    <label key={dk} className={`dose ${done ? 'done' : ''}`} style={{ cursor: 'pointer' }}>
