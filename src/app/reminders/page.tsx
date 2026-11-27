@@ -254,3 +254,9 @@ export default function RemindersPage() {
                       </g>
                     );
                   })}
+                  <path
+                    d={`${linePath} L${chartPts.pts[6].x.toFixed(1)} ${chartPts.H - chartPts.P.b} L${chartPts.pts[0].x.toFixed(1)} ${chartPts.H - chartPts.P.b}Z`}
+                    fill="#0f9d8a"
+                    opacity="0.09"
+                  />
+                  <path
