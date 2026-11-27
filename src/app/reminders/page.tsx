@@ -323,3 +323,8 @@ export default function RemindersPage() {
                         </div>
                         <div className="row">
                           {allT.map(tm => (
+                            <button
+                              key={tm}
+                              type="button"
+                              className={`chip ${(it.times || []).includes(tm) ? 'on' : ''}`}
+                              style={{ padding: '4px 10px', minHeight: 32, fontSize: '0.8rem' }}
