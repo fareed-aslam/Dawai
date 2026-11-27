@@ -265,3 +265,8 @@ export default function RemindersPage() {
                     stroke="#0f9d8a"
                     strokeWidth="2.4"
                     strokeLinejoin="round"
+                    strokeLinecap="round"
+                  />
+                  {chartPts.pts.map((p, i) => (
+                    <g key={i}>
+                      <title>
