@@ -212,3 +212,9 @@ export default function RemindersPage() {
                     </label>
                   );
                 })}
+              </div>
+            )}
+          </div>
+
+          {/* Right: Streak + 7-Day Chart + Dose Times */}
+          <div style={{ display: 'grid', gap: 16 }}>
