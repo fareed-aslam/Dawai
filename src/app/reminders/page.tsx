@@ -291,3 +291,8 @@ export default function RemindersPage() {
                         y={chartPts.H - 5}
                         textAnchor="middle"
                         fontSize="11"
+                        fill={p.isT ? '#0e2b27' : '#5f7a75'}
+                        fontWeight={p.isT ? 800 : 500}
+                      >
+                        {p.d.toLocaleDateString('en-PK', { weekday: 'short' })}
+                      </text>
