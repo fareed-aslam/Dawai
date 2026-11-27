@@ -197,3 +197,8 @@ export default function RemindersPage() {
                       <div style={{ flex: 1 }}>
                         <div className="nm" style={{ fontWeight: 700 }}>
                           {b.name} {b.strength}
+                        </div>
+                        <div className="small muted">
+                          {whoLabel(it, lang)}
+                          {it.until && ` · ${t('r_course')} → ${it.until}`}
+                        </div>
