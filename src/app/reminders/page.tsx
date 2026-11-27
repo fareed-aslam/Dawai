@@ -228,3 +228,8 @@ export default function RemindersPage() {
                     </div>
                     <div className="small muted">{t('r_streak')}</div>
                   </div>
+                </div>
+                <span className="pill">
+                  <CheckCircle2 size={13} /> {t('r_week')}
+                </span>
+              </div>
