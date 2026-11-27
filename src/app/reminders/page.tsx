@@ -307,3 +307,8 @@ export default function RemindersPage() {
               <h3 style={{ fontSize: '1.05rem', fontWeight: 800, marginBottom: 10 }}>{t('r_times')}</h3>
               <div style={{ display: 'grid', gap: 12 }}>
                 {cabinet
+                  .filter(it => brMap[it.brand] && courseActive(it))
+                  .map(it => {
+                    const b = brMap[it.brand];
+                    const allT = [...new Set([...TIME_PRESETS, ...(it.times || [])])].sort();
+                    const toggleT = (tm: string) => {
