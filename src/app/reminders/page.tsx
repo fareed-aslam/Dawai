@@ -349,3 +349,8 @@ export default function RemindersPage() {
                                 setCustomTimes(prev => ({ ...prev, [it.id]: '' }));
                               }
                             }}
+                          >
+                            <Plus size={13} /> {t('r_add_time')}
+                          </button>
+                        </div>
+                      </div>
