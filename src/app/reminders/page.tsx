@@ -202,3 +202,8 @@ export default function RemindersPage() {
                           {whoLabel(it, lang)}
                           {it.until && ` · ${t('r_course')} → ${it.until}`}
                         </div>
+                      </div>
+                      <input
+                        type="checkbox"
+                        checked={done}
+                        onChange={() => toggleTaken(todayStr, dk)}
