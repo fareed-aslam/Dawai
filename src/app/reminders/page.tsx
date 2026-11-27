@@ -338,3 +338,9 @@ export default function RemindersPage() {
                             value={customTimes[it.id] || ''}
                             onChange={e => setCustomTimes(prev => ({ ...prev, [it.id]: e.target.value }))}
                             style={{ width: 118, minHeight: 32, padding: '4px 7px', fontSize: '0.82rem' }}
+                          />
+                          <button
+                            type="button"
+                            className="btn ghost sm"
+                            onClick={() => {
+                              const val = customTimes[it.id];
