@@ -270,3 +270,8 @@ export default function RemindersPage() {
                   {chartPts.pts.map((p, i) => (
                     <g key={i}>
                       <title>
+                        {p.d.toLocaleDateString('en-PK', { weekday: 'long', day: 'numeric', month: 'short' })}:{' '}
+                        {Math.round(p.a * 100)}%
+                      </title>
+                      <circle
+                        cx={p.x}
