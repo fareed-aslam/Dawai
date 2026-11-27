@@ -333,3 +333,8 @@ export default function RemindersPage() {
                               {tm}
                             </button>
                           ))}
+                          <input
+                            type="time"
+                            value={customTimes[it.id] || ''}
+                            onChange={e => setCustomTimes(prev => ({ ...prev, [it.id]: e.target.value }))}
+                            style={{ width: 118, minHeight: 32, padding: '4px 7px', fontSize: '0.82rem' }}
