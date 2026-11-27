@@ -275,3 +275,9 @@ export default function RemindersPage() {
                       </title>
                       <circle
                         cx={p.x}
+                        cy={p.y}
+                        r={p.isT ? 5.5 : 4}
+                        fill={p.isT ? '#0f9d8a' : '#fff'}
+                        stroke="#0f9d8a"
+                        strokeWidth="2"
+                      />
