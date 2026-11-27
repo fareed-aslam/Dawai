@@ -344,3 +344,8 @@ export default function RemindersPage() {
                             className="btn ghost sm"
                             onClick={() => {
                               const val = customTimes[it.id];
+                              if (val && !(it.times || []).includes(val)) {
+                                updateCabinetItem(it.id, { times: [...(it.times || []), val].sort() });
+                                setCustomTimes(prev => ({ ...prev, [it.id]: '' }));
+                              }
+                            }}
