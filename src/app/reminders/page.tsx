@@ -181,3 +181,8 @@ export default function RemindersPage() {
             {todayList.length === 0 ? (
               <div className="empty" style={{ padding: 24 }}>
                 {t('r_none')}
+              </div>
+            ) : (
+              <div style={{ display: 'grid', gap: 8 }}>
+                {todayList.map(({ it, tm }) => {
+                  const b = brMap[it.brand];
