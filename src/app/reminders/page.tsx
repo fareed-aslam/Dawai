@@ -223,3 +223,8 @@ export default function RemindersPage() {
                 <div className="row">
                   <Flame size={28} style={{ color: 'var(--coral)' }} />
                   <div>
+                    <div style={{ fontSize: '2.1rem', fontWeight: 800, lineHeight: 1, color: 'var(--mint-ink)' }}>
+                      {dayStreak}
+                    </div>
+                    <div className="small muted">{t('r_streak')}</div>
+                  </div>
