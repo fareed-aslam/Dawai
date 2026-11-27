@@ -302,3 +302,8 @@ export default function RemindersPage() {
               </div>
             </div>
 
+            {/* Per-medicine Dose Times */}
+            <div className="card">
+              <h3 style={{ fontSize: '1.05rem', fontWeight: 800, marginBottom: 10 }}>{t('r_times')}</h3>
+              <div style={{ display: 'grid', gap: 12 }}>
+                {cabinet
