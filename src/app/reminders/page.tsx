@@ -207,3 +207,8 @@ export default function RemindersPage() {
                         type="checkbox"
                         checked={done}
                         onChange={() => toggleTaken(todayStr, dk)}
+                        style={{ width: 22, height: 22, accentColor: 'var(--mint)' }}
+                      />
+                    </label>
+                  );
+                })}
