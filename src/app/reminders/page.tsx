@@ -249,3 +249,8 @@ export default function RemindersPage() {
                           strokeDasharray={g ? '3 3' : '0'}
                         />
                         <text x={chartPts.P.l - 6} y={y + 4} textAnchor="end" fontSize="10" fill="#5f7a75">
+                          {g * 100}
+                        </text>
+                      </g>
+                    );
+                  })}
