@@ -317,3 +317,9 @@ export default function RemindersPage() {
                       updateCabinetItem(it.id, { times: next });
                     };
                     return (
+                      <div key={it.id} style={{ paddingBottom: 10, borderBottom: '1px solid var(--tint-2)' }}>
+                        <div style={{ fontWeight: 700, marginBottom: 6 }}>
+                          {b.name} {b.strength} <span className="small muted">· {whoLabel(it, lang)}</span>
+                        </div>
+                        <div className="row">
+                          {allT.map(tm => (
