@@ -286,3 +286,8 @@ export default function RemindersPage() {
                           {Math.round(p.a * 100)}%
                         </text>
                       )}
+                      <text
+                        x={p.x}
+                        y={chartPts.H - 5}
+                        textAnchor="middle"
+                        fontSize="11"
