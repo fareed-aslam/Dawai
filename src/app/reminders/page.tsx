@@ -281,3 +281,8 @@ export default function RemindersPage() {
                         stroke="#0f9d8a"
                         strokeWidth="2"
                       />
+                      {p.isT && p.a > 0 && (
+                        <text x={p.x} y={p.y - 11} textAnchor="middle" fontSize="11" fontWeight="800" fill="#0e2b27">
+                          {Math.round(p.a * 100)}%
+                        </text>
+                      )}
