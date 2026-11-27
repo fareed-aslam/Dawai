@@ -296,3 +296,9 @@ export default function RemindersPage() {
                       >
                         {p.d.toLocaleDateString('en-PK', { weekday: 'short' })}
                       </text>
+                    </g>
+                  ))}
+                </svg>
+              </div>
+            </div>
+
