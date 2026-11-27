@@ -244,3 +244,8 @@ export default function RemindersPage() {
                           x1={chartPts.P.l}
                           x2={chartPts.W - chartPts.P.r}
                           y1={y}
+                          y2={y}
+                          stroke="#d9e8e4"
+                          strokeDasharray={g ? '3 3' : '0'}
+                        />
+                        <text x={chartPts.P.l - 6} y={y + 4} textAnchor="end" fontSize="10" fill="#5f7a75">
