@@ -260,3 +260,8 @@ export default function RemindersPage() {
                     opacity="0.09"
                   />
                   <path
+                    d={linePath}
+                    fill="none"
+                    stroke="#0f9d8a"
+                    strokeWidth="2.4"
+                    strokeLinejoin="round"
