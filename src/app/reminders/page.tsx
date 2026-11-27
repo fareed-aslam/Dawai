@@ -233,3 +233,9 @@ export default function RemindersPage() {
                   <CheckCircle2 size={13} /> {t('r_week')}
                 </span>
               </div>
+
+              <div className="chart">
+                <svg viewBox={`0 0 ${chartPts.W} ${chartPts.H}`} role="img" aria-label={t('r_week')} style={{ width: '100%', height: 130, overflow: 'visible' }}>
+                  {[0, 0.5, 1].map(g => {
+                    const y = chartPts.H - chartPts.P.b - g * chartPts.ih;
+                    return (
