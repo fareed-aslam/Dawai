@@ -312,3 +312,8 @@ export default function RemindersPage() {
                     const b = brMap[it.brand];
                     const allT = [...new Set([...TIME_PRESETS, ...(it.times || [])])].sort();
                     const toggleT = (tm: string) => {
+                      const cur = it.times || [];
+                      const next = cur.includes(tm) ? cur.filter(x => x !== tm) : [...cur, tm].sort();
+                      updateCabinetItem(it.id, { times: next });
+                    };
+                    return (
