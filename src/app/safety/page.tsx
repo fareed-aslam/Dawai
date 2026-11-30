@@ -24,3 +24,8 @@ const ABX_MSG = stewardshipSeed.ABX_MSG as { en: string; ur: string };
 export default function SafetyPage() {
   const { safetyChecks, setSafetyChecks, t, toast } = useDawai();
 
+  const [med, setMed] = useState('');
+  const [batch, setBatch] = useState('');
+  const [pharm, setPharm] = useState('');
+  const [city, setCity] = useState('');
+  const [concern, setConcern] = useState('');
