@@ -19,3 +19,8 @@ import { BilingualBlock } from '@/components/BilingualBlock';
 
 const CHECKS = stewardshipSeed.CHECKS as { en: string; ur: string }[];
 const TIPS = stewardshipSeed.TIPS as { en: string; ur: string }[];
+const ABX_MSG = stewardshipSeed.ABX_MSG as { en: string; ur: string };
+
+export default function SafetyPage() {
+  const { safetyChecks, setSafetyChecks, t, toast } = useDawai();
+
