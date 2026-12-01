@@ -71,3 +71,9 @@ export default function SafetyPage() {
         </div>
         <div className="acts">
           <Link href="/cabinet?tab=stock" className="btn ghost sm">
+            <Box size={15} /> {t('tab_stock')}
+          </Link>
+          <Link href="/prescriptions?tab=abx" className="btn ghost sm">
+            <Shield size={15} /> {t('tab_abx')}
+          </Link>
+        </div>
