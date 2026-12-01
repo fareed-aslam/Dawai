@@ -182,3 +182,8 @@ export default function SafetyPage() {
                   </a>
                   <a
                     className="btn ghost sm"
+                    href={`mailto:complaints@dra.gov.pk?subject=${encodeURIComponent(
+                      'Suspicious Medicine Report'
+                    )}&body=${encodeURIComponent(reportText)}`}
+                  >
+                    <Mail size={14} /> {t('s_mail')}
