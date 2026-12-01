@@ -92,3 +92,9 @@ export default function SafetyPage() {
             {t('s_fake_lead')}
           </p>
 
+          <div>
+            {CHECKS.map((chk, i) => (
+              <label
+                key={i}
+                style={{
+                  display: 'flex',
