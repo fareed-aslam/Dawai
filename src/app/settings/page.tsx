@@ -61,3 +61,8 @@ export default function SettingsPage() {
   const [csvPreview, setCsvPreview] = useState<CsvImportResult | null>(null);
 
   // Crowd-sourced OTP Auth state
+  const [authId, setAuthId] = useState('');
+  const [otpSent, setOtpSent] = useState(false);
+  const [demoOtpHint, setDemoOtpHint] = useState('');
+  const [otpInput, setOtpInput] = useState('');
+  const [authBusy, setAuthBusy] = useState(false);
