@@ -145,3 +145,8 @@ export default function SafetyPage() {
             <input value={pharm} onChange={e => setPharm(e.target.value)} />
 
             <label className="f">{t('s_concern')}</label>
+            <textarea
+              rows={2}
+              value={concern}
+              onChange={e => setConcern(e.target.value)}
+              placeholder="Broken seal, spelling mistake, sticker over expiry date…"
