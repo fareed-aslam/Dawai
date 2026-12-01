@@ -103,3 +103,8 @@ export default function SafetyPage() {
                   padding: '10px 0',
                   borderBottom: i === CHECKS.length - 1 ? 0 : '1px solid var(--tint-2)',
                   cursor: 'pointer',
+                }}
+              >
+                <input
+                  type="checkbox"
+                  checked={!!safetyChecks[i]}
