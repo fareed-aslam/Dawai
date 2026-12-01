@@ -45,3 +45,8 @@ export default function SafetyPage() {
     const failedChecks = CHECKS.filter((_, i) => !safetyChecks[i]).map(c => '- ' + c.en);
     const txt = [
       'SUSPICIOUS MEDICINE REPORT (DRAP / Provincial Drug Control)',
+      `Date: ${dkey(todayDate())}`,
+      `Medicine: ${med || '—'}`,
+      `Batch / Lot No.: ${batch || '—'}`,
+      `Pharmacy: ${pharm || '—'}`,
+      `City: ${city || '—'}`,
