@@ -66,3 +66,9 @@ export default function SettingsPage() {
   const [demoOtpHint, setDemoOtpHint] = useState('');
   const [otpInput, setOtpInput] = useState('');
   const [authBusy, setAuthBusy] = useState(false);
+
+  const pendingPrices = useMemo(
+    () => allPrices.filter(p => p.status === 'pending'),
+    [allPrices]
+  );
+
