@@ -45,3 +45,8 @@ export default function SettingsPage() {
     importBackupData,
     setTourOpen,
     setShortcutsOpen,
+    toast,
+    allPrices,
+    crowdUser,
+    setCrowdUser,
+    syncCommunityPrices,
