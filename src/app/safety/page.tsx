@@ -166,3 +166,8 @@ export default function SafetyPage() {
                     type="button"
                     className="btn ghost sm"
                     onClick={async () => {
+                      const ok = await copyText(reportText);
+                      if (ok) toast(t('s_copied'), 'ok');
+                    }}
+                  >
+                    <Copy size={14} /> {t('s_copy')}
