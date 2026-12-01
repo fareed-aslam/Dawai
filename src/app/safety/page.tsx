@@ -156,3 +156,8 @@ export default function SafetyPage() {
               <button type="button" className="btn coral" onClick={generateReport}>
                 {t('s_gen')}
               </button>
+            </div>
+
+            {reportText && (
+              <div style={{ marginTop: 12 }}>
+                <div className="out">{reportText}</div>
