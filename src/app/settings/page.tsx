@@ -24,3 +24,8 @@ import { LANGS } from '@/i18n';
 import { buildSampleCsv, importDrapMrp, type CsvImportResult } from '@/lib/csvImport';
 import { dkey, downloadFile, rs, store, todayDate } from '@/lib/utils';
 
+export default function SettingsPage() {
+  const {
+    lang,
+    setLang,
+    t,
