@@ -113,3 +113,9 @@ export default function SafetyPage() {
                 />
                 <BilingualBlock text={chk} className="small" />
               </label>
+            ))}
+          </div>
+
+          <div className={`callout ${verdictTone}`} style={{ marginTop: 14, fontWeight: 700, display: 'flex', gap: 8, alignItems: 'center' }}>
+            {passed >= 7 ? <CheckCircle2 size={18} /> : <AlertTriangle size={18} />}
+            <span>{verdictMsg}</span>
