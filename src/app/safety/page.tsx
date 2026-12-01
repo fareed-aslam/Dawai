@@ -177,3 +177,8 @@ export default function SafetyPage() {
                     href={`https://wa.me/?text=${encodeURIComponent(reportText)}`}
                     target="_blank"
                     rel="noreferrer"
+                  >
+                    <MessageCircle size={14} /> {t('s_wa')}
+                  </a>
+                  <a
+                    className="btn ghost sm"
