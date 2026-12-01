@@ -77,3 +77,8 @@ export default function SafetyPage() {
             <Shield size={15} /> {t('tab_abx')}
           </Link>
         </div>
+      </div>
+
+      <div className="two">
+        {/* Left: 8-point counterfeit checklist */}
+        <div className="card">
