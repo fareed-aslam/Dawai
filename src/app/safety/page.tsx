@@ -198,3 +198,8 @@ export default function SafetyPage() {
             <ul style={{ paddingLeft: 18, margin: 0, display: 'grid', gap: 9 }}>
               {TIPS.map((tip, i) => (
                 <li key={i} className="small">
+                  <BilingualBlock text={tip} />
+                </li>
+              ))}
+            </ul>
+          </div>
