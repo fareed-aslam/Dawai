@@ -208,3 +208,8 @@ export default function SafetyPage() {
             <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginBottom: 8 }}>{t('s_abx')}</h3>
             <BilingualBlock text={ABX_MSG} className="small" />
           </div>
+        </div>
+      </div>
+    </div>
+  );
+}
