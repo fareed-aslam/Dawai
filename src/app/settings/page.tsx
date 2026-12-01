@@ -40,3 +40,8 @@ export default function SettingsPage() {
     isDemo,
     loadDemo,
     clearDemo,
+    resetAll,
+    exportBackupData,
+    importBackupData,
+    setTourOpen,
+    setShortcutsOpen,
