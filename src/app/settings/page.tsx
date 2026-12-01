@@ -8,3 +8,8 @@ import {
   Download,
   Keyboard,
   LogOut,
+  Play,
+  RefreshCw,
+  Settings as SettingsIcon,
+  ShieldCheck,
+  Sparkles,
