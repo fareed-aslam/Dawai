@@ -124,3 +124,8 @@ export default function SafetyPage() {
 
         {/* Right: Report generator + Storage tips + Antibiotics */}
         <div style={{ display: 'grid', gap: 16 }}>
+          <div className="card">
+            <h3 style={{ fontSize: '1.1rem', fontWeight: 800, marginBottom: 10 }}>{t('s_report')}</h3>
+
+            <label className="f" style={{ marginTop: 0 }}>{t('s_med')}</label>
+            <input value={med} onChange={e => setMed(e.target.value)} placeholder="e.g. Augmentin 625 mg" />
