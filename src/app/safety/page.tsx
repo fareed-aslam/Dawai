@@ -119,3 +119,8 @@ export default function SafetyPage() {
           <div className={`callout ${verdictTone}`} style={{ marginTop: 14, fontWeight: 700, display: 'flex', gap: 8, alignItems: 'center' }}>
             {passed >= 7 ? <CheckCircle2 size={18} /> : <AlertTriangle size={18} />}
             <span>{verdictMsg}</span>
+          </div>
+        </div>
+
+        {/* Right: Report generator + Storage tips + Antibiotics */}
+        <div style={{ display: 'grid', gap: 16 }}>
