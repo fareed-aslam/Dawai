@@ -56,3 +56,8 @@ export default function SettingsPage() {
     installPwa,
   } = useDawai();
 
+  // CSV Importer state
+  const [csvText, setCsvText] = useState('');
+  const [csvPreview, setCsvPreview] = useState<CsvImportResult | null>(null);
+
+  // Crowd-sourced OTP Auth state
