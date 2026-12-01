@@ -192,3 +192,9 @@ export default function SafetyPage() {
               </div>
             )}
           </div>
+
+          <div className="card">
+            <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginBottom: 10 }}>{t('s_store')}</h3>
+            <ul style={{ paddingLeft: 18, margin: 0, display: 'grid', gap: 9 }}>
+              {TIPS.map((tip, i) => (
+                <li key={i} className="small">
