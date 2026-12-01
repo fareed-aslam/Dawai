@@ -129,3 +129,8 @@ export default function SafetyPage() {
 
             <label className="f" style={{ marginTop: 0 }}>{t('s_med')}</label>
             <input value={med} onChange={e => setMed(e.target.value)} placeholder="e.g. Augmentin 625 mg" />
+
+            <div className="cols">
+              <div>
+                <label className="f">{t('s_batch')}</label>
+                <input value={batch} onChange={e => setBatch(e.target.value)} placeholder="e.g. B24091" />
