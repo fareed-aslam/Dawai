@@ -50,3 +50,8 @@ export default function SafetyPage() {
       `Batch / Lot No.: ${batch || '—'}`,
       `Pharmacy: ${pharm || '—'}`,
       `City: ${city || '—'}`,
+      `Concern: ${concern || '—'}`,
+      `Counterfeit checklist score: ${passed}/${CHECKS.length} passed`,
+      failedChecks.length ? `Unconfirmed / failed checks:\n${failedChecks.join('\n')}` : '',
+      'Generated via Dawai Generic Medicine Finder.',
+    ]
