@@ -98,3 +98,8 @@ export default function SafetyPage() {
                 key={i}
                 style={{
                   display: 'flex',
+                  gap: 12,
+                  alignItems: 'flex-start',
+                  padding: '10px 0',
+                  borderBottom: i === CHECKS.length - 1 ? 0 : '1px solid var(--tint-2)',
+                  cursor: 'pointer',
