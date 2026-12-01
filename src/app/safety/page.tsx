@@ -171,3 +171,9 @@ export default function SafetyPage() {
                     }}
                   >
                     <Copy size={14} /> {t('s_copy')}
+                  </button>
+                  <a
+                    className="btn ghost sm"
+                    href={`https://wa.me/?text=${encodeURIComponent(reportText)}`}
+                    target="_blank"
+                    rel="noreferrer"
