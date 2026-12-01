@@ -134,3 +134,9 @@ export default function SafetyPage() {
               <div>
                 <label className="f">{t('s_batch')}</label>
                 <input value={batch} onChange={e => setBatch(e.target.value)} placeholder="e.g. B24091" />
+              </div>
+              <div>
+                <label className="f">{t('s_city')}</label>
+                <input value={city} onChange={e => setCity(e.target.value)} placeholder="Lahore / Karachi…" />
+              </div>
+            </div>
