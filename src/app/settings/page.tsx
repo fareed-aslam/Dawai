@@ -50,3 +50,9 @@ export default function SettingsPage() {
     crowdUser,
     setCrowdUser,
     syncCommunityPrices,
+    moderatePrice,
+    swActive,
+    canInstallPwa,
+    installPwa,
+  } = useDawai();
+
