@@ -82,3 +82,8 @@ export default function SafetyPage() {
       <div className="two">
         {/* Left: 8-point counterfeit checklist */}
         <div className="card">
+          <div className="row" style={{ justifyContent: 'space-between', marginBottom: 6 }}>
+            <h3 style={{ fontSize: '1.1rem', fontWeight: 800 }}>{t('s_fake')}</h3>
+            <span className={`pill ${verdictTone}`}>
+              {passed} / {CHECKS.length} {t('s_score')}
+            </span>
