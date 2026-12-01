@@ -66,3 +66,8 @@ export default function SafetyPage() {
         <div>
           <h2>
             <ShieldCheck size={24} style={{ color: 'var(--mint)' }} /> {t('s_title')}
+          </h2>
+          <p>{t('s_fake_lead')}</p>
+        </div>
+        <div className="acts">
+          <Link href="/cabinet?tab=stock" className="btn ghost sm">
