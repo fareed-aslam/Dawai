@@ -13,3 +13,9 @@ import {
   Settings as SettingsIcon,
   ShieldCheck,
   Sparkles,
+  Trash2,
+  Upload,
+  UserCheck,
+  Wifi,
+  XCircle,
+} from 'lucide-react';
