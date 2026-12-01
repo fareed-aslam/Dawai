@@ -140,3 +140,8 @@ export default function SafetyPage() {
                 <input value={city} onChange={e => setCity(e.target.value)} placeholder="Lahore / Karachi…" />
               </div>
             </div>
+
+            <label className="f">{t('s_pharm')}</label>
+            <input value={pharm} onChange={e => setPharm(e.target.value)} />
+
+            <label className="f">{t('s_concern')}</label>
