@@ -187,3 +187,8 @@ export default function SafetyPage() {
                     )}&body=${encodeURIComponent(reportText)}`}
                   >
                     <Mail size={14} /> {t('s_mail')}
+                  </a>
+                </div>
+              </div>
+            )}
+          </div>
