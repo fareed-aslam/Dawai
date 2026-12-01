@@ -35,3 +35,8 @@ export default function SettingsPage() {
     brands,
     brMap,
     drap,
+    applyDrapImport,
+    removeDrapImport,
+    isDemo,
+    loadDemo,
+    clearDemo,
