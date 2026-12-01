@@ -61,3 +61,8 @@ export default function SafetyPage() {
   };
 
   return (
+    <div>
+      <div className="phead">
+        <div>
+          <h2>
+            <ShieldCheck size={24} style={{ color: 'var(--mint)' }} /> {t('s_title')}
