@@ -34,3 +34,9 @@ export default function SafetyPage() {
   const passed = safetyChecks.filter(Boolean).length;
   const verdictTone = passed >= 7 ? 'mint' : passed >= 4 ? 'amber' : 'red';
   const verdictMsg = passed >= 7 ? t('s_v_good') : passed >= 4 ? t('s_v_mid') : t('s_v_bad');
+
+  const toggleCheck = (idx: number) => {
+    const next = [...safetyChecks];
+    next[idx] = !next[idx];
+    setSafetyChecks(next);
+  };
