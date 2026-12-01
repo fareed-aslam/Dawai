@@ -161,3 +161,8 @@ export default function SafetyPage() {
             {reportText && (
               <div style={{ marginTop: 12 }}>
                 <div className="out">{reportText}</div>
+                <div className="row" style={{ marginTop: 10 }}>
+                  <button
+                    type="button"
+                    className="btn ghost sm"
+                    onClick={async () => {
