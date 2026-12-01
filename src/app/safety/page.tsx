@@ -108,3 +108,8 @@ export default function SafetyPage() {
                 <input
                   type="checkbox"
                   checked={!!safetyChecks[i]}
+                  onChange={() => toggleCheck(i)}
+                  style={{ width: 20, height: 20, accentColor: 'var(--mint)', marginTop: 3, flexShrink: 0 }}
+                />
+                <BilingualBlock text={chk} className="small" />
+              </label>
