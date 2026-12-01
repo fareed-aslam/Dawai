@@ -40,3 +40,8 @@ export default function SafetyPage() {
     next[idx] = !next[idx];
     setSafetyChecks(next);
   };
+
+  const generateReport = () => {
+    const failedChecks = CHECKS.filter((_, i) => !safetyChecks[i]).map(c => '- ' + c.en);
+    const txt = [
+      'SUSPICIOUS MEDICINE REPORT (DRAP / Provincial Drug Control)',
