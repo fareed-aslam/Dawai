@@ -150,3 +150,9 @@ export default function SafetyPage() {
               value={concern}
               onChange={e => setConcern(e.target.value)}
               placeholder="Broken seal, spelling mistake, sticker over expiry date…"
+            />
+
+            <div className="row" style={{ marginTop: 12 }}>
+              <button type="button" className="btn coral" onClick={generateReport}>
+                {t('s_gen')}
+              </button>
