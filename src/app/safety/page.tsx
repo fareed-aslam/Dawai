@@ -87,3 +87,8 @@ export default function SafetyPage() {
             <span className={`pill ${verdictTone}`}>
               {passed} / {CHECKS.length} {t('s_score')}
             </span>
+          </div>
+          <p className="small muted" style={{ margin: '0 0 12px' }}>
+            {t('s_fake_lead')}
+          </p>
+
