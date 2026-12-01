@@ -55,3 +55,9 @@ export default function SafetyPage() {
       failedChecks.length ? `Unconfirmed / failed checks:\n${failedChecks.join('\n')}` : '',
       'Generated via Dawai Generic Medicine Finder.',
     ]
+      .filter(Boolean)
+      .join('\n');
+    setReportText(txt);
+  };
+
+  return (
