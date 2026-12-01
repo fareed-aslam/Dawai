@@ -72,3 +72,8 @@ export default function SettingsPage() {
     [allPrices]
   );
 
+  const storageKb = (store.bytes() / 1024).toFixed(1);
+
+  const handlePreviewCsv = () => {
+    if (!csvText.trim()) {
+      toast(t('set_csv_none'), 'bad');
