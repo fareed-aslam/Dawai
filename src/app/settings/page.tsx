@@ -193,3 +193,9 @@ export default function SettingsPage() {
               <div className="seg">
                 {LANGS.map(l => (
                   <button
+                    key={l.code}
+                    type="button"
+                    className={lang === l.code ? 'on' : ''}
+                    onClick={() => setLang(l.code)}
+                  >
+                    {l.native}
