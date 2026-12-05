@@ -82,3 +82,9 @@ export default function SettingsPage() {
     const res = importDrapMrp(csvText, molecules, brands, lang);
     setCsvPreview(res);
   };
+
+  const handleApplyCsv = () => {
+    if (!csvPreview || (!csvPreview.ok.length && !csvPreview.newMolecules.length)) return;
+    applyDrapImport(csvPreview.ok, csvPreview.newMolecules, csvPreview.gtin);
+    toast(
+      `${t('set_csv_applied')} (+${csvPreview.ok.length} brands${
