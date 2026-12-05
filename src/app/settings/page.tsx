@@ -178,3 +178,8 @@ export default function SettingsPage() {
             {t('m_brands')}
           </p>
         </div>
+      </div>
+
+      <div className="two">
+        {/* Left: Preferences + Data Management + PWA */}
+        <div style={{ display: 'grid', gap: 16 }}>
