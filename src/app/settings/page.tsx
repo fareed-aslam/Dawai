@@ -98,3 +98,8 @@ export default function SettingsPage() {
 
   const handleCsvFile = (file: File | undefined) => {
     if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const txt = String(reader.result || '');
+      setCsvText(txt);
+      setCsvPreview(importDrapMrp(txt, molecules, brands, lang));
