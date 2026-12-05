@@ -231,3 +231,8 @@ export default function SettingsPage() {
                 <b>{t('set_motion')}</b>
                 <div className="small muted">{t('set_motion_s')}</div>
               </div>
+              <div className="seg">
+                <button
+                  type="button"
+                  className={settings.motion === 'auto' ? 'on' : ''}
+                  onClick={() => updateSettings({ motion: 'auto' })}
