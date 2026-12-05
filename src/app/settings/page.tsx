@@ -151,3 +151,8 @@ export default function SettingsPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ identifier: authId.trim(), otp: otpInput.trim() }),
       });
+      const data = await res.json();
+      if (!res.ok) {
+        toast(data.error || 'Invalid OTP', 'bad');
+        return;
+      }
