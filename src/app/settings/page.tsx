@@ -167,3 +167,8 @@ export default function SettingsPage() {
   };
 
   return (
+    <div>
+      <div className="phead">
+        <div>
+          <h2>
+            <SettingsIcon size={24} style={{ color: 'var(--mint)' }} /> {t('set_title')}
