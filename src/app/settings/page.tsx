@@ -236,3 +236,8 @@ export default function SettingsPage() {
                   type="button"
                   className={settings.motion === 'auto' ? 'on' : ''}
                   onClick={() => updateSettings({ motion: 'auto' })}
+                >
+                  {t('set_motion_a')}
+                </button>
+                <button
+                  type="button"
