@@ -88,3 +88,8 @@ export default function SettingsPage() {
     applyDrapImport(csvPreview.ok, csvPreview.newMolecules, csvPreview.gtin);
     toast(
       `${t('set_csv_applied')} (+${csvPreview.ok.length} brands${
+        csvPreview.newMolecules.length ? `, +${csvPreview.newMolecules.length} new molecules` : ''
+      })`,
+      'ok'
+    );
+    setCsvPreview(null);
