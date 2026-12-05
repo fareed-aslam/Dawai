@@ -215,3 +215,8 @@ export default function SettingsPage() {
                   onClick={() => updateSettings({ text: 'normal' })}
                 >
                   {t('set_text_n')}
+                </button>
+                <button
+                  type="button"
+                  className={settings.text === 'large' ? 'on' : ''}
+                  onClick={() => updateSettings({ text: 'large' })}
