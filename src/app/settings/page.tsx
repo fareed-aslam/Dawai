@@ -103,3 +103,9 @@ export default function SettingsPage() {
       const txt = String(reader.result || '');
       setCsvText(txt);
       setCsvPreview(importDrapMrp(txt, molecules, brands, lang));
+    };
+    reader.readAsText(file);
+  };
+
+  const handleBackupImport = (file: File | undefined) => {
+    if (!file) return;
