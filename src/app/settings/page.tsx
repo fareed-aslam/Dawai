@@ -225,3 +225,9 @@ export default function SettingsPage() {
                 </button>
               </div>
             </div>
+
+            <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_motion')}</b>
+                <div className="small muted">{t('set_motion_s')}</div>
+              </div>
