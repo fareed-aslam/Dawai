@@ -162,3 +162,8 @@ export default function SettingsPage() {
       setDemoOtpHint('');
       toast('Verified & signed in!', 'ok');
     } finally {
+      setAuthBusy(false);
+    }
+  };
+
+  return (
