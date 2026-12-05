@@ -209,3 +209,9 @@ export default function SettingsPage() {
                 <b>{t('set_text')}</b>
               </div>
               <div className="seg">
+                <button
+                  type="button"
+                  className={settings.text === 'normal' ? 'on' : ''}
+                  onClick={() => updateSettings({ text: 'normal' })}
+                >
+                  {t('set_text_n')}
