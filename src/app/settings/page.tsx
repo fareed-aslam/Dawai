@@ -77,3 +77,8 @@ export default function SettingsPage() {
   const handlePreviewCsv = () => {
     if (!csvText.trim()) {
       toast(t('set_csv_none'), 'bad');
+      return;
+    }
+    const res = importDrapMrp(csvText, molecules, brands, lang);
+    setCsvPreview(res);
+  };
