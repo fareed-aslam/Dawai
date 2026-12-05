@@ -156,3 +156,9 @@ export default function SettingsPage() {
         toast(data.error || 'Invalid OTP', 'bad');
         return;
       }
+      setCrowdUser(data.user);
+      setOtpSent(false);
+      setOtpInput('');
+      setDemoOtpHint('');
+      toast('Verified & signed in!', 'ok');
+    } finally {
