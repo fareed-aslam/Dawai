@@ -93,3 +93,8 @@ export default function SettingsPage() {
       'ok'
     );
     setCsvPreview(null);
+    setCsvText('');
+  };
+
+  const handleCsvFile = (file: File | undefined) => {
+    if (!file) return;
