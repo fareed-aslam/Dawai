@@ -135,3 +135,8 @@ export default function SettingsPage() {
         toast(data.error || 'Failed to send OTP', 'bad');
         return;
       }
+      setOtpSent(true);
+      setDemoOtpHint(data.demoOtp || '');
+      toast(`OTP sent! Demo code: ${data.demoOtp}`, 'ok');
+    } finally {
+      setAuthBusy(false);
