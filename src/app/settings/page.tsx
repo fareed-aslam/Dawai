@@ -119,3 +119,9 @@ export default function SettingsPage() {
   };
 
   const sendOtp = async () => {
+    if (authId.trim().length < 5) {
+      toast('Enter a valid phone number or email', 'bad');
+      return;
+    }
+    setAuthBusy(true);
+    try {
