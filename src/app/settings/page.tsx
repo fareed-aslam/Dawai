@@ -199,3 +199,8 @@ export default function SettingsPage() {
                     onClick={() => setLang(l.code)}
                   >
                     {l.native}
+                  </button>
+                ))}
+              </div>
+            </div>
+
