@@ -130,3 +130,8 @@ export default function SettingsPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ identifier: authId.trim() }),
       });
+      const data = await res.json();
+      if (!res.ok) {
+        toast(data.error || 'Failed to send OTP', 'bad');
+        return;
+      }
