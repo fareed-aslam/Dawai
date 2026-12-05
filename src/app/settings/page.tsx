@@ -188,3 +188,8 @@ export default function SettingsPage() {
             <div className="setrow">
               <div style={{ flex: 1, minWidth: 200 }}>
                 <b>{t('set_lang')}</b>
+                <div className="small muted">{t('set_lang_s')}</div>
+              </div>
+              <div className="seg">
+                {LANGS.map(l => (
+                  <button
