@@ -172,3 +172,9 @@ export default function SettingsPage() {
         <div>
           <h2>
             <SettingsIcon size={24} style={{ color: 'var(--mint)' }} /> {t('set_title')}
+          </h2>
+          <p>
+            {t('set_storage')}: <b>{storageKb} KB</b> · {molecules.length} {t('cls_molecules')} · {brands.length}{' '}
+            {t('m_brands')}
+          </p>
+        </div>
