@@ -183,3 +183,8 @@ export default function SettingsPage() {
       <div className="two">
         {/* Left: Preferences + Data Management + PWA */}
         <div style={{ display: 'grid', gap: 16 }}>
+          <div className="card">
+            {/* 4-Way Language Menu (EN, UR, SD, PS) */}
+            <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_lang')}</b>
