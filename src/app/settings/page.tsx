@@ -204,3 +204,8 @@ export default function SettingsPage() {
               </div>
             </div>
 
+            <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_text')}</b>
+              </div>
+              <div className="seg">
