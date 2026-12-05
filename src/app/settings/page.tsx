@@ -140,3 +140,9 @@ export default function SettingsPage() {
       toast(`OTP sent! Demo code: ${data.demoOtp}`, 'ok');
     } finally {
       setAuthBusy(false);
+    }
+  };
+
+  const verifyOtp = async () => {
+    setAuthBusy(true);
+    try {
