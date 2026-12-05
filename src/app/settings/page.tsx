@@ -109,3 +109,8 @@ export default function SettingsPage() {
 
   const handleBackupImport = (file: File | undefined) => {
     if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const ok = importBackupData(String(reader.result || ''));
+      if (ok) toast(t('set_import_ok'), 'ok');
+      else toast(t('set_import_bad'), 'bad');
