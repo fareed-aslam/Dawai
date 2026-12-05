@@ -114,3 +114,8 @@ export default function SettingsPage() {
       const ok = importBackupData(String(reader.result || ''));
       if (ok) toast(t('set_import_ok'), 'ok');
       else toast(t('set_import_bad'), 'bad');
+    };
+    reader.readAsText(file);
+  };
+
+  const sendOtp = async () => {
