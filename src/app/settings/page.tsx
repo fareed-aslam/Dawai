@@ -321,3 +321,8 @@ export default function SettingsPage() {
               </div>
               <button
                 type="button"
+                className="btn danger sm"
+                onClick={() => {
+                  if (window.confirm(t('set_reset_q'))) resetAll();
+                }}
+              >
