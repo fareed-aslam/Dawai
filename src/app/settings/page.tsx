@@ -501,3 +501,8 @@ export default function SettingsPage() {
               </div>
             ) : (
               <div>
+                <div className="row">
+                  <input
+                    type="text"
+                    value={authId}
+                    onChange={e => setAuthId(e.target.value)}
