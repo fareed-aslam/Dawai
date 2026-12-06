@@ -411,3 +411,8 @@ export default function SettingsPage() {
                 <button
                   type="button"
                   className="btn danger sm"
+                  onClick={() => {
+                    removeDrapImport();
+                    toast(t('set_csv_removed'));
+                  }}
+                >
