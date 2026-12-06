@@ -305,3 +305,8 @@ export default function SettingsPage() {
                 <div className="small muted">{t('set_tour_s')}</div>
               </div>
               <div className="row">
+                <button type="button" className="btn ghost sm" onClick={() => setTourOpen(true)}>
+                  <Play size={14} /> {t('set_replay')}
+                </button>
+                <button type="button" className="btn ghost sm" onClick={() => setShortcutsOpen(true)}>
+                  <Keyboard size={14} /> {t('set_keys')}
