@@ -252,3 +252,8 @@ export default function SettingsPage() {
             <div className="setrow">
               <div style={{ flex: 1, minWidth: 200 }}>
                 <b>{t('set_demo')}</b>
+                <div className="small muted">{t('set_demo_s')}</div>
+              </div>
+              <div className="row">
+                <button type="button" className="btn sm" onClick={loadDemo}>
+                  <Sparkles size={14} /> {t('set_demo_load')}
