@@ -368,3 +368,8 @@ export default function SettingsPage() {
               )}
             </div>
             <p className="small muted" style={{ margin: '0 0 8px' }}>
+              {t('set_drap_s')}
+            </p>
+            <div className="callout mint small" style={{ marginBottom: 10 }}>
+              {t('csv_new_mol_note')}
+            </div>
