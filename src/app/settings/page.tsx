@@ -342,3 +342,8 @@ export default function SettingsPage() {
             <div className="row">
               <span className={`pill ${swActive ? 'mint' : 'amber'}`}>
                 <CheckCircle2 size={13} /> {swActive ? t('pwa_sw_active') : t('pwa_sw_inactive')}
+              </span>
+              {canInstallPwa && (
+                <button type="button" className="btn sm" onClick={installPwa}>
+                  <Download size={14} /> {t('pwa_install')}
+                </button>
