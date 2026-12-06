@@ -331,3 +331,8 @@ export default function SettingsPage() {
             </div>
           </div>
 
+          {/* PWA & Service Worker Card */}
+          <div className="card">
+            <h3 style={{ fontSize: '1.05rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7, marginBottom: 6 }}>
+              <Wifi size={18} style={{ color: 'var(--mint)' }} /> {t('pwa_title')}
+            </h3>
