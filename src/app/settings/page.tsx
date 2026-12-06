@@ -432,3 +432,8 @@ export default function SettingsPage() {
                       +{csvPreview.newMolecules.length} {t('csv_new_mols')} (
                       {csvPreview.newMolecules.map(m => m.en).join(', ')})
                     </span>
+                  )}
+                  {csvPreview.bad.length > 0 && (
+                    <span className="pill red">
+                      {csvPreview.bad.length} {t('set_csv_bad')}
+                    </span>
