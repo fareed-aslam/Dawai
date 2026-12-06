@@ -437,3 +437,8 @@ export default function SettingsPage() {
                     <span className="pill red">
                       {csvPreview.bad.length} {t('set_csv_bad')}
                     </span>
+                  )}
+                </div>
+
+                {csvPreview.bad.length > 0 && (
+                  <div className="callout red small" style={{ marginBottom: 8 }}>
