@@ -363,3 +363,8 @@ export default function SettingsPage() {
               {drap && drap.rows?.length > 0 && (
                 <span className="pill blue">
                   {drap.rows.length} {t('set_imported')}
+                  {drap.molecules?.length ? ` · +${drap.molecules.length} ${t('csv_new_mols')}` : ''}
+                </span>
+              )}
+            </div>
+            <p className="small muted" style={{ margin: '0 0 8px' }}>
