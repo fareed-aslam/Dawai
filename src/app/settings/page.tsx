@@ -315,3 +315,9 @@ export default function SettingsPage() {
             </div>
 
             <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_reset')}</b>
+                <div className="small muted">{t('set_reset_s')}</div>
+              </div>
+              <button
+                type="button"
