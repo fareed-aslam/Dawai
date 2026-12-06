@@ -310,3 +310,8 @@ export default function SettingsPage() {
                 </button>
                 <button type="button" className="btn ghost sm" onClick={() => setShortcutsOpen(true)}>
                   <Keyboard size={14} /> {t('set_keys')}
+                </button>
+              </div>
+            </div>
+
+            <div className="setrow">
