@@ -453,3 +453,8 @@ export default function SettingsPage() {
                 {csvPreview.ok.length > 0 && (
                   <button type="button" className="btn" onClick={handleApplyCsv}>
                     <Check size={16} /> {t('set_csv_apply')}
+                  </button>
+                )}
+              </div>
+            )}
+          </div>
