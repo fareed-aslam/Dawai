@@ -347,3 +347,8 @@ export default function SettingsPage() {
                 <button type="button" className="btn sm" onClick={installPwa}>
                   <Download size={14} /> {t('pwa_install')}
                 </button>
+              )}
+            </div>
+          </div>
+        </div>
+
