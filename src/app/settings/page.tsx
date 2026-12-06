@@ -257,3 +257,8 @@ export default function SettingsPage() {
               <div className="row">
                 <button type="button" className="btn sm" onClick={loadDemo}>
                   <Sparkles size={14} /> {t('set_demo_load')}
+                </button>
+                {isDemo && (
+                  <button type="button" className="btn ghost sm" onClick={clearDemo}>
+                    {t('set_demo_clear')}
+                  </button>
