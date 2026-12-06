@@ -326,3 +326,8 @@ export default function SettingsPage() {
                   if (window.confirm(t('set_reset_q'))) resetAll();
                 }}
               >
+                <Trash2 size={14} /> {t('set_reset')}
+              </button>
+            </div>
+          </div>
+
