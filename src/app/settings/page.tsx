@@ -474,3 +474,8 @@ export default function SettingsPage() {
                 }}
               >
                 <RefreshCw size={14} /> {t('crowd_sync_btn')}
+              </button>
+            </div>
+            <p className="small muted" style={{ margin: '0 0 12px' }}>
+              {t('crowd_lead')}
+            </p>
