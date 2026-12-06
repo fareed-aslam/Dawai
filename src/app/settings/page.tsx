@@ -469,3 +469,8 @@ export default function SettingsPage() {
                 type="button"
                 className="btn ghost sm"
                 onClick={async () => {
+                  await syncCommunityPrices();
+                  toast('Synced community prices from API', 'ok');
+                }}
+              >
+                <RefreshCw size={14} /> {t('crowd_sync_btn')}
