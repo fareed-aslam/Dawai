@@ -273,3 +273,8 @@ export default function SettingsPage() {
               </div>
               <button
                 type="button"
+                className="btn ghost sm"
+                onClick={() => {
+                  downloadFile(`dawai-backup-${dkey(todayDate())}.json`, exportBackupData());
+                  toast(t('set_exported'), 'ok');
+                }}
