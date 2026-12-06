@@ -246,3 +246,9 @@ export default function SettingsPage() {
                 >
                   {t('set_motion_r')}
                 </button>
+              </div>
+            </div>
+
+            <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_demo')}</b>
