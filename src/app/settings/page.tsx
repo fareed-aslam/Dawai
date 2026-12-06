@@ -442,3 +442,9 @@ export default function SettingsPage() {
 
                 {csvPreview.bad.length > 0 && (
                   <div className="callout red small" style={{ marginBottom: 8 }}>
+                    {csvPreview.bad.slice(0, 5).map((b, idx) => (
+                      <div key={idx}>
+                        {t('set_csv_row')} {b.row}: {b.reason}
+                      </div>
+                    ))}
+                  </div>
