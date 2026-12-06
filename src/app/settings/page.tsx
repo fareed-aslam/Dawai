@@ -294,3 +294,8 @@ export default function SettingsPage() {
                   type="file"
                   accept="application/json"
                   style={{ display: 'none' }}
+                  onChange={e => handleBackupImport(e.target.files?.[0])}
+                />
+              </label>
+            </div>
+
