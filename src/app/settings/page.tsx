@@ -384,3 +384,8 @@ export default function SettingsPage() {
 
             <div className="row" style={{ marginTop: 10 }}>
               <label className="btn ghost sm" style={{ cursor: 'pointer' }}>
+                <Upload size={14} /> {t('set_csv_file')}
+                <input
+                  type="file"
+                  accept=".csv,text/csv"
+                  style={{ display: 'none' }}
