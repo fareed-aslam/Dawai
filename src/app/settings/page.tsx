@@ -336,3 +336,9 @@ export default function SettingsPage() {
             <h3 style={{ fontSize: '1.05rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7, marginBottom: 6 }}>
               <Wifi size={18} style={{ color: 'var(--mint)' }} /> {t('pwa_title')}
             </h3>
+            <p className="small muted" style={{ margin: '0 0 10px' }}>
+              {t('pwa_lead')}
+            </p>
+            <div className="row">
+              <span className={`pill ${swActive ? 'mint' : 'amber'}`}>
+                <CheckCircle2 size={13} /> {swActive ? t('pwa_sw_active') : t('pwa_sw_inactive')}
