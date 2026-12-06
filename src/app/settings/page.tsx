@@ -490,3 +490,8 @@ export default function SettingsPage() {
                 </div>
                 <button
                   type="button"
+                  className="btn ghost sm"
+                  onClick={() => {
+                    setCrowdUser(null);
+                    toast('Signed out');
+                  }}
