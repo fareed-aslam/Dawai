@@ -352,3 +352,9 @@ export default function SettingsPage() {
           </div>
         </div>
 
+        {/* Right: Enhanced DRAP CSV Importer + Crowd-Sourced Price Backend & Moderation */}
+        <div style={{ display: 'grid', gap: 16 }}>
+          {/* DRAP CSV Import (with New Molecules!) */}
+          <div className="card">
+            <div className="row" style={{ justifyContent: 'space-between', marginBottom: 4 }}>
+              <h3 style={{ fontSize: '1.08rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
