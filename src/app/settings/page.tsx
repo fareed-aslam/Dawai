@@ -405,3 +405,9 @@ export default function SettingsPage() {
                   downloadFile('dawai-drap-sample.csv', sample, 'text/csv');
                 }}
               >
+                <Download size={14} /> {t('set_csv_sample')}
+              </button>
+              {drap && drap.rows?.length > 0 && (
+                <button
+                  type="button"
+                  className="btn danger sm"
