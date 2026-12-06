@@ -358,3 +358,8 @@ export default function SettingsPage() {
           <div className="card">
             <div className="row" style={{ justifyContent: 'space-between', marginBottom: 4 }}>
               <h3 style={{ fontSize: '1.08rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
+                <Database size={18} style={{ color: 'var(--mint)' }} /> {t('set_drap')}
+              </h3>
+              {drap && drap.rows?.length > 0 && (
+                <span className="pill blue">
+                  {drap.rows.length} {t('set_imported')}
