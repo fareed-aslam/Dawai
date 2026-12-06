@@ -289,3 +289,8 @@ export default function SettingsPage() {
                 <div className="small muted">{t('set_import_s')}</div>
               </div>
               <label className="btn ghost sm" style={{ cursor: 'pointer' }}>
+                <Upload size={14} /> {t('set_import')}
+                <input
+                  type="file"
+                  accept="application/json"
+                  style={{ display: 'none' }}
