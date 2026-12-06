@@ -299,3 +299,9 @@ export default function SettingsPage() {
               </label>
             </div>
 
+            <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_tour')} &amp; {t('set_keys')}</b>
+                <div className="small muted">{t('set_tour_s')}</div>
+              </div>
+              <div className="row">
