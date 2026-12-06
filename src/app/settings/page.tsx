@@ -241,3 +241,8 @@ export default function SettingsPage() {
                 </button>
                 <button
                   type="button"
+                  className={settings.motion === 'reduce' ? 'on' : ''}
+                  onClick={() => updateSettings({ motion: 'reduce' })}
+                >
+                  {t('set_motion_r')}
+                </button>
