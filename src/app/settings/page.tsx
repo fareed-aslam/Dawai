@@ -485,3 +485,8 @@ export default function SettingsPage() {
                 <div className="row">
                   <UserCheck size={16} />
                   <span>
+                    {t('crowd_signed_in')} <b>{crowdUser.identifier}</b> ({crowdUser.role})
+                  </span>
+                </div>
+                <button
+                  type="button"
