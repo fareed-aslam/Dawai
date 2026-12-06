@@ -278,3 +278,8 @@ export default function SettingsPage() {
                   downloadFile(`dawai-backup-${dkey(todayDate())}.json`, exportBackupData());
                   toast(t('set_exported'), 'ok');
                 }}
+              >
+                <Download size={14} /> {t('set_export_b')}
+              </button>
+            </div>
+
