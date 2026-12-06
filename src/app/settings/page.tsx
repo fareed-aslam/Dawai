@@ -426,3 +426,9 @@ export default function SettingsPage() {
                 <div className="row" style={{ marginBottom: 8 }}>
                   <span className="pill mint">
                     {csvPreview.ok.length} {t('set_csv_ok')}
+                  </span>
+                  {csvPreview.newMolecules.length > 0 && (
+                    <span className="pill violet">
+                      +{csvPreview.newMolecules.length} {t('csv_new_mols')} (
+                      {csvPreview.newMolecules.map(m => m.en).join(', ')})
+                    </span>
