@@ -389,3 +389,9 @@ export default function SettingsPage() {
                   type="file"
                   accept=".csv,text/csv"
                   style={{ display: 'none' }}
+                  onChange={e => handleCsvFile(e.target.files?.[0])}
+                />
+              </label>
+              <button type="button" className="btn sm" onClick={handlePreviewCsv}>
+                {t('set_csv_preview')}
+              </button>
