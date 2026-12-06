@@ -400,3 +400,8 @@ export default function SettingsPage() {
                 className="btn ghost sm"
                 onClick={() => {
                   const sample = buildSampleCsv();
+                  setCsvText(sample);
+                  setCsvPreview(importDrapMrp(sample, molecules, brands, lang));
+                  downloadFile('dawai-drap-sample.csv', sample, 'text/csv');
+                }}
+              >
