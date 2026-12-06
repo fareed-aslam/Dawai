@@ -416,3 +416,8 @@ export default function SettingsPage() {
                     toast(t('set_csv_removed'));
                   }}
                 >
+                  <Trash2 size={14} /> {t('set_csv_remove')}
+                </button>
+              )}
+            </div>
+
