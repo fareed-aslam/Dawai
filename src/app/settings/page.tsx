@@ -262,3 +262,9 @@ export default function SettingsPage() {
                   <button type="button" className="btn ghost sm" onClick={clearDemo}>
                     {t('set_demo_clear')}
                   </button>
+                )}
+              </div>
+            </div>
+
+            <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
