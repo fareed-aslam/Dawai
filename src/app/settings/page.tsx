@@ -458,3 +458,9 @@ export default function SettingsPage() {
               </div>
             )}
           </div>
+
+          {/* Crowd-Sourced Price Backend: OTP Login + MAD Moderation Queue */}
+          <div className="card">
+            <div className="row" style={{ justifyContent: 'space-between', marginBottom: 4 }}>
+              <h3 style={{ fontSize: '1.08rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
+                <ShieldCheck size={18} style={{ color: 'var(--mint)' }} /> {t('crowd_title')}
