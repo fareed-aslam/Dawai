@@ -495,3 +495,9 @@ export default function SettingsPage() {
                     setCrowdUser(null);
                     toast('Signed out');
                   }}
+                >
+                  <LogOut size={14} /> {t('crowd_signout')}
+                </button>
+              </div>
+            ) : (
+              <div>
