@@ -268,3 +268,8 @@ export default function SettingsPage() {
 
             <div className="setrow">
               <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_export')}</b>
+                <div className="small muted">{t('set_export_s')}</div>
+              </div>
+              <button
+                type="button"
