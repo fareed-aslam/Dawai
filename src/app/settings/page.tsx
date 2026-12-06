@@ -373,3 +373,9 @@ export default function SettingsPage() {
             <div className="callout mint small" style={{ marginBottom: 10 }}>
               {t('csv_new_mol_note')}
             </div>
+
+            <textarea
+              rows={5}
+              value={csvText}
+              onChange={e => setCsvText(e.target.value)}
+              placeholder={t('set_csv_ph')}
