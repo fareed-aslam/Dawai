@@ -283,3 +283,9 @@ export default function SettingsPage() {
               </button>
             </div>
 
+            <div className="setrow">
+              <div style={{ flex: 1, minWidth: 200 }}>
+                <b>{t('set_import')}</b>
+                <div className="small muted">{t('set_import_s')}</div>
+              </div>
+              <label className="btn ghost sm" style={{ cursor: 'pointer' }}>
