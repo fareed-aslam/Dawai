@@ -395,3 +395,8 @@ export default function SettingsPage() {
               <button type="button" className="btn sm" onClick={handlePreviewCsv}>
                 {t('set_csv_preview')}
               </button>
+              <button
+                type="button"
+                className="btn ghost sm"
+                onClick={() => {
+                  const sample = buildSampleCsv();
