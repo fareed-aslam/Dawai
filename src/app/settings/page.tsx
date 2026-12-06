@@ -421,3 +421,8 @@ export default function SettingsPage() {
               )}
             </div>
 
+            {csvPreview && (
+              <div style={{ marginTop: 12 }}>
+                <div className="row" style={{ marginBottom: 8 }}>
+                  <span className="pill mint">
+                    {csvPreview.ok.length} {t('set_csv_ok')}
