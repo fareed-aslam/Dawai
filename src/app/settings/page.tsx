@@ -479,3 +479,9 @@ export default function SettingsPage() {
             <p className="small muted" style={{ margin: '0 0 12px' }}>
               {t('crowd_lead')}
             </p>
+
+            {crowdUser ? (
+              <div className="callout mint small" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
+                <div className="row">
+                  <UserCheck size={16} />
+                  <span>
