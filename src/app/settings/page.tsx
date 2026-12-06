@@ -379,3 +379,8 @@ export default function SettingsPage() {
               value={csvText}
               onChange={e => setCsvText(e.target.value)}
               placeholder={t('set_csv_ph')}
+              style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: '0.78rem' }}
+            />
+
+            <div className="row" style={{ marginTop: 10 }}>
+              <label className="btn ghost sm" style={{ cursor: 'pointer' }}>
