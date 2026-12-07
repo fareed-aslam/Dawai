@@ -13,3 +13,8 @@ import {
   Database,
   Globe,
   Info,
+  Layers,
+  MapPin,
+  Pill,
+  ScanLine,
+  Shield,
