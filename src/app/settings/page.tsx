@@ -522,3 +522,8 @@ export default function SettingsPage() {
                     )}
                     <div className="row">
                       <input
+                        type="text"
+                        inputMode="numeric"
+                        maxLength={6}
+                        value={otpInput}
+                        onChange={e => setOtpInput(e.target.value)}
