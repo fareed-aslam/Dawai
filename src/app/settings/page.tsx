@@ -543,3 +543,8 @@ export default function SettingsPage() {
             <h4 style={{ marginTop: 16 }}>
               {t('crowd_mod_queue')} ({pendingPrices.length})
             </h4>
+            {pendingPrices.length === 0 ? (
+              <div className="small muted">
+                No MAD-flagged outlier prices awaiting review. Submit an extreme price (e.g. Rs 5000 for Panadol) on any molecule page to test MAD detection!
+              </div>
+            ) : (
