@@ -564,3 +564,8 @@ export default function SettingsPage() {
                         alignItems: 'center',
                         gap: 10,
                         flexWrap: 'wrap',
+                      }}
+                    >
+                      <div className="small">
+                        <b>{b?.name || obs.brand}</b> · <b style={{ color: 'var(--coral-deep)' }}>{rs(obs.price)}</b>{' '}
+                        {b && <span className="muted">(MRP {rs(b.mrp)})</span>}
