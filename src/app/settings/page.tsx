@@ -591,3 +591,8 @@ export default function SettingsPage() {
                             await moderatePrice(obs.id, 'rejected');
                             toast('Observation rejected');
                           }}
+                        >
+                          <XCircle size={13} /> {t('crowd_reject')}
+                        </button>
+                      </div>
+                    </div>
