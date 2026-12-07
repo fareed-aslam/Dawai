@@ -554,3 +554,8 @@ export default function SettingsPage() {
                   return (
                     <div
                       key={obs.id}
+                      style={{
+                        border: '1px solid #f0dca6',
+                        background: '#fffcf3',
+                        borderRadius: 11,
+                        padding: '10px 12px',
