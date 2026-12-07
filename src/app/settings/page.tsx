@@ -569,3 +569,9 @@ export default function SettingsPage() {
                       <div className="small">
                         <b>{b?.name || obs.brand}</b> · <b style={{ color: 'var(--coral-deep)' }}>{rs(obs.price)}</b>{' '}
                         {b && <span className="muted">(MRP {rs(b.mrp)})</span>}
+                        <div className="muted">
+                          {obs.pharmacy}, {obs.city} · MAD Z={obs.madZ ?? '—'}
+                        </div>
+                      </div>
+                      <div className="row">
+                        <button
