@@ -559,3 +559,8 @@ export default function SettingsPage() {
                         background: '#fffcf3',
                         borderRadius: 11,
                         padding: '10px 12px',
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        gap: 10,
+                        flexWrap: 'wrap',
