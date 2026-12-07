@@ -29,3 +29,8 @@ const COMPLETED_EXTENSIONS = [
   {
     title: 'Full DRAP MRP CSV Import with New Molecules',
     fn: 'importDrapMrp(csvText)',
+    tag: 'data',
+    desc: 'Supports creating brand-new molecules dynamically via molecule_ur, tc, class, uses, uses_ur, counsel & gtin columns with automatic INFO defaults.',
+    href: '/settings',
+    icon: Database,
+  },
