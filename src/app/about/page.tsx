@@ -3,3 +3,8 @@
 import React from 'react';
 import Link from 'next/link';
 import {
+  Activity,
+  Award,
+  Bell,
+  Box,
+  Camera,
