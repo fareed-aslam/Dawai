@@ -580,3 +580,8 @@ export default function SettingsPage() {
                           onClick={async () => {
                             await moderatePrice(obs.id, 'approved');
                             toast('Observation approved', 'ok');
+                          }}
+                        >
+                          <Check size={13} /> {t('crowd_approve')}
+                        </button>
+                        <button
