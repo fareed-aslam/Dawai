@@ -548,3 +548,9 @@ export default function SettingsPage() {
                 No MAD-flagged outlier prices awaiting review. Submit an extreme price (e.g. Rs 5000 for Panadol) on any molecule page to test MAD detection!
               </div>
             ) : (
+              <div style={{ display: 'grid', gap: 8 }}>
+                {pendingPrices.map(obs => {
+                  const b = brMap[obs.brand];
+                  return (
+                    <div
+                      key={obs.id}
