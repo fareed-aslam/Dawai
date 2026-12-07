@@ -575,3 +575,8 @@ export default function SettingsPage() {
                       </div>
                       <div className="row">
                         <button
+                          type="button"
+                          className="btn sm"
+                          onClick={async () => {
+                            await moderatePrice(obs.id, 'approved');
+                            toast('Observation approved', 'ok');
