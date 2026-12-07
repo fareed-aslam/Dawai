@@ -511,3 +511,8 @@ export default function SettingsPage() {
                   />
                   <button type="button" className="btn sm" disabled={authBusy} onClick={sendOtp}>
                     {t('crowd_send_otp')}
+                  </button>
+                </div>
+                {otpSent && (
+                  <div style={{ marginTop: 10 }}>
+                    {demoOtpHint && (
