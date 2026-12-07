@@ -8,3 +8,8 @@ import {
   Bell,
   Box,
   Camera,
+  CheckCircle2,
+  ClipboardList,
+  Database,
+  Globe,
+  Info,
