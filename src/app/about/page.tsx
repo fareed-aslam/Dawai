@@ -24,3 +24,8 @@ import {
 } from 'lucide-react';
 import { useDawai } from '@/context/DawaiContext';
 import { INFO_LIST, INTERACTIONS } from '@/lib/domain';
+
+const COMPLETED_EXTENSIONS = [
+  {
+    title: 'Full DRAP MRP CSV Import with New Molecules',
+    fn: 'importDrapMrp(csvText)',
