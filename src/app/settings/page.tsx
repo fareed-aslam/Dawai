@@ -585,3 +585,9 @@ export default function SettingsPage() {
                           <Check size={13} /> {t('crowd_approve')}
                         </button>
                         <button
+                          type="button"
+                          className="btn danger sm"
+                          onClick={async () => {
+                            await moderatePrice(obs.id, 'rejected');
+                            toast('Observation rejected');
+                          }}
