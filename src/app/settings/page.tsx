@@ -516,3 +516,9 @@ export default function SettingsPage() {
                 {otpSent && (
                   <div style={{ marginTop: 10 }}>
                     {demoOtpHint && (
+                      <div className="callout amber small" style={{ marginBottom: 8 }}>
+                        Local demo OTP code: <b>{demoOtpHint}</b>
+                      </div>
+                    )}
+                    <div className="row">
+                      <input
