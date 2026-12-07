@@ -532,3 +532,9 @@ export default function SettingsPage() {
                       />
                       <button type="button" className="btn coral sm" disabled={authBusy} onClick={verifyOtp}>
                         <Check size={14} /> {t('crowd_verify')}
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
