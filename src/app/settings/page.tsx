@@ -506,3 +506,8 @@ export default function SettingsPage() {
                     type="text"
                     value={authId}
                     onChange={e => setAuthId(e.target.value)}
+                    placeholder={t('crowd_id_ph')}
+                    style={{ flex: 1, minWidth: 180 }}
+                  />
+                  <button type="button" className="btn sm" disabled={authBusy} onClick={sendOtp}>
+                    {t('crowd_send_otp')}
