@@ -538,3 +538,8 @@ export default function SettingsPage() {
                 )}
               </div>
             )}
+
+            {/* Moderation Queue */}
+            <h4 style={{ marginTop: 16 }}>
+              {t('crowd_mod_queue')} ({pendingPrices.length})
+            </h4>
