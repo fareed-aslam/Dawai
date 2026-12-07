@@ -527,3 +527,8 @@ export default function SettingsPage() {
                         maxLength={6}
                         value={otpInput}
                         onChange={e => setOtpInput(e.target.value)}
+                        placeholder="6-digit OTP"
+                        style={{ width: 150 }}
+                      />
+                      <button type="button" className="btn coral sm" disabled={authBusy} onClick={verifyOtp}>
+                        <Check size={14} /> {t('crowd_verify')}
