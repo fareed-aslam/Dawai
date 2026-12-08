@@ -39,3 +39,9 @@ const COMPLETED_EXTENSIONS = [
     fn: 'BarcodeScannerModal',
     tag: 'device',
     desc: 'Uses native BarcodeDetector when available and automatically falls back to @zxing/browser camera decoding on Firefox & Safari, plus 34+ Pakistan GTIN-13 codes.',
+    href: '/',
+    icon: ScanLine,
+  },
+  {
+    title: 'Interactive Pharmacy Locator Map (Leaflet + OpenStreetMap)',
+    fn: 'PharmacyMapModal',
