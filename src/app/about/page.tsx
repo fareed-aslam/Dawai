@@ -45,3 +45,8 @@ const COMPLETED_EXTENSIONS = [
   {
     title: 'Interactive Pharmacy Locator Map (Leaflet + OpenStreetMap)',
     fn: 'PharmacyMapModal',
+    tag: 'maps',
+    desc: 'OpenStreetMap pharmacy locator with Geolocation API distance sorting, city jumping across Pakistan, and live price-log popups vs MRP.',
+    href: '/molecule/paracetamol',
+    icon: MapPin,
+  },
