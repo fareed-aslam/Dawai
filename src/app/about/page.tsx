@@ -34,3 +34,8 @@ const COMPLETED_EXTENSIONS = [
     href: '/settings',
     icon: Database,
   },
+  {
+    title: 'ZXing-js Barcode Scanner Fallback + Expanded GTINs',
+    fn: 'BarcodeScannerModal',
+    tag: 'device',
+    desc: 'Uses native BarcodeDetector when available and automatically falls back to @zxing/browser camera decoding on Firefox & Safari, plus 34+ Pakistan GTIN-13 codes.',
