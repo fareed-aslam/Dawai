@@ -50,3 +50,8 @@ const COMPLETED_EXTENSIONS = [
     href: '/molecule/paracetamol',
     icon: MapPin,
   },
+  {
+    title: 'Crowd-Sourced Price Backend + OTP Auth + MAD Outlier Rejection',
+    fn: '/api/prices + detectPriceOutlier()',
+    tag: 'backend',
+    desc: 'Next.js API routes with 6-digit OTP verification, persistent JSON store, automatic Median Absolute Deviation (MAD) outlier flagging, and a Moderation Queue.',
