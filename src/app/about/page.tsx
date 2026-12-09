@@ -86,3 +86,9 @@ const COMPLETED_EXTENSIONS = [
     title: 'Installable PWA & Service Worker Background Notifications',
     fn: 'public/sw.js + public/manifest.json',
     tag: 'platform',
+    desc: 'Offline app-shell caching, installable PWA manifest, and Service Worker background notification scheduler for daily dose reminders.',
+    href: '/reminders',
+    icon: Bell,
+  },
+];
+
