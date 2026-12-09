@@ -66,3 +66,8 @@ const COMPLETED_EXTENSIONS = [
     href: '/prescriptions',
     icon: Camera,
   },
+  {
+    title: 'Bioequivalence & Quality Rating per Brand',
+    fn: 'getBrandQuality() + qualityRating()',
+    tag: 'data',
+    desc: 'WHO-PQ, Originator, DRAP-BE & cGMP quality scores rendered in the Molecule table, Quick facts rail, Compare drawer, and BE-only filter.',
