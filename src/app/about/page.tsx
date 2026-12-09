@@ -71,3 +71,8 @@ const COMPLETED_EXTENSIONS = [
     fn: 'getBrandQuality() + qualityRating()',
     tag: 'data',
     desc: 'WHO-PQ, Originator, DRAP-BE & cGMP quality scores rendered in the Molecule table, Quick facts rail, Compare drawer, and BE-only filter.',
+    href: '/molecule/metformin',
+    icon: Award,
+  },
+  {
+    title: 'Sindhi & Pashto Translations + 4-Way RTL Menu',
