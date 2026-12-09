@@ -165,3 +165,8 @@ export default function AboutPage() {
           </p>
         </div>
 
+        <div className="card">
+          <h3 style={{ fontSize: '1.05rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7, marginBottom: 8 }}>
+            <Layers size={18} style={{ color: 'var(--mint)' }} /> {t('ab_modules')}
+          </h3>
+          {MODULES.map(({ icon: Icon, name, fns, keys }) => (
