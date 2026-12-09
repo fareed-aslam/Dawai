@@ -60,3 +60,9 @@ const COMPLETED_EXTENSIONS = [
   },
   {
     title: 'Prescription OCR (Tesseract.js) + Levenshtein Fuzzy Matching',
+    fn: 'OcrPrescriptionModal + parseOcrPrescriptionText()',
+    tag: 'ML',
+    desc: 'Photograph or upload a prescription (English & Urdu), extract text with Tesseract.js, fuzzy-match tokens against all brands/molecules, and pre-fill the prescription form.',
+    href: '/prescriptions',
+    icon: Camera,
+  },
