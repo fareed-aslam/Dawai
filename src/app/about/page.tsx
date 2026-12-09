@@ -123,3 +123,8 @@ export default function AboutPage() {
             Branded medicines in Pakistan often cost 2–10× an interchangeable generic. Patients rarely know the
             molecule behind a brand, which brands are interchangeable, or how to spot a counterfeit, so they keep
             paying for a name. Dawai is a search-first finder that puts the molecule, every brand&apos;s price per unit,
+            bioequivalence rating, counselling point and drug information on one page — and then helps a household
+            manage what it actually takes.
+          </p>
+
+          <h4>{t('ab_how')}</h4>
