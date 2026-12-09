@@ -97,3 +97,8 @@ const MODULES = [
   { icon: Layers, name: 'Molecule & bioequivalence', fns: 'MoleculePage · getBrandQuality · infoOf · streetChart · PharmacyMapModal', keys: 'pricelog' },
   { icon: Users, name: 'Cabinet & family profiles', fns: 'CabinetPage · checkInteractions (37 rules) · profileAlerts', keys: 'cabinet · extras · family' },
   { icon: Box, name: 'Stock & expiry', fns: 'expiryStatus · daysOfStock · isLiquidOld · stockIssues', keys: 'cabinet' },
+  { icon: ClipboardList, name: 'Prescriptions & OCR', fns: 'PrescriptionsPage · rxCalc · parseOcrPrescriptionText · Tesseract.js', keys: 'rx' },
+  { icon: Shield, name: 'Antibiotic stewardship', fns: 'courseStats · completionStreak · WHO AWaRe · 6-question quiz', keys: 'abx · abxquiz' },
+  { icon: Bell, name: 'Reminders & PWA', fns: 'scheduledOn · adherenceOn · adherenceStreak · public/sw.js', keys: 'taken' },
+  { icon: ShieldCheck, name: 'Safety & counterfeit', fns: 'SafetyPage · 8-point checklist · DRAP report generator', keys: 'checks' },
+  { icon: ScanLine, name: 'Barcode scanner', fns: 'BarcodeDetector · @zxing/browser · GTIN_EXTENDED', keys: 'gtin' },
