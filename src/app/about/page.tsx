@@ -107,3 +107,9 @@ const MODULES = [
 ];
 
 export default function AboutPage() {
+  const { molecules, brands, allPrices, t } = useDawai();
+  const abxCount = molecules.filter(m => m.abx).length;
+
+  return (
+    <div className="two">
+      <div style={{ display: 'grid', gap: 16 }}>
