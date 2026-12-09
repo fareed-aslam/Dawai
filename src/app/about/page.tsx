@@ -128,3 +128,9 @@ export default function AboutPage() {
           </p>
 
           <h4>{t('ab_how')}</h4>
+          <p className="muted small" style={{ margin: 0 }}>
+            <b>Price per unit</b> = pack MRP ÷ units in the pack (one tablet, capsule, 5 ml dose, sachet, puff or ml).{' '}
+            <b>Savings %</b> = (reference unit price − brand unit price) ÷ reference unit price, computed only between
+            brands of the <b>same molecule, strength and form</b>. In the cabinet, <b>monthly cost</b> = unit price ×
+            doses per day × 30; a prescription&apos;s <b>cost estimate</b> = ceil(total units ÷ pack size) × pack MRP,
+            repeated with the cheapest equivalent.
