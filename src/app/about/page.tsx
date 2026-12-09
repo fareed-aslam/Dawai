@@ -55,3 +55,8 @@ const COMPLETED_EXTENSIONS = [
     fn: '/api/prices + detectPriceOutlier()',
     tag: 'backend',
     desc: 'Next.js API routes with 6-digit OTP verification, persistent JSON store, automatic Median Absolute Deviation (MAD) outlier flagging, and a Moderation Queue.',
+    href: '/settings',
+    icon: ShieldCheck,
+  },
+  {
+    title: 'Prescription OCR (Tesseract.js) + Levenshtein Fuzzy Matching',
