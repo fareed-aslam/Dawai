@@ -170,3 +170,8 @@ export default function AboutPage() {
             <Layers size={18} style={{ color: 'var(--mint)' }} /> {t('ab_modules')}
           </h3>
           {MODULES.map(({ icon: Icon, name, fns, keys }) => (
+            <div
+              key={name}
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'auto minmax(0,1fr)',
