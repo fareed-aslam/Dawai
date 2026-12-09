@@ -102,3 +102,8 @@ const MODULES = [
   { icon: Bell, name: 'Reminders & PWA', fns: 'scheduledOn · adherenceOn · adherenceStreak · public/sw.js', keys: 'taken' },
   { icon: ShieldCheck, name: 'Safety & counterfeit', fns: 'SafetyPage · 8-point checklist · DRAP report generator', keys: 'checks' },
   { icon: ScanLine, name: 'Barcode scanner', fns: 'BarcodeDetector · @zxing/browser · GTIN_EXTENDED', keys: 'gtin' },
+  { icon: Upload, name: 'DRAP CSV & Crowd API', fns: 'importDrapMrp · /api/prices · /api/auth/otp · MAD outlier detection', keys: 'drap · crowd_user' },
+  { icon: Activity, name: 'Inbox & onboarding tour', fns: 'DawaiProvider · InboxModal · TourModal · keyboard shortcuts', keys: 'inbox · settings · lang' },
+];
+
+export default function AboutPage() {
