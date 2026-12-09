@@ -134,3 +134,8 @@ export default function AboutPage() {
             brands of the <b>same molecule, strength and form</b>. In the cabinet, <b>monthly cost</b> = unit price ×
             doses per day × 30; a prescription&apos;s <b>cost estimate</b> = ceil(total units ÷ pack size) × pack MRP,
             repeated with the cheapest equivalent.
+          </p>
+
+          <h4>{t('ab_inter')}</h4>
+          <p className="muted small" style={{ margin: 0 }}>
+            Each item contributes its molecule id and pharmacological groups (NSAID, PPI, statin, macrolide,
