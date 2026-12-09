@@ -175,3 +175,9 @@ export default function AboutPage() {
               style={{
                 display: 'grid',
                 gridTemplateColumns: 'auto minmax(0,1fr)',
+                gap: 10,
+                padding: '9px 0',
+                borderBottom: '1px solid var(--tint-2)',
+              }}
+            >
+              <Icon size={18} style={{ color: 'var(--mint)', marginTop: 2 }} />
