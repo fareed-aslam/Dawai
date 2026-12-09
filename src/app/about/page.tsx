@@ -81,3 +81,8 @@ const COMPLETED_EXTENSIONS = [
     desc: 'Full 4-language switcher (English, اردو, سنڌي, پښتو) with automatic RTL document direction and Noto Nastaliq typography.',
     href: '/settings',
     icon: Globe,
+  },
+  {
+    title: 'Installable PWA & Service Worker Background Notifications',
+    fn: 'public/sw.js + public/manifest.json',
+    tag: 'platform',
