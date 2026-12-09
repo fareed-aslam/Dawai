@@ -149,3 +149,8 @@ export default function AboutPage() {
             Family profiles store drug-family allergies, medical conditions, pregnancy/breastfeeding status and age
             bands. Alerts surface while adding a medicine, inside the cabinet, on profile cards and in the inbox.
           </p>
+
+          <h4>{t('ab_disc')}</h4>
+          <p className="muted small" style={{ margin: 0 }}>
+            Dawai is not medical advice. Never switch brands of narrow-therapeutic-index medicines (levothyroxine,
+            warfarin, carbamazepine, valproate) without your doctor and a follow-up test. Always finish antibiotic
