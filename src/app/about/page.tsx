@@ -92,3 +92,8 @@ const COMPLETED_EXTENSIONS = [
   },
 ];
 
+const MODULES = [
+  { icon: Pill, name: 'Search & class browse', fns: 'buildSearchIndex · suggestItems · HomePage · ClassPage', keys: 'recent · tour' },
+  { icon: Layers, name: 'Molecule & bioequivalence', fns: 'MoleculePage · getBrandQuality · infoOf · streetChart · PharmacyMapModal', keys: 'pricelog' },
+  { icon: Users, name: 'Cabinet & family profiles', fns: 'CabinetPage · checkInteractions (37 rules) · profileAlerts', keys: 'cabinet · extras · family' },
+  { icon: Box, name: 'Stock & expiry', fns: 'expiryStatus · daysOfStock · isLiquidOld · stockIssues', keys: 'cabinet' },
