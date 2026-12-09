@@ -113,3 +113,8 @@ export default function AboutPage() {
   return (
     <div className="two">
       <div style={{ display: 'grid', gap: 16 }}>
+        <div className="card">
+          <h2 style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Info size={20} style={{ color: 'var(--mint)' }} /> {t('ab_title')}
+          </h2>
+
