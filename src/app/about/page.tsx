@@ -154,3 +154,9 @@ export default function AboutPage() {
           <p className="muted small" style={{ margin: 0 }}>
             Dawai is not medical advice. Never switch brands of narrow-therapeutic-index medicines (levothyroxine,
             warfarin, carbamazepine, valproate) without your doctor and a follow-up test. Always finish antibiotic
+            courses.
+          </p>
+
+          <h4>{t('ab_data')}</h4>
+          <p className="muted small" style={{ margin: 0 }}>
+            {molecules.length} molecules ({abxCount} antibacterials with WHO AWaRe categories), {brands.length} brands,{' '}
