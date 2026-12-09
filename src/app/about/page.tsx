@@ -144,3 +144,8 @@ export default function AboutPage() {
             4 g/day paracetamol ceiling check.
           </p>
 
+          <h4>{t('ab_profiles')}</h4>
+          <p className="muted small" style={{ margin: 0 }}>
+            Family profiles store drug-family allergies, medical conditions, pregnancy/breastfeeding status and age
+            bands. Alerts surface while adding a medicine, inside the cabinet, on profile cards and in the inbox.
+          </p>
