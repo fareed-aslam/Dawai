@@ -76,3 +76,8 @@ const COMPLETED_EXTENSIONS = [
   },
   {
     title: 'Sindhi & Pashto Translations + 4-Way RTL Menu',
+    fn: 'src/i18n/index.ts (en/ur/sd/ps)',
+    tag: 'i18n',
+    desc: 'Full 4-language switcher (English, اردو, سنڌي, پښتو) with automatic RTL document direction and Noto Nastaliq typography.',
+    href: '/settings',
+    icon: Globe,
