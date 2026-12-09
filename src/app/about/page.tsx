@@ -160,3 +160,8 @@ export default function AboutPage() {
           <h4>{t('ab_data')}</h4>
           <p className="muted small" style={{ margin: 0 }}>
             {molecules.length} molecules ({abxCount} antibacterials with WHO AWaRe categories), {brands.length} brands,{' '}
+            {INFO_LIST.length} drug-information sheets and {allPrices.length} street-price observations. Stack: Next.js
+            App Router, TypeScript, Tailwind CSS, Route Handlers API, Leaflet, ZXing-js, Tesseract.js, and Service Worker PWA.
+          </p>
+        </div>
+
