@@ -139,3 +139,8 @@ export default function AboutPage() {
           <h4>{t('ab_inter')}</h4>
           <p className="muted small" style={{ margin: 0 }}>
             Each item contributes its molecule id and pharmacological groups (NSAID, PPI, statin, macrolide,
+            fluoroquinolone, sulfonylurea, RAAS blocker, anticoagulant, SSRI, QT-prolonging and more); &ldquo;also
+            taking&rdquo; chips add tokens such as iron, antacid or alcohol. {INTERACTIONS.length} rules ship, plus a
+            4 g/day paracetamol ceiling check.
+          </p>
+
