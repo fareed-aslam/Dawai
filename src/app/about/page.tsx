@@ -191,3 +191,8 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
+      </div>
+
+      {/* Right: All 8 Completed Student Extensions */}
+      <div>
+        <h3 style={{ fontSize: '1.12rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
