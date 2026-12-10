@@ -186,3 +186,8 @@ export default function AboutPage() {
                 <div className="muted">{fns}</div>
                 <div>
                   <code>dawai:</code> {keys}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
