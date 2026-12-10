@@ -212,3 +212,8 @@ export default function AboutPage() {
               <div className="small" style={{ marginBottom: 4 }}>
                 <code style={{ background: '#fff', border: '1px solid var(--line)', borderRadius: 5, padding: '1px 6px' }}>
                   {fn}
+                </code>
+              </div>
+              <div className="small muted">{desc}</div>
+            </Link>
+          ))}
