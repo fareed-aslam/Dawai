@@ -181,3 +181,8 @@ export default function AboutPage() {
               }}
             >
               <Icon size={18} style={{ color: 'var(--mint)', marginTop: 2 }} />
+              <div className="small">
+                <b>{name}</b>
+                <div className="muted">{fns}</div>
+                <div>
+                  <code>dawai:</code> {keys}
