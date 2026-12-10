@@ -207,3 +207,8 @@ export default function AboutPage() {
                 <span className="tag">{tag}</span>
                 <span className="pill mint" style={{ marginLeft: 'auto' }}>
                   <CheckCircle2 size={11} /> Live
+                </span>
+              </div>
+              <div className="small" style={{ marginBottom: 4 }}>
+                <code style={{ background: '#fff', border: '1px solid var(--line)', borderRadius: 5, padding: '1px 6px' }}>
+                  {fn}
