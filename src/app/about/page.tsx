@@ -202,3 +202,8 @@ export default function AboutPage() {
           {COMPLETED_EXTENSIONS.map(({ title, fn, tag, desc, href, icon: Icon }) => (
             <Link key={title} href={href} className="todo" style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}>
               <div className="row" style={{ gap: 7, marginBottom: 4 }}>
+                <Icon size={17} style={{ color: 'var(--mint-deep)' }} />
+                <b style={{ fontSize: '0.95rem' }}>{title}</b>
+                <span className="tag">{tag}</span>
+                <span className="pill mint" style={{ marginLeft: 'auto' }}>
+                  <CheckCircle2 size={11} /> Live
