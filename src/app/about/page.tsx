@@ -196,3 +196,9 @@ export default function AboutPage() {
       {/* Right: All 8 Completed Student Extensions */}
       <div>
         <h3 style={{ fontSize: '1.12rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+          <CheckCircle2 size={20} style={{ color: 'var(--mint)' }} /> {t('ab_done_ext')}
+        </h3>
+        <div style={{ display: 'grid', gap: 10 }}>
+          {COMPLETED_EXTENSIONS.map(({ title, fn, tag, desc, href, icon: Icon }) => (
+            <Link key={title} href={href} className="todo" style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}>
+              <div className="row" style={{ gap: 7, marginBottom: 4 }}>
