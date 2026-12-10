@@ -217,3 +217,8 @@ export default function AboutPage() {
               <div className="small muted">{desc}</div>
             </Link>
           ))}
+        </div>
+      </div>
+    </div>
+  );
+}
