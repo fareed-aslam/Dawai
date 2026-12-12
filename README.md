@@ -8,3 +8,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 
 ---
 
+## Screenshots
+
+### Search & Therapeutic Classes
+![Dawai Home](docs/screenshots/home.png)
+
