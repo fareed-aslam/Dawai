@@ -18,3 +18,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 
 ### Household Medicine Cabinet & Savings
 ![Medicine Cabinet](docs/screenshots/cabinet.png)
+
+### Prescriptions & Course Calendar
+![Prescriptions Calendar](docs/screenshots/prescriptions.png)
+
+---
