@@ -13,3 +13,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 ### Search & Therapeutic Classes
 ![Dawai Home](docs/screenshots/home.png)
 
+### Molecule Price Comparison, Bioequivalence & Street Prices
+![Molecule Comparison](docs/screenshots/molecule.png)
+
+### Household Medicine Cabinet & Savings
+![Medicine Cabinet](docs/screenshots/cabinet.png)
