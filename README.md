@@ -34,3 +34,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 - **Reminders, Counterfeit Safety & PWA** — Daily dose checklist with 7-day adherence chart, Service Worker background notifications, 8-point counterfeit pack checklist, DRAP CSV import, and 4-language RTL support.
 
 ---
+
+## Tech Stack
+
+- **Frontend:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4, Lucide Icons
+- **APIs & Storage:** Next.js Route Handlers, LocalStorage persistence, Service Worker PWA
