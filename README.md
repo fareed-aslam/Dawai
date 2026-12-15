@@ -44,3 +44,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 ---
 
 ## Getting Started
+
+```bash
+npm install
+npm run dev
+```
