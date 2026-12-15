@@ -23,3 +23,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 ![Prescriptions Calendar](docs/screenshots/prescriptions.png)
 
 ---
+
+## Features
+
+- **Generic Search & Barcode Scanner** — Search by brand, molecule, symptom (English, Roman Urdu, Urdu), or scan pack barcodes (`BarcodeDetector` + ZXing fallback).
+- **Price & Bioequivalence Comparison** — Compare every interchangeable brand by price per tablet/unit, filter by strength/form/WHO-PQ & DRAP-BE status, compare up to 3 brands side-by-side, and print medicine cards.
