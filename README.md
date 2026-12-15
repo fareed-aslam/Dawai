@@ -28,3 +28,9 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 
 - **Generic Search & Barcode Scanner** — Search by brand, molecule, symptom (English, Roman Urdu, Urdu), or scan pack barcodes (`BarcodeDetector` + ZXing fallback).
 - **Price & Bioequivalence Comparison** — Compare every interchangeable brand by price per tablet/unit, filter by strength/form/WHO-PQ & DRAP-BE status, compare up to 3 brands side-by-side, and print medicine cards.
+- **Street Prices & Pharmacy Map** — Track observed pharmacy prices vs MRP with MAD outlier detection, OTP verification, moderation queue, and an interactive Leaflet + OpenStreetMap pharmacy locator.
+- **Household Cabinet & Family Safety** — Monthly cost and generic savings tracker, 37 drug-interaction rules, family allergy/condition/pregnancy alerts, and stock & expiry tracking.
+- **Prescriptions, OCR & Antibiotic Stewardship** — Digitise prescriptions manually or via photo OCR (`Tesseract.js`), view a monthly course calendar, track antibiotic courses (WHO AWaRe), and send schedules directly to reminders.
+- **Reminders, Counterfeit Safety & PWA** — Daily dose checklist with 7-day adherence chart, Service Worker background notifications, 8-point counterfeit pack checklist, DRAP CSV import, and 4-language RTL support.
+
+---
