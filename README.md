@@ -59,3 +59,8 @@ npm run build
 npm run start
 ```
 
+---
+
+## Disclaimer
+
+Dataset prices, pack sizes, barcodes, and quality tiers are illustrative. Always verify against the official DRAP MRP list, the physical carton, and a licensed pharmacist or doctor. Dawai does not provide medical advice.
