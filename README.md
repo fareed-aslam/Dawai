@@ -49,3 +49,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 npm install
 npm run dev
 ```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser. You can click **Load demo household** on **My medicines** to populate sample data across all screens.
+
+### Production Build
+
