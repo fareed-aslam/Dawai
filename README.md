@@ -54,3 +54,8 @@ Open [http://localhost:3000](http://localhost:3000) in your browser. You can cli
 
 ### Production Build
 
+```bash
+npm run build
+npm run start
+```
+
