@@ -39,3 +39,8 @@ Search any brand, active molecule, or everyday symptom to compare interchangeabl
 
 - **Frontend:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4, Lucide Icons
 - **APIs & Storage:** Next.js Route Handlers, LocalStorage persistence, Service Worker PWA
+- **Integrations:** Leaflet (OpenStreetMap), Tesseract.js (OCR), ZXing (Barcode fallback)
+
+---
+
+## Getting Started
